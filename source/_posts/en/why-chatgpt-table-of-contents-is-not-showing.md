@@ -25,9 +25,11 @@ If your chat opens but the table of contents on the right is missing, reopen it 
 
 ## Why the outline can disappear in a long chat
 
-ChatGPT’s web version loads long conversations in smaller sections. I’ve seen a long chat render only part of the thread at a time, with older replies appearing as I scroll. That can explain why a browser search misses a reply you remember. It doesn’t prove why the built-in outline is missing in every case.
+OpenAI’s June 8, 2026 release notes describe a table of contents for web chats with more than five replies. On August 21, OpenAI announced that long web chats would load messages in smaller sections. When OpenAI Support responded to a report about the missing outline in October, they said the loading change might be relevant. They didn’t say it was the cause or confirm a fix.
 
-Scrolling to the top used to bring the outline back in some chats. In a later test, scrolling and adding the old `?message=` parameter to the address both failed to bring it back. I wouldn’t spend time scrolling through hundreds of messages just to try that again.
+In my own tests, I sometimes saw only part of the outline. Scrolling to the top helped in some chats early on. Readers also reported that adding `?message=` to the URL and refreshing brought it back. When I tried again after a later update, neither worked in the chats I tested. I wouldn’t spend time scrolling through hundreds of messages just to try that again.
+
+The page is always changing as you scroll. Older replies can load in, while replies farther away may no longer be rendered. The chat history hasn’t been deleted. It just isn’t all on the page at the same time, which is one reason browser Find can miss a reply you remember.
 
 ## How I find an old answer without scrolling through the chat
 
