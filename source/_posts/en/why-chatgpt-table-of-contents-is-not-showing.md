@@ -25,7 +25,7 @@ I built OutlineSave because I kept running into the same problem while coding wi
 
 ## Is the chat missing, or just its table of contents?
 
-If you can open the chat and read the replies, but the table of contents on the right is gone, try reopening the chat or opening another long conversation. That will tell you whether you see the same behavior in both. OpenAI Support has described the web table of contents as a way to jump between sections in longer conversations, and [readers in that same forum thread reported they could no longer see it](https://community.openai.com/t/feature-request-in-chat-navigation-sidebar-for-long-conversations/1410060). I haven’t found a reliable way to turn it back on when it doesn’t appear.
+If you can open the chat and read the replies, but the table of contents on the right is gone, try reopening the chat or opening another long conversation. That will tell you whether you see the same behavior in both. OpenAI Support has described the web table of contents as a way to jump between sections in longer conversations, and [readers in that same forum thread reported they could no longer see it](https://community.openai.com/t/feature-request-in-chat-navigation-sidebar-for-long-conversations/1410060). I haven’t found a reliable way to turn it back on when it doesn’t appear. Readers of my Chinese guide also ran into this in long chats, including after they’d tried scrolling to the top. I don’t know whether their pages were all behaving the same way.
 
 If you can’t find the *chat itself*, use [ChatGPT’s sidebar search](https://help.openai.com/en/articles/10056348-finding-your-chats-projects-and-files-in-chatgpt). If the chat is open and the text you need is already on the page, try your browser’s Find first. In a long chat, an older reply may not be loaded yet, so no match in Find doesn’t necessarily mean the text is gone.
 
@@ -40,6 +40,10 @@ Someone on the OpenAI forum asked for a list of the questions inside one convers
 ![OutlineSave filters a long ChatGPT conversation by keyword and shows the matching prompt](/images/homepage/outline-search.webp)
 
 *Here I’ve searched for “OutlineSave.” The panel shows a matching prompt and a short excerpt, so I can tell what I’m clicking before I leave my place.*
+
+<video controls playsinline preload="none" width="960" style="max-width:100%;height:auto" poster="/images/outlinesave-guide/chatgpt-outline-jump.jpg" aria-label="Silent screen recording: click the outline to jump to earlier parts of a ChatGPT chat"><source src="/images/outlinesave-guide/chatgpt-outline-jump.mp4" type="video/mp4"></video>
+
+*In the short recording I click two entries in the sidebar and land on two different parts of the chat.*
 
 ## If it’s a chat I’ll want to read again
 
