@@ -21,7 +21,7 @@ tags:
 lang: zh-CN
 ---
 
-已经打开那条 ChatGPT 长对话，却找不到旧回答？在电脑 Chrome 里打开 OutlineSave 的目录，搜提问或回答标题里的词，再点匹配的那条跳回正文。如果你连是哪条聊天都忘了，先用 ChatGPT 左侧的历史搜索。
+已经打开那条 ChatGPT 长对话，却找不到旧回答？在电脑 Chrome 或 Edge 里打开 OutlineSave 的目录，搜提问或回答标题里的词，再点匹配的那条跳回正文。如果你连是哪条聊天都忘了，先用 ChatGPT 左侧的历史搜索。
 
 ## 打开目录，搜你还记得的那个词
 
@@ -29,7 +29,9 @@ lang: zh-CN
 
 我一般先搜函数名或报错关键词，不会从目录最上面开始看。
 
-1. 在桌面 Chrome [安装 OutlineSave](https://chromewebstore.google.com/detail/opbngifmlnoahbhjhgmngkggedlofddj?hl=zh-CN)，打开要回看的 ChatGPT 对话。
+<div class="outlinesave-install" role="group" aria-label="安装 OutlineSave"><a data-browser-store="chrome" href="https://chromewebstore.google.com/detail/chatgpt-outline/opbngifmlnoahbhjhgmngkggedlofddj" target="_blank" rel="noopener"><img src="/images/browser-stores/browser-chrome.svg" width="24" height="24" alt=""><span>添加到 Chrome</span></a><a data-browser-store="edge" href="https://microsoftedge.microsoft.com/addons/detail/dnnblbfpllomikclkagegpjlobjjbihe" target="_blank" rel="noopener"><img src="/images/browser-stores/browser-edge.svg" width="24" height="24" alt=""><span>添加到 Edge</span></a></div>
+
+1. 安装 OutlineSave 后，打开要回看的 ChatGPT 对话。
 2. 在插件工具栏点 **目录**，输入关键词。一级是你问的问题；如果回答里有小标题，展开问题就能看到下一层。记不清标题时，先从你问过的问题找。
 3. 点匹配的条目，回正文看当时的上下文。确认这是要留着的回答，可以顺手加个书签，下次就不用再搜一次。
 

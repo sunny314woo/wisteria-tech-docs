@@ -21,7 +21,7 @@ tags:
 lang: en
 ---
 
-If your chat opens but the table of contents on the right is missing, reopen it once or compare it with another long chat. That can help you tell whether the problem is limited to one chat. I haven’t found a reliable way to restore the built-in outline when it stays missing. On desktop Chrome, OutlineSave can add a separate sidebar for that conversation.
+If your chat opens but the table of contents on the right is missing, reopen it once or compare it with another long chat. That can help you tell whether the problem is limited to one chat. I haven’t found a reliable way to restore the built-in outline when it stays missing. In desktop Chrome or Edge, OutlineSave can add a separate sidebar for that conversation.
 
 ## Why the outline can disappear in a long chat
 
@@ -33,7 +33,9 @@ Scrolling to the top used to bring the outline back in some chats. In a later te
 
 If you can’t find the chat itself, use Search in ChatGPT’s left sidebar. If you're already in the chat, try your browser’s Find for text that’s loaded. I built OutlineSave for the cases where I know which chat I need but still can’t find the discussion, like when I come back to a coding thread looking for why I dropped the first approach.
 
-1. Open the chat on desktop Chrome with [OutlineSave installed](https://chromewebstore.google.com/detail/opbngifmlnoahbhjhgmngkggedlofddj), then click **Outline** in the extension’s toolbar.
+<div class="outlinesave-install" role="group" aria-label="Install OutlineSave"><a data-browser-store="chrome" href="https://chromewebstore.google.com/detail/chatgpt-outline/opbngifmlnoahbhjhgmngkggedlofddj" target="_blank" rel="noopener"><img src="/images/browser-stores/browser-chrome.svg" width="24" height="24" alt=""><span>Add OutlineSave to Chrome</span></a><a data-browser-store="edge" href="https://microsoftedge.microsoft.com/addons/detail/dnnblbfpllomikclkagegpjlobjjbihe" target="_blank" rel="noopener"><img src="/images/browser-stores/browser-edge.svg" width="24" height="24" alt=""><span>Add OutlineSave to Edge</span></a></div>
+
+1. After installing OutlineSave, open the chat and click **Outline** in the extension’s toolbar.
 2. Type a word you remember from the question or the answer heading, such as an error code or a function name. Some chats have no useful heading for a particular reply; start from the question in that case.
 3. Click a matching entry. OutlineSave builds and caches the list of questions and answer headings in batches, so you can click an entry as soon as it’s listed. For a distant reply, the page may still have to load the older message before it can jump there. If you see a locating message, wait for the reply to appear.
 
