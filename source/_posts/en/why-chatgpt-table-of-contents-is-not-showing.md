@@ -21,21 +21,21 @@ tags:
 lang: en
 ---
 
-I built OutlineSave because I kept running into the same problem while coding with ChatGPT. I’d start a chat to discuss an approach, use the same thread to debug it, and come back later looking for the answer that explained why the old approach failed. I knew which chat it was in. I just couldn’t find the answer without scrolling back through everything.
+If your chat opens but the table of contents on the right is missing, reopen it once or compare it with another long chat. That can help you tell whether the problem is limited to one chat. I haven’t found a reliable way to restore the built-in outline when it stays missing. On desktop Chrome, OutlineSave can add a separate sidebar for that conversation.
 
-## Is the chat missing, or just its table of contents?
+## Why the outline can disappear in a long chat
 
-If you can open the chat and read the replies, but the table of contents on the right is gone, try reopening the chat or opening another long conversation. That will tell you whether you see the same behavior in both. OpenAI Support has described the web table of contents as a way to jump between sections in longer conversations, and [readers in that same forum thread reported they could no longer see it](https://community.openai.com/t/feature-request-in-chat-navigation-sidebar-for-long-conversations/1410060). I haven’t found a reliable way to turn it back on when it doesn’t appear. Readers of my Chinese guide also ran into this in long chats, including after they’d tried scrolling to the top. I don’t know whether their pages were all behaving the same way.
+ChatGPT’s web version loads long conversations in smaller sections. I’ve seen a long chat render only part of the thread at a time, with older replies appearing as I scroll. That can explain why a browser search misses a reply you remember. It doesn’t prove why the built-in outline is missing in every case.
 
-If you can’t find the *chat itself*, use [ChatGPT’s sidebar search](https://help.openai.com/en/articles/10056348-finding-your-chats-projects-and-files-in-chatgpt). If the chat is open and the text you need is already on the page, try your browser’s Find first. In a long chat, an older reply may not be loaded yet, so no match in Find doesn’t necessarily mean the text is gone.
+Scrolling to the top used to bring the outline back in some chats. In a later test, scrolling and adding the old `?message=` parameter to the address both failed to bring it back. I wouldn’t spend time scrolling through hundreds of messages just to try that again.
 
 ## How I find an old answer without scrolling through the chat
 
-Someone on the OpenAI forum asked for a list of the questions inside one conversation. [That’s the use case I built OutlineSave for](https://community.openai.com/t/conversation-question-navigator/1424904/2). I wanted to see what I’d asked and click back to where we discussed it.
+If you can’t find the chat itself, use Search in ChatGPT’s left sidebar. If you're already in the chat, try your browser’s Find for text that’s loaded. I built OutlineSave for the cases where I know which chat I need but still can’t find the discussion, like when I come back to a coding thread looking for why I dropped the first approach.
 
 1. Open the chat on desktop Chrome with [OutlineSave installed](https://chromewebstore.google.com/detail/opbngifmlnoahbhjhgmngkggedlofddj), then click **Outline** in the extension’s toolbar.
 2. Type a word you remember from the question or the answer heading, such as an error code or a function name. Some chats have no useful heading for a particular reply; start from the question in that case.
-3. Click a result. If you jump far back, the outline can show the entry before ChatGPT has loaded the reply itself. Give the page a moment to catch up.
+3. Click a matching entry. OutlineSave builds and caches the list of questions and answer headings in batches, so you can click an entry as soon as it’s listed. For a distant reply, the page may still have to load the older message before it can jump there. If you see a locating message, wait for the reply to appear.
 
 ![OutlineSave filters a long ChatGPT conversation by keyword and shows the matching prompt](/images/homepage/outline-search.webp)
 
