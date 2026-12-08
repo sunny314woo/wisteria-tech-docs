@@ -41,9 +41,8 @@ Someone on the OpenAI forum asked for a list of the questions inside one convers
 
 *Here I’ve searched for “OutlineSave.” The panel shows a matching prompt and a short excerpt, so I can tell what I’m clicking before I leave my place.*
 
-<video controls playsinline preload="none" width="960" style="max-width:100%;height:auto" poster="/images/outlinesave-guide/chatgpt-outline-jump.jpg" aria-label="Silent screen recording: click the outline to jump to earlier parts of a ChatGPT chat"><source src="/images/outlinesave-guide/chatgpt-outline-jump.mp4" type="video/mp4"></video>
+<video controls playsinline preload="none" width="960" style="max-width:100%;height:auto" poster="/images/outlinesave-guide/chatgpt-outline-jump-clean.jpg" aria-label="Silent screen recording: click the outline to jump to earlier parts of a ChatGPT chat"><source src="/images/outlinesave-guide/chatgpt-outline-jump-clean.mp4" type="video/mp4"></video>
 
-*In the short recording I click two entries in the sidebar and land on two different parts of the chat.*
 
 ## If it’s a chat I’ll want to read again
 

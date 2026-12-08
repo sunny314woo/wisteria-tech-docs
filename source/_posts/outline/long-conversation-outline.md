@@ -37,9 +37,8 @@ lang: zh-CN
 
 *图里搜的是「OutlineSave」。先看匹配片段，再决定点哪条，比光看序号管用。*
 
-<video controls playsinline preload="none" width="960" style="max-width:100%;height:auto" poster="/images/outlinesave-guide/chatgpt-outline-jump.jpg" aria-label="无声录屏：点击侧栏目录，跳到聊天里较早的回答"><source src="/images/outlinesave-guide/chatgpt-outline-jump.mp4" type="video/mp4"></video>
+<video controls playsinline preload="none" width="960" style="max-width:100%;height:auto" poster="/images/outlinesave-guide/chatgpt-outline-jump-clean.jpg" aria-label="无声录屏：点击侧栏目录，跳到聊天里较早的回答"><source src="/images/outlinesave-guide/chatgpt-outline-jump-clean.mp4" type="video/mp4"></video>
 
-*实录里点了两次目录。第一次能看到「正在定位」的提示，再看到旧回答出现。*
 
 ## 为什么目录里有，正文却要等一下？
 
@@ -55,8 +54,7 @@ lang: zh-CN
 
 *这是导出后在浏览器打开的样子。左边能点目录、搜正文，右边能看到原来的标记。*
 
-<video controls playsinline preload="none" width="960" style="max-width:100%;height:auto" poster="/images/outlinesave-guide/chatgpt-html-export.jpg" aria-label="无声录屏：选择 HTML 导出并在离线网页打开目录和标记"><source src="/images/outlinesave-guide/chatgpt-html-export.mp4" type="video/mp4"></video>
+<video controls playsinline preload="none" width="960" style="max-width:100%;height:auto" poster="/images/outlinesave-guide/chatgpt-html-export-clean.jpg" aria-label="无声录屏：选择 HTML 导出并在离线网页打开目录和标记"><source src="/images/outlinesave-guide/chatgpt-html-export-clean.mp4" type="video/mp4"></video>
 
-*这里演示从插件菜单选 HTML，再切到导出的离线页看书签和标记。下载等待没有完整录进去。*
 
 [打开中文 HTML 样例](https://wisteriasoftware.uk/democn)，不用安装插件，就能试着搜「净节省」或点一个目录标题。想导出自己的聊天，可以跟着[离线 HTML 导出教程](/Outline/outline/offline-html-export/)操作。
