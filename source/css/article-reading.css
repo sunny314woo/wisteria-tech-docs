@@ -81,3 +81,10 @@ body[data-page=reader] .directory-toggle{display:none;align-items:center;gap:5px
 .directory-shade{touch-action:none}
 
 .document .prose [id]{scroll-margin-top:12px}
+
+/* Desktop extension store links, scoped to the explicit install group. */
+.prose .outlinesave-install{display:flex;flex-wrap:wrap;gap:.625rem;margin:1rem 0 1.125rem}
+.prose .outlinesave-install a{box-sizing:border-box;display:inline-flex;align-items:center;gap:.5rem;min-block-size:44px;max-inline-size:100%;padding:.5rem .75rem;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--text);font-size:.875rem;font-weight:600;line-height:1.35;text-decoration:none}
+.prose .outlinesave-install a:hover{border-color:var(--brand);color:var(--brand)}
+.prose .outlinesave-install a:focus-visible{outline:2px solid var(--brand);outline-offset:3px}
+.prose .outlinesave-install img{display:block;flex:none;width:24px;height:24px;margin:0}
