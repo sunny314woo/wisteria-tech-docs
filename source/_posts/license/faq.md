@@ -24,4 +24,4 @@ lang: zh-CN
 
 ### License 可以迁移到新设备吗？
 
-可以。先在原设备上执行 Deactivate，然后在新设备上 Activate。
+可以。一个 OutlineSave Pro 激活码支持在 3 台设备上使用。换设备时，在新设备上用原激活码激活即可，不必先在旧设备上手动解绑。具体操作见 [OutlineSave Pro 激活教程](/License/license/activate-pro-license/)。
