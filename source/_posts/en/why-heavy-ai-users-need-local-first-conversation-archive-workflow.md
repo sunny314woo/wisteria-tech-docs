@@ -31,7 +31,11 @@ That's part of why I made OutlineSave work with very long chats and added [LaTeX
 
 ## Some records I couldn't see. Some notes I couldn't move.
 
-Once I went looking for my early purchase history in a game I'll call “Yuan…”. The history screen only showed the previous six months. The amount I'd spent wasn't the point. I wanted to jog my memory about that stretch of time, and the timeline just stopped. It felt like a piece of my own memory had been cut out, with no way to go back and check it.
+Once I went looking for my early purchase history in a game I'll call “Yuan…”. The history screen only showed the previous six months. The amount I'd spent wasn't the point. I wanted to jog my memory about that stretch of time, and the timeline just stopped. I could still remember making some of those purchases, but I couldn't find the record of them.
+
+I wasn't ready to let it go. I tried asking customer support and looked up [the Chinese Ministry of Culture notice I'd found](https://www.mct.gov.cn/whzx/ggtz/201612/t20161205_695627.htm). It called for keeping top-up and spending records for at least 180 days, not deleting them after that. After all that, I still hadn't found the records I wanted. I was angry. Then it hit me that I hadn't kept a copy myself. When I couldn't find the records on the platform, it felt as though a piece of my memory was missing. I'd lived through it, but I couldn't go back and see the details.
+
+That was when I realized how much a record matters. It's not just for checking what you spent. It gives you something to come back to when you want to put that memory together again. It's like opening a childhood diary years later. Sometimes a few lines bring back a moment that moved you, one you'd forgotten until you read it again.
 
 I had a different problem with the international edition of a cloud notebook I'll call “Yinxiang…”. My notes were still there, and I could export them. But the format was tied to the old app, and I couldn't move those notes straight into another notebook and pick up where I'd left off. After putting in all the work to organize them, I was spending time on formats just to move them somewhere else. Having an export file wasn't the same as being able to take my notes with me.
 
