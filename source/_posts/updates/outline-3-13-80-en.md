@@ -14,6 +14,7 @@ categories:
 tags:
   - OutlineSave
   - PDF Export
+  - Product Updates
 lang: en
 article_type: 产品更新
 pin: 90

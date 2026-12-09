@@ -14,8 +14,7 @@ const header=html=>html.match(/<header class="site-header">[\s\S]*?<\/header>/)?
 const home=fs.readFileSync(path.join(root,'index.html'),'utf8');
 const expectedHeader=header(home);assert(expectedHeader,'Shared home header missing');
 const releaseHub=parseDocument(fs.readFileSync(path.join(root,'updates/index.html'),'utf8'));
-const releaseFeature=byClass(releaseHub,'wt-docs-utility-feature')[0];
-const currentRelease=find(releaseFeature,node=>node.name==='a')[0].attribs.href;
+const currentRelease=byClass(releaseHub,'post-link')[0]?.attribs.href || '';
 assert.match(currentRelease,/^\/Updates\/outline\/\d+-\d+-\d+\/$/,'Missing current Chinese release link');
 const broken=[];let interiorCount=0,linkCount=0;
 for(const file of htmlFiles){
@@ -50,7 +49,7 @@ for(const file of htmlFiles){
       rows.forEach(row=>{assert.equal(find(row,node=>node.name==='p').length,0,'Article summary in compact list');assert.equal(find(row,node=>node.name==='time').length,1,'Missing update date');});
       if(relative==='articles/index.html'){
         const titles=rows.slice(0,2).map(row=>dom.textContent(byClass(row,'post-title')[0]));
-        assert(titles[0].includes('怎么用'),'Usage guide is not first');assert.equal(byClass(rows[1],'post-title')[0].attribs.href,currentRelease,'Current update is not second');
+        assert(titles[0].includes('怎么用'),'Usage guide is not first');assert.equal(byClass(rows[1],'post-link')[0].attribs.href,currentRelease,'Current update is not second');
         assert.equal(rows.filter(row=>row.attribs.class.includes('is-pinned')).length,2,'Expected two pinned articles');
         assert(byClass(tree,'tag-filter').length>=41,'Missing existing tags');
       }
