@@ -1,9 +1,9 @@
 ---
 title: "ChatGPT 彩色书签怎么用？颜色筛选与 HTML/PDF 重点导出"
 date: 2026-11-23 23:05:00
-updated: 2026-11-23 23:05:00
+updated: 2026-12-09 16:26:00
 permalink: Product-Docs/zh/chatgpt-colored-bookmarks-filter-export/
-description: "ChatGPT 长对话如何添加彩色书签、按红黄绿筛选并只导出重点？介绍 Outlinesave 的默认未分类书签、两级星标、HTML/PDF 选择性导出，以及导出后目录保留书签颜色。"
+description: "ChatGPT 长对话如何添加彩色书签、按红黄绿筛选并只导出重点？介绍 OutlineSave 的默认未分类书签、两级星标、HTML/PDF 选择性导出，以及导出后目录保留书签颜色。"
 keywords:
   - ChatGPT 彩色书签
   - ChatGPT 书签颜色筛选
@@ -11,14 +11,14 @@ keywords:
   - ChatGPT 只导出书签
   - ChatGPT 重点内容导出 PDF
   - ChatGPT 筛选导出 HTML
-  - Outlinesave
+  - OutlineSave
 article_type: 常见问题
 translation_key: chatgpt-colored-bookmarks-filter-export
 categories:
   - FAQ
 tags:
   - ChatGPT
-  - Outlinesave
+  - OutlineSave
   - 彩色书签
   - 书签筛选
   - PDF 导出
@@ -26,11 +26,11 @@ tags:
 lang: zh-CN
 ---
 
-Outlinesave 支持给 ChatGPT 长对话添加彩色书签、按颜色筛选，再将符合条件的问答**单独导出为 HTML 或 PDF**。**导出文件的目录也会保留书签及颜色标记**，便于离线定位、阅读和复习。
+OutlineSave 支持给 ChatGPT 长对话添加彩色书签、按颜色筛选，再将符合条件的问答**单独导出为 HTML 或 PDF**。**导出文件的目录也会保留书签及颜色标记**，便于离线定位、阅读和复习。
 
 ## 1. 如何给 ChatGPT 的目录添加彩色书签？
 
-Outlinesave 的两级目录支持分别标记：
+OutlineSave 的两级目录支持分别标记：
 
 - **一级书签**：标记用户提问对应的问答轮次。
 - **二级星标**：标记 AI 回答中的某个标题或章节。
@@ -41,6 +41,8 @@ Outlinesave 的两级目录支持分别标记：
 2. **再次点击**已点亮的图标，打开书签颜色选择器。
 3. 根据自己的分类习惯，选择**红色、黄色或绿色**。
 4. 如果要取消书签，选择器中点击**普通书签图标**（二级标题对应取消星标）。
+
+![点击已点亮的目录书签后出现的红、黄、绿色选择器](/images/outlinesave-workflows/bookmark-colors.png)
 
 修改书签颜色无需先删除原书签。书签颜色也不会改变正文已有的高亮颜色。
 
@@ -65,7 +67,7 @@ Outlinesave 的两级目录支持分别标记：
 
 ## 3. 如何按书签颜色筛选长对话？
 
-点击 Outlinesave 目录**顶部的书签筛选按钮**，可以选择：
+点击 OutlineSave 目录**顶部的书签筛选按钮**，可以选择：
 
 - **全部书签**：所有已经点亮的一级书签和二级星标，包括未分类。
 - **红色**：仅查看与红色书签相关的目录条目。
@@ -85,14 +87,18 @@ Outlinesave 的两级目录支持分别标记：
 1. 给重要的一级问题或二级标题添加书签。
 2. 按需要选择红、黄、绿三种颜色，或者保留未分类状态。
 3. 点击顶部书签筛选按钮，选择**全部书签**或指定颜色。
-4. 打开 Outlinesave 的**导出菜单**。
+4. 打开 OutlineSave 的**导出菜单**。
 5. 选择 **HTML · 当前书签筛选**，或 **PDF · 当前书签筛选**。
+
+![开启书签筛选后，下载菜单提供 PDF 当前筛选和 HTML 筛选书签](/images/outlinesave-workflows/bookmark-export.png)
 
 例如，先把待解决的问题标为红色，再筛选红色并导出 PDF，就可以保留这部分相关问答，而不必导出全部讨论。
 
 **注意：**筛选后的导出以**完整的一级问答轮次**为单位；不是只保存书签标题，也不是只截取一段被高亮的文字。
 
 ## 5. 开启书签筛选后，还能导出完整对话吗？
+
+![关闭筛选时的下载菜单，HTML 和 PDF 下载整段聊天](/images/outlinesave-workflows/whole-export.png)
 
 **可以。**在书签筛选状态下，导出菜单仍提供完整对话与当前筛选范围两种选择：
 
@@ -156,10 +162,12 @@ PDF 导出同样保留相关的一级、二级目录结构及书签颜色信息�
 
 ## 相关教程
 
+- [如何给正文加高亮、划线和备注？](/Product-Docs/zh/highlight-underline-add-notes-chatgpt/)
+
 - [ChatGPT 书签如何备份和恢复？](/Product-Docs/zh/chatgpt-bookmark-backup-restore/)
-- [Outlinesave 书签、高亮与目录使用指南](/Outline/outline/bookmarks-and-highlights/)
+- [OutlineSave 书签、高亮与目录使用指南](/Outline/outline/bookmarks-and-highlights/)
 - [如何保存可搜索的离线 HTML？](/Outline/outline/offline-html-export/)
 - [Read this FAQ in English](/Product-Docs/en/chatgpt-colored-bookmarks-filter-export/)
-- [Outlinesave Chrome 应用商店](https://chromewebstore.google.com/detail/opbngifmlnoahbhjhgmngkggedlofddj)
+- [OutlineSave Chrome 应用商店](https://chromewebstore.google.com/detail/opbngifmlnoahbhjhgmngkggedlofddj)
 
-*功能核对日期：2026 年 11 月 23 日。具体界面、可用功能和导出权益以当前插件版本为准。*
+*截图为实际扩展界面，当前按钮文案和可选颜色以你安装的版本为准。*
