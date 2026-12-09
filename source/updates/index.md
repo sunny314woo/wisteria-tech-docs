@@ -13,10 +13,11 @@ description: "Wisteria Software 官方产品更新公告与历史版本记录，
   <p>这里记录 Wisteria Software 产品已经发布的变化。计划中的功能、审核中的版本和尚未发布的权益调整，不会提前写成已上线。</p>
   <div class="wt-docs-utility-feature">
     <small>OutlineSave · 已发布版本重点</small>
-    <h2>3.11.0 — 导出额度与免费目录范围调整</h2>
-    <p>2026年11月。免费 HTML/PDF 每周共用 3 次导出额度，每周一恢复；每个对话前 100 条目录可跳转，并优化导航稳定性和部分 UI。</p>
-    <a href="/Updates/outline/3-11-0/">查看本次更新说明 →</a>
+    <h2>3.13.80 — 点 PDF 直接导出</h2>
+    <p>已在 Chrome 发布。点击 PDF 即可导出，字号和目录选项下次自动沿用。</p>
+    <a href="/Updates/outline/3-13-80/">查看本次更新说明 →</a>
   </div>
+  <p><a href="/Changelog/changelog/outline-changelog/">OutlineSave 历史版本</a> · <a href="/Updates/outline/3-11-0/">3.11.0 更新说明</a></p>
   <h2>其他产品</h2>
   <p><a href="/Changelog/changelog/inbox-changelog/">Inbox 更新日志</a> · <a href="/help/">使用教程与帮助</a></p>
   <h2>如何获取新版本</h2>
@@ -26,7 +27,8 @@ description: "Wisteria Software 官方产品更新公告与历史版本记录，
 <div class="wt-home-lang-en" lang="en">
   <p class="wt-docs-breadcrumb"><a href="/">Home</a> / Release notes</p>
   <h1>Product release notes</h1><p>Verified, published changes to Wisteria Software products. Planned or review-pending changes are not presented as shipped.</p>
-  <div class="wt-docs-utility-feature"><small>OutlineSave · PUBLISHED RELEASE HIGHLIGHT</small><h2>3.11.0 — Export credits and Free outline access</h2><p>November 2026. Free users share 3 HTML/PDF exports per week and can navigate the first 100 entries per chat, with navigation stability and UI improvements.</p><a href="/Updates/en/outline/3-11-0/">Read this update →</a></div>
+  <div class="wt-docs-utility-feature"><small>OutlineSave · PUBLISHED RELEASE HIGHLIGHT</small><h2>3.13.80 — One-click PDF export</h2><p>Available on Chrome. Click PDF to start exporting, with your saved text size and table-of-contents settings.</p><a href="/Updates/en/outline/3-13-80/">Read this update →</a></div>
+  <p><a href="/Changelog/changelog/outline-changelog/">OutlineSave version history</a> · <a href="/Updates/en/outline/3-11-0/">3.11.0 release notes</a></p>
   <h2>Other products</h2><p><a href="/Changelog/changelog/inbox-changelog/">Inbox changelog</a> · <a href="/help/">Guides &amp; help</a></p>
   <h2>Getting updates</h2><p>Chrome extensions usually update through the browser store. Check the version number in your extension; store rollout times can vary.</p>
   <p>When a released update changes Free or PRO entitlements, we will document the effective rules and existing-license protections here.</p>

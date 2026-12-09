@@ -19,7 +19,6 @@ tags:
   - PDF 导出
 lang: zh-CN
 article_type: 产品更新
-pin: 90
 translation_key: outline-3-11-0
 ---
 
