@@ -27,7 +27,7 @@ I started building OutlineSave in early 2025. When I was developing something, I
 
 My husband is a math professor. He often works through a derivation with AI over many messages. When he needs to check which assumption he used a few steps earlier, he has to find that answer first. And once he finds an equation, he needs the source he can paste into a note.
 
-That's part of why I made OutlineSave work with very long chats and added [LaTeX and Markdown copy](/Product-Docs/en/copy-chatgpt-latex-markdown-selection/). The two-level outline lists my questions and the headings in the answers. I use it to find an old plan; he uses it to revisit a derivation. For one equation there's a TeX button. If the surrounding explanation matters too, we can copy the selected passage as Markdown.
+That's part of why I made OutlineSave work with very long chats and added [LaTeX and Markdown copy](/Product-Docs/en/copy-chatgpt-latex-markdown-selection/). The two-level outline lists my questions and the headings in the answers. I wanted to find old plans; he needed a way to revisit a derivation. For one equation there's a TeX button. If the surrounding explanation matters too, the selected passage can be copied as Markdown.
 
 ## Why I keep a copy of the file
 
