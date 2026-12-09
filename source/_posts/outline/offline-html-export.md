@@ -1,8 +1,8 @@
 ---
 title: "ChatGPT 怎么导出 HTML？保存成可搜索的单个离线网页"
 date: 2026-09-17 17:15:00
-updated: 2026-09-17 19:50:00
-description: "ChatGPT 怎么导出 HTML 并离线保存？Outlinesave 可把普通对话导出为可搜索的单个 HTML 知识页，保留目录、Bookmark、标注和丰富内容，方便本地长期阅读。"
+updated: 2026-12-09 16:40:00
+description: "ChatGPT 怎么导出 HTML 并离线保存？OutlineSave 可把普通对话导出为可搜索的单个 HTML 知识页，保留目录、Bookmark、标注和丰富内容，方便本地长期阅读。"
 keywords:
   - ChatGPT 怎么导出 HTML
   - ChatGPT 导出 HTML
@@ -10,12 +10,12 @@ keywords:
   - ChatGPT 离线保存
   - ChatGPT 单个 HTML
   - ChatGPT 本地备份
-  - Outlinesave
+  - OutlineSave
 permalink: Outline/outline/offline-html-export/
 categories:
   - 产品指南
 tags:
-  - Outlinesave
+  - OutlineSave
   - HTML 导出
   - ChatGPT
   - 离线保存
@@ -25,19 +25,21 @@ lang: zh-CN
 
 ## ChatGPT 怎么导出成离线 HTML？
 
-可以用 Outlinesave 把 ChatGPT conversation 保存成**可搜索、可直接用浏览器打开的离线 HTML 知识页**。对于不需要额外打包外部资源的普通对话，最终就是一个 `.html` 文件；目录、Bookmark 和标注结构也可以随离线页面保留。
+可以用 OutlineSave 把 ChatGPT conversation 保存成**可搜索、可直接用浏览器打开的离线 HTML 知识页**。对于不需要额外打包外部资源的普通对话，最终就是一个 `.html` 文件；目录、Bookmark 和标注结构也可以随离线页面保留。
 
-如果 conversation 含有需要额外保存的附件、图片或其他资源，Outlinesave 可能把 HTML 与资源一起打包，以内容完整为优先，而不是强行承诺所有情况永远只有一个文件。
+如果 conversation 含有需要额外保存的附件、图片或其他资源，OutlineSave 可能把 HTML 与资源一起打包，以内容完整为优先，而不是强行承诺所有情况永远只有一个文件。
 
 ## 如何导出 HTML？
 
-打开需要保存的 ChatGPT conversation，从 Outlinesave Quick Toolbar 或 Full Outline 打开导出菜单，选择 HTML。
+如果聊天很长，下载后请核对首、中、尾的内容，别只看文件能不能打开。可以照着[长对话 HTML 导出检查清单](/Product-Docs/zh/export-single-chatgpt-conversation-standalone-html/)做。
 
-Outlinesave 会先准备 conversation 数据，再生成离线页面。超长对话可能需要等待，因为当前 ChatGPT 页面不一定已经挂载全部历史内容。导出过程中不要切换到另一个 conversation。
+打开需要保存的 ChatGPT conversation，从 OutlineSave Quick Toolbar 或 Full Outline 打开导出菜单，选择 HTML。
+
+OutlineSave 会先准备 conversation 数据，再生成离线页面。超长对话可能需要等待，因为当前 ChatGPT 页面不一定已经挂载全部历史内容。导出过程中不要切换到另一个 conversation。
 
 ## 为什么“单个 HTML”有价值？
 
-普通网页保存经常产生 HTML + 资源文件夹，移动或备份时容易漏文件。Outlinesave 的常规 HTML 导出以 single-file HTML 为目标，因此普通无额外资源的 conversation 只需要管理一个 `.html`。
+普通网页保存经常产生 HTML + 资源文件夹，移动或备份时容易漏文件。OutlineSave 的常规 HTML 导出以 single-file HTML 为目标，因此普通无额外资源的 conversation 只需要管理一个 `.html`。
 
 它可以放在电脑、本地资料目录、移动硬盘或 NAS，以后直接用浏览器打开，不需要重新进入原来的 ChatGPT conversation。
 
@@ -68,13 +70,13 @@ Outlinesave 会先准备 conversation 数据，再生成离线页面。超长对
 
 ## HTML 导出会上传聊天吗？
 
-普通本地 HTML 导出遵循 Outlinesave 的 local-first 设计，不要求把 AI conversation 上传到 Outlinesave 自己的聊天存储服务器。
+普通本地 HTML 导出遵循 OutlineSave 的 local-first 设计，不要求把 AI conversation 上传到 OutlineSave 自己的聊天存储服务器。
 
 只有当你主动选择 Google Drive、Inbox 等其他目标时，才会执行对应的连接工作流。
 
 ## HTML 导出需要付费吗？
 
-HTML 是有独立使用额度的高级导出能力。符合条件的用户首次使用时当前版本可启动 7 天 Pro Trial；Free 用户也有 HTML 免费使用额度。具体剩余额度、Trial 和商业规则应以扩展当前界面为准，因为这些规则可能调整。
+免费版 HTML 与 PDF 合计每周可导出 3 次。两种格式共用额度，以当前扩展显示为准。
 
 ## 常见问题
 
@@ -84,7 +86,7 @@ HTML 是有独立使用额度的高级导出能力。符合条件的用户首次
 
 ### 为什么有时不是单个 `.html`？
 
-如果原 conversation 有需要额外保存的资源，Outlinesave 可能把 HTML 与相关资源一起打包，以避免附件或内容丢失。
+如果原 conversation 有需要额外保存的资源，OutlineSave 可能把 HTML 与相关资源一起打包，以避免附件或内容丢失。
 
 ### 我只想保存几个关键回答怎么办？
 
@@ -96,4 +98,4 @@ HTML 是有独立使用额度的高级导出能力。符合条件的用户首次
 
 推荐流程：**长对话 → Outline 定位 → Highlight / Note → Bookmark → Filter → 离线 HTML。**
 
-*Outlinesave is developed by Wisteria Software.*
+*OutlineSave is developed by Wisteria Software.*
