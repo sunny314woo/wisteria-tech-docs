@@ -1,23 +1,23 @@
 ---
 title: "How to Filter ChatGPT Bookmarks by Color and Export HTML or PDF"
 date: 2026-11-23 23:05:00
-updated: 2026-11-23 23:05:00
+updated: 2026-12-09 16:26:00
 permalink: Product-Docs/en/chatgpt-colored-bookmarks-filter-export/
-description: "Learn how to use colored ChatGPT bookmarks in Outlinesave: unclassified marks, red/yellow/green filters, selective HTML or PDF export, and colored bookmarks retained in exported contents."
+description: "Learn how to use colored ChatGPT bookmarks in OutlineSave: unclassified marks, red/yellow/green filters, selective HTML or PDF export, and colored bookmarks retained in exported contents."
 keywords:
   - colored ChatGPT bookmarks
   - filter ChatGPT bookmarks by color
   - export bookmarked ChatGPT messages
   - export ChatGPT bookmarks to PDF
   - ChatGPT offline HTML bookmark colors
-  - Outlinesave bookmark filter
+  - OutlineSave bookmark filter
 article_type: 常见问题
 translation_key: chatgpt-colored-bookmarks-filter-export
 categories:
   - FAQ
 tags:
   - ChatGPT
-  - Outlinesave
+  - OutlineSave
   - Colored Bookmarks
   - Bookmark Filter
   - HTML Export
@@ -25,11 +25,11 @@ tags:
 lang: en
 ---
 
-Outlinesave lets you **bookmark important ChatGPT questions and AI headings, filter bookmarks by color, and export the matching turns to HTML or PDF**. **The exported file's table of contents also retains bookmark markers and their colors**, making your selections useful beyond the live chat.
+OutlineSave lets you **bookmark important ChatGPT questions and AI headings, filter bookmarks by color, and export the matching turns to HTML or PDF**. **The exported file's table of contents also retains bookmark markers and their colors**, making your selections useful beyond the live chat.
 
 ## 1. How do I add colored bookmarks to ChatGPT?
 
-Outlinesave supports two levels of bookmarks:
+OutlineSave supports two levels of bookmarks:
 
 - **First-level bookmark:** Marks a question and its associated answer turn.
 - **Second-level star:** Marks a heading inside an AI answer.
@@ -40,6 +40,8 @@ The interaction is deliberately quick:
 2. **Click the marked icon again** to open the color picker.
 3. Choose **red, yellow, or green**.
 4. To remove the mark, choose the **plain bookmark icon** in the picker (or the corresponding remove-star action for a heading).
+
+![The red, yellow, and green color picker on a marked outline entry](/images/outlinesave-workflows/bookmark-colors.png)
 
 You can change a bookmark's color without removing it first. Bookmark colors are independent of text-highlight colors.
 
@@ -66,7 +68,7 @@ To turn an already colored bookmark back into an unclassified one, remove it and
 
 ## 3. How do I filter bookmarks by color?
 
-Select the **bookmark filter control at the top of the Outlinesave conversation outline**. Its choices are:
+Select the **bookmark filter control at the top of the OutlineSave conversation outline**. Its choices are:
 
 - **All bookmarks:** Every saved first-level bookmark and second-level star, including unclassified ones.
 - **Red:** Outline entries associated with red bookmarks.
@@ -86,14 +88,18 @@ If a ChatGPT conversation contains hundreds of turns but only a few are worth ke
 1. Bookmark important first-level questions or second-level headings.
 2. Optionally assign red, yellow, or green.
 3. Open the top bookmark filter and choose **All bookmarks** or a specific color.
-4. Open the **Outlinesave export menu**.
+4. Open the **OutlineSave export menu**.
 5. Choose **HTML · Current bookmark filter** or **PDF · Current bookmark filter** (labels may vary with the installed language).
+
+![With bookmark filtering enabled, the menu offers PDF Current bookmark filter and HTML Filtered bookmarks](/images/outlinesave-workflows/bookmark-export.png)
 
 For example, mark unresolved issues red, filter to red bookmarks, then export the related turns as a focused PDF.
 
 **Selection is based on complete first-level question-and-answer turns.** A filtered export is not just a list of titles, and it does not isolate only the highlighted words.
 
 ## 5. Can I still export the full conversation while filtering bookmarks?
+
+![Download menu with the filter off, showing whole-conversation HTML and PDF](/images/outlinesave-workflows/whole-export.png)
 
 **Yes.** With bookmark filtering enabled, the export menu offers both full and filtered versions:
 
@@ -110,7 +116,7 @@ Current free export allowances and Pro rights are shown inside the extension.
 
 ## 6. Do exported HTML and PDF files retain colored bookmarks in their table of contents?
 
-**Yes. Colored bookmarks are represented in the exported contents, not only in Outlinesave's live ChatGPT sidebar.**
+**Yes. Colored bookmarks are represented in the exported contents, not only in OutlineSave's live ChatGPT sidebar.**
 
 ### Offline HTML
 
@@ -159,10 +165,12 @@ Read the [ChatGPT bookmark backup and restore FAQ](/Product-Docs/en/chatgpt-book
 
 ## Related guides
 
+- [How to highlight or add notes to a passage](/Product-Docs/en/highlight-underline-add-notes-chatgpt/)
+
 - [How to back up and restore ChatGPT bookmarks](/Product-Docs/en/chatgpt-bookmark-backup-restore/)
 - [How to bookmark important ChatGPT answers](/Product-Docs/en/05-how-to-bookmark-important-chatgpt-answers/)
 - [How to export ChatGPT as searchable offline HTML](/Product-Docs/en/how-to-save-chatgpt-as-searchable-offline-html/)
 - [阅读中文版：彩色书签筛选与 HTML/PDF 导出](/Product-Docs/zh/chatgpt-colored-bookmarks-filter-export/)
-- [Outlinesave on the Chrome Web Store](https://chromewebstore.google.com/detail/opbngifmlnoahbhjhgmngkggedlofddj)
+- [OutlineSave on the Chrome Web Store](https://chromewebstore.google.com/detail/opbngifmlnoahbhjhgmngkggedlofddj)
 
-*Product source reviewed on November 23, 2026. Exact controls, availability, and export entitlements may differ by installed version.*
+*Screenshots show the actual extension interface with account details removed.*

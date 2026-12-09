@@ -23,6 +23,8 @@ lang: zh-CN
 
 ## ChatGPT 怎么加书签？
 
+想标记回答里的几句话？看[高亮、划线和备注的图文步骤](/Product-Docs/zh/highlight-underline-add-notes-chatgpt/)。
+
 可以用 Outlinesave 给 ChatGPT 对话中的**一级 conversation turn 和 AI 回答里的二级标题**添加 Bookmark。书签和目录不是一回事：**目录负责导航整段对话，Bookmark 负责标记真正重要的内容。**之后可以打开 Bookmark Filter 只查看这些重点，并在导出时只保留对应的重要一级轮次。
 
 对于 100、200 甚至更多轮的长对话，这比把整个目录都当成“收藏”更有用。

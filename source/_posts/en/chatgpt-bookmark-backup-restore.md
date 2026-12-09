@@ -1,8 +1,8 @@
 ---
 title: "Will I Lose My ChatGPT Bookmarks? Backup and Restore Guide"
 date: 2026-11-23 22:30:00
-updated: 2026-11-23 22:30:00
-description: "Will reinstalling a Chrome extension delete ChatGPT bookmarks? Learn how Outlinesave stores highlights and notes, enables automatic Google Drive backup, and restores saved annotations."
+updated: 2026-12-09 16:26:00
+description: "Will reinstalling a Chrome extension delete ChatGPT bookmarks? Learn how OutlineSave stores highlights and notes, enables automatic Google Drive backup, and restores saved annotations."
 keywords:
   - ChatGPT bookmarks lost
   - backup ChatGPT bookmarks
@@ -17,7 +17,7 @@ categories:
   - FAQ
 tags:
   - ChatGPT
-  - Outlinesave
+  - OutlineSave
   - Bookmarks
   - Google Drive
   - Backup and Restore
@@ -26,31 +26,33 @@ lang: en
 
 ## Quick answer: Will reinstalling Chrome delete my ChatGPT bookmarks?
 
-**It can.** Outlinesave normally stores ChatGPT bookmarks, highlights, underlines, and notes locally in your browser. Closing Chrome or restarting your computer normally does not remove them. However, **uninstalling the extension, deleting its stored data, or moving to another computer** can leave you without those annotations.
+**It can.** OutlineSave normally stores ChatGPT bookmarks, highlights, underlines, and notes locally in your browser. Closing Chrome or restarting your computer normally does not remove them. However, **uninstalling the extension, deleting its stored data, or moving to another computer** can leave you without those annotations.
 
-Outlinesave now offers **optional automatic backups to your own Google Drive**. Once a backup has completed, you can reinstall the extension, open **Backup & Restore → Backup History**, select a saved backup, and **restore it manually**. Automatic backup is **not** real-time cross-device sync and does **not** back up full ChatGPT conversations.
+OutlineSave now offers **optional automatic backups to your own Google Drive**. Once a backup has completed, you can reinstall the extension, open **Backup & Restore → Backup History**, select a saved backup, and **restore it manually**. Automatic backup is **not** real-time cross-device sync and does **not** back up full ChatGPT conversations.
 
-> **Scope (November 2026):** This article covers the current ChatGPT bookmark and annotation backup workflow in Outlinesave. Do not assume that the same feature is available for every other AI platform. Labels may vary by extension version.
+> **Scope (November 2026):** This article covers the current ChatGPT bookmark and annotation backup workflow in OutlineSave. Do not assume that the same feature is available for every other AI platform. Labels may vary by extension version.
 
 ## Where are my ChatGPT bookmarks stored?
 
-In Outlinesave, bookmarks on top-level prompts or second-level AI headings, along with text highlights, underlines, and notes, are stored locally.
+In OutlineSave, bookmarks on top-level prompts or second-level AI headings, along with text highlights, underlines, and notes, are stored locally.
 
 They are normally still available when you reopen the same conversation in the same browser profile. But **local persistence is not permanent disaster recovery**. Uninstalling the extension, removing its data, deleting the browser profile, or losing the device can put unbacked-up annotations at risk.
 
-![Example of the Outlinesave conversation outline and search interface](/images/homepage/outline-search.webp)
-
-*Illustration: Outlinesave's conversation navigation and search. This is **not** a screenshot of the Google Drive backup or restore interface.*
-
 ## How do I enable automatic Google Drive backup?
 
-1. Open Outlinesave from the **Chrome toolbar**.
+1. Open OutlineSave from the **Chrome toolbar**.
 2. Go to **Backup & Restore**.
 3. In the **Google Drive** section, connect and authorize your own Google account.
 4. Turn on **Enable automatic backup**.
 5. Check the **last successful backup** information. On first setup, confirm that a backup has actually completed.
 
-After supported bookmark or annotation data changes, Outlinesave schedules a backup. **It does not upload after every click in real time.** A closed browser, loss of connectivity, or expired Google authorization can delay backup completion.
+![Open Backup & restore in the Services section](/images/outlinesave-workflows/backup-entry.png)
+
+![Connected Google Drive with the Automatic backup switch and Back up now button](/images/outlinesave-workflows/drive-backup.png)
+
+**Need a backup before reinstalling?** After connecting Google Drive, click **Back up now** and check that the backup completed successfully before removing the extension.
+
+After supported bookmark or annotation data changes, OutlineSave schedules a backup. **It does not upload after every click in real time.** A closed browser, loss of connectivity, or expired Google authorization can delay backup completion.
 
 **Included:** Supported ChatGPT bookmarks (including colours), text highlights, underlines, and related notes.
 
@@ -62,7 +64,7 @@ After supported bookmark or annotation data changes, Outlinesave schedules a bac
 
 To restore from your Google Drive:
 
-1. Install and open Outlinesave, then open **Backup & Restore**.
+1. Install and open OutlineSave, then open **Backup & Restore**.
 2. Connect the **same Google account** used for the original backup.
 3. Select **Backup History**.
 4. **Click the backup history entry itself**, then confirm the restore in the dialog.
@@ -74,7 +76,7 @@ If you previously downloaded a JSON backup, choose **Restore from file** instead
 
 ## Does restoring an older backup overwrite my newer notes?
 
-By default, Outlinesave uses a **merge-based restore**, not an unconditional replacement of all local annotations. When existing entries conflict, the current local data is preserved by default.
+By default, OutlineSave uses a **merge-based restore**, not an unconditional replacement of all local annotations. When existing entries conflict, the current local data is preserved by default.
 
 For example, restoring Monday's backup should not simply erase 20 additional bookmarks you created on Tuesday.
 
@@ -89,15 +91,15 @@ Still verify the result when you have edited annotations independently on multip
 | Restore annotation data into the extension | Manual restore supported | **Not** an annotation restore file |
 | Read, search and navigate offline | Not its purpose | Designed for this |
 
-![Example of an Outlinesave offline HTML knowledge page](/images/homepage/export-preview.jpg)
+![Example of an OutlineSave offline HTML knowledge page](/images/homepage/export-preview.jpg)
 
 *Illustration: An offline HTML export example. This is separate from the Google Drive annotation backup feature.*
 
 For long-running research, legal work, or development projects, consider **both**: annotation backup for recovery and offline HTML for an independently readable archive.
 
-## Does Google Drive backup upload my private conversation to Outlinesave's servers?
+## Does Google Drive backup upload my private conversation to OutlineSave's servers?
 
-Outlinesave does **not** upload the full ChatGPT conversation text to its own servers as part of this backup feature. With automatic backup enabled, the extension writes supported annotation data to **your authorized Google Drive account**.
+OutlineSave does **not** upload the full ChatGPT conversation text to its own servers as part of this backup feature. With automatic backup enabled, the extension writes supported annotation data to **your authorized Google Drive account**.
 
 However, annotations may contain **highlighted text excerpts, personal notes, and bookmark metadata**. Review your information sensitivity before using cloud storage.
 
@@ -117,10 +119,12 @@ For important material:
 
 ## Related guides
 
+- [How to highlight, underline, and add notes](/Product-Docs/en/highlight-underline-add-notes-chatgpt/)
+
 - [How to bookmark important ChatGPT answers](/Product-Docs/en/05-how-to-bookmark-important-chatgpt-answers/)
 - [How to save ChatGPT as searchable offline HTML](/Product-Docs/en/how-to-save-chatgpt-as-searchable-offline-html/)
-- [Outlinesave FAQ and support](/faq/)
+- [OutlineSave FAQ and support](/faq/)
 - [阅读中文版：ChatGPT 书签备份与恢复](/Product-Docs/zh/chatgpt-bookmark-backup-restore/)
-- [Outlinesave on the Chrome Web Store](https://chromewebstore.google.com/detail/opbngifmlnoahbhjhgmngkggedlofddj)
+- [OutlineSave on the Chrome Web Store](https://chromewebstore.google.com/detail/opbngifmlnoahbhjhgmngkggedlofddj)
 
-*Verified against the product source on November 23, 2026. Exact controls may change with future releases.*
+*Screenshots show the actual extension interface with account details removed.*

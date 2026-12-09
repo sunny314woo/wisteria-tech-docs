@@ -23,6 +23,8 @@ lang: zh-CN
 
 ## ChatGPT 怎么导出 Markdown？
 
+只需要复制一小段回答或一个公式？用[选区工具栏的 MD 和 TeX](/Product-Docs/zh/copy-chatgpt-latex-markdown-selection/)。
+
 可以用 Outlinesave 从 ChatGPT 对话的导出菜单生成 Markdown。**没有开启 Bookmark Filter 时导出完整 conversation；开启 Bookmark Filter 后，可以导出被 Bookmark 选中的重要一级 turns。**Markdown 更适合继续编辑、全文搜索、Git 版本管理以及进入自己的 PKM / 本地知识库。
 
 ## 如何导出？
