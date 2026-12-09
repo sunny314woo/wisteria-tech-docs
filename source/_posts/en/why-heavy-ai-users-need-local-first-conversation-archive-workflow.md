@@ -33,8 +33,6 @@ That's part of why I made OutlineSave work with very long chats and added [LaTeX
 
 Once I went looking for my early purchase history in a game I'll call “Yuan…”. The history screen only showed the previous six months. The amount I'd spent wasn't the point. I wanted to jog my memory about that stretch of time, and the timeline just stopped. It felt like a piece of my own memory had been cut out, with no way to go back and check it.
 
-I looked up the rule afterward. The [Chinese Ministry of Culture notice I found](https://www.mct.gov.cn/whzx/ggtz/201612/t20161205_695627.htm) says at least 180 days for top-up and purchase records. That's a minimum, not a cap. What I can say from experience is that the history screen only let me see about six months.
-
 I had a different problem with the international edition of a cloud notebook I'll call “Yinxiang…”. My notes were still there, and I could export them. But the format was tied to the old app, and I couldn't move those notes straight into another notebook and pick up where I'd left off. After putting in all the work to organize them, I was spending time on formats just to move them somewhere else. Having an export file wasn't the same as being able to take my notes with me.
 
 ## I want a copy I can open on my own computer
@@ -48,5 +46,7 @@ AI makes it faster to get information. The slow part is picking out what matters
 3. When I finish a phase: I [save the chat as offline HTML and check its beginning, middle, and end](/Product-Docs/en/how-to-save-chatgpt-as-searchable-offline-html/). I can search the saved body text later. This is an export of one open chat, not a backup of the entire account.
 
 You don't have to move your entire history. Pick one chat you'd hate to lose. Once the export finishes, close the original tab, open the file from your computer, and search for a line you remember. If you can find it there, you know you have a usable copy.
+
+Has something like this happened to you? What did you most want to get back?
 
 [Try an HTML export without installing anything](https://wisteriasoftware.uk/demo) · [OutlineSave](https://wisteriasoftware.uk/outlinesave) · [简体中文](/产品文档/zh/why-heavy-ai-users-need-local-first-archive-workflow/)
