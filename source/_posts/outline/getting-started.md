@@ -24,7 +24,7 @@ share_image: /images/outlinesave-guide/outline-navigation-share.jpg
 share_image_alt: "ChatGPT 长对话中用 OutlineSave 两级目录定位旧回答"
 ---
 
-ChatGPT 长对话太长，找不到以前的回答？**OutlineSave 是 Chrome 和 Microsoft Edge 的浏览器扩展**。它把对话整理成两级目录：一级是你的提问，二级是 AI 回答里的标题。点目录就能跳回对应位置，也可以搜索标题、标记重点，再把对话导出保存。
+**OutlineSave 是一款 Chrome 和 Edge 插件。** 它帮你快速找回 ChatGPT 长对话里的旧问题和回答，并把对话更完整地保存到本地。
 
 **还没安装？** [安装 Chrome 插件](https://chromewebstore.google.com/detail/chatgpt-outline/opbngifmlnoahbhjhgmngkggedlofddj) · [安装 Microsoft Edge 插件](https://microsoftedge.microsoft.com/addons/detail/dnnblbfpllomikclkagegpjlobjjbihe)
 
