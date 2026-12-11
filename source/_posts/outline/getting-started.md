@@ -28,7 +28,9 @@ ChatGPT 长对话太长，找不到以前的回答？**OutlineSave 是 Chrome �
 
 **还没安装？** [安装 Chrome 插件](https://chromewebstore.google.com/detail/chatgpt-outline/opbngifmlnoahbhjhgmngkggedlofddj) · [安装 Microsoft Edge 插件](https://microsoftedge.microsoft.com/addons/detail/dnnblbfpllomikclkagegpjlobjjbihe)
 
-<figure style="margin:1rem auto;text-align:center;width:min(100%,700px)"><video controls muted playsinline preload="none" width="1424" height="854" poster="/images/outlinesave-guide/jump.webp" style="display:block;max-width:100%;height:auto;border-radius:8px" aria-label="OutlineSave 展开两级目录并跳到旧回答"><source src="/images/outlinesave-guide/jump.mp4" type="video/mp4"></video><figcaption style="font-size:.92em;margin-top:.45rem">5 秒演示：从目录跳回旧回答。</figcaption></figure>
+<figure data-guide-demo style="margin:1rem auto;text-align:center;width:min(100%,700px)"><video id="guide-jump-demo" muted loop playsinline preload="none" width="1424" height="854" poster="/images/outlinesave-guide/jump.webp" style="display:block;max-width:100%;height:auto;border-radius:8px" aria-label="OutlineSave 展开两级目录并跳到旧回答"><source src="/images/outlinesave-guide/jump.mp4" type="video/mp4"></video><figcaption style="display:flex;flex-wrap:wrap;gap:.45rem .9rem;align-items:center;justify-content:center;font-size:.92em;margin-top:.45rem"><span>短演示：从目录跳回旧回答。</span><button class="button button-secondary" type="button" data-guide-play aria-controls="guide-jump-demo" hidden>播放演示</button><a href="/images/outlinesave-guide/jump.mp4" data-guide-video-fallback hidden>打开视频</a></figcaption><noscript><a href="/images/outlinesave-guide/jump.mp4">打开视频</a></noscript></figure>
+
+<script defer src="/images/outlinesave-guide/guide-demo.js"></script>
 
 装好后，打开一个**已经有问答的 ChatGPT 对话**，找到聊天页边缘的小圆点或浮动工具栏，就可以开始。不用另开 OutlineSave 网页。以下以 ChatGPT 网页版为例；Gemini、Claude、DeepSeek 的界面和可用功能可能不同。
 
