@@ -32,12 +32,14 @@ share_image_alt: "ChatGPT 长对话中用 OutlineSave 两级目录定位旧回�
 
 <figure data-guide-demo style="margin:1rem auto;text-align:center;width:min(100%,700px)"><video id="guide-jump-demo" muted playsinline tabindex="0" role="button" preload="none" width="1424" height="854" poster="/images/outlinesave-guide/jump.webp" style="display:block;max-width:100%;height:auto;border-radius:8px" aria-label="OutlineSave 展开两级目录并跳到旧回答"><source src="/images/outlinesave-guide/jump.mp4" type="video/mp4"></video><a href="/images/outlinesave-guide/jump.mp4" data-guide-video-fallback hidden>打开视频</a><noscript><a href="/images/outlinesave-guide/jump.mp4">打开视频</a></noscript></figure>
 
-<style>.guide-install{display:flex;flex-wrap:wrap;align-items:center;gap:9px 12px;margin:1rem 0 1.4rem}.guide-install>strong{flex-basis:100%}.prose a.guide-store{display:inline-flex;align-items:center;gap:9px;min-height:49px;padding:9px 16px;border:1px solid #d6cbe7;border-radius:10px;background:#fff;color:#39284e;font-weight:700;text-decoration:none}.prose a.guide-store.primary{background:#7848c0;color:#fff;border-color:#7848c0}.prose a.guide-store.primary:hover{background:#6738ac;color:#fff}.prose a.guide-store:not(.primary):hover{background:#f6f0ff;color:#39284e}.prose .guide-store img{display:block;flex:none;width:24px;height:24px;margin:0;box-shadow:none}.prose [data-guide-demo] video:focus-visible{outline:2px solid #7848c0;outline-offset:3px}@media(max-width:520px){.prose a.guide-store{padding:8px 10px;font-size:1rem}}</style>
-<div class="guide-install"><strong>还没安装？</strong><a class="guide-store primary" href="https://chromewebstore.google.com/detail/chatgpt-outline/opbngifmlnoahbhjhgmngkggedlofddj"><img src="/images/outlinesave-guide/browser-chrome.svg" alt="" width="24" height="24"><span>安装到 Chrome</span></a><a class="guide-store" href="https://microsoftedge.microsoft.com/addons/detail/dnnblbfpllomikclkagegpjlobjjbihe"><img src="/images/outlinesave-guide/browser-edge.svg" alt="" width="24" height="24"><span>安装到 Edge</span></a></div>
+<style>.guide-install{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:9px 12px;margin:1rem 0 1.4rem}.prose a.guide-store{display:inline-flex;align-items:center;gap:9px;min-height:49px;padding:9px 16px;border:1px solid #d6cbe7;border-radius:10px;background:#fff;color:#39284e;font-weight:700;text-decoration:none}.prose a.guide-store:hover{background:#f6f0ff;color:#39284e}.prose .guide-store img{display:block;flex:none;width:24px;height:24px;margin:0;box-shadow:none}.prose [data-guide-demo] video:focus-visible{outline:2px solid #7848c0;outline-offset:3px}@media(max-width:520px){.prose a.guide-store{padding:8px 10px;font-size:1rem}}</style>
+<div class="guide-install"><a class="guide-store" href="https://chromewebstore.google.com/detail/chatgpt-outline/opbngifmlnoahbhjhgmngkggedlofddj"><img src="/images/outlinesave-guide/browser-chrome.svg" alt="" width="24" height="24"><span>安装到 Chrome</span></a><a class="guide-store" href="https://microsoftedge.microsoft.com/addons/detail/dnnblbfpllomikclkagegpjlobjjbihe"><img src="/images/outlinesave-guide/browser-edge.svg" alt="" width="24" height="24"><span>安装到 Edge</span></a></div>
 
 <script defer src="/images/outlinesave-guide/guide-demo.js"></script>
 
-装好后，打开一个**已经有问答的 ChatGPT 对话**，找到聊天页边缘的小圆点或浮动工具栏，就可以开始。不用另开 OutlineSave 网页。以下以 ChatGPT 网页版为例；Gemini、Claude、DeepSeek 的界面和可用功能可能不同。
+**快速开始：**打开一个已有的 AI 聊天对话（例如 ChatGPT），在页面右侧找到 OutlineSave 的浮动工具栏。
+
+**支持平台：**ChatGPT · Gemini · Claude · DeepSeek。
 
 <span id="getting-started" aria-hidden="true"></span>
 <span id="安装与开始使用" aria-hidden="true"></span>
@@ -201,9 +203,13 @@ share_image_alt: "ChatGPT 长对话中用 OutlineSave 两级目录定位旧回�
 
 ## 13. 怎么看插件版本和授权状态？
 
-点浏览器地址栏旁的 OutlineSave 图标。弹窗顶部，**OutlineSave** 名称旁是**版本号**，同一区域会显示当前授权状态，例如**免费版**或 **Pro**。点顶部产品名或状态，可打开账户权益查看详情。也可以在浏览器的**管理扩展程序**里查版本号。
+**看版本和授权状态。** 点浏览器地址栏旁的 OutlineSave 图标。弹窗顶栏里，产品名下面是版本号，右边的标签显示授权状态。
 
-<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:16px 24px;margin:1.1rem 0"><figure style="margin:1.05rem auto;text-align:center;width:min(100%,335px);margin:0;flex:0 1 335px"><a href="/images/outlinesave-guide/popup.webp" style="border:0"><img src="/images/outlinesave-guide/popup.webp" width="664" height="934" loading="lazy" decoding="async" alt="OutlineSave 扩展弹窗，顶部显示版本与 Pro 状态，底部有 Feedback" style="display:block;max-width:100%;height:auto;margin:0 auto;border-radius:8px"></a></figure><p style="flex:0 1 225px;margin:0">看弹窗<strong>顶部</strong>的版本和授权状态；要反馈，点底部的 <strong>Feedback</strong>。</p></div>
+<figure style="margin:.6rem auto;text-align:center;width:min(100%,475px);"><a href="/images/outlinesave-guide/popup-version-strip.webp" style="border:0"><img src="/images/outlinesave-guide/popup-version-strip.webp" alt="OutlineSave 弹窗顶栏，左侧显示 v3.13.81，右侧显示 Pro 1-Year" width="668" height="94" loading="lazy" decoding="async" style="display:block;max-width:100%;height:auto;margin:0 auto;border-radius:8px"></a><figcaption style="font-size:.92em;line-height:1.45;margin-top:.4rem">浏览器弹窗顶栏：左侧是版本号，右侧是授权状态。</figcaption></figure>
+
+**看授权详情。** 回到聊天页，展开目录，点顶部最左边的头像。弹出的账户卡会显示授权类型，有效期也在这里看（如适用）。
+
+<div style="display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:center;gap:12px 22px;margin:1rem 0"><figure style="margin:.6rem auto;text-align:center;width:min(100%,360px);margin:0;flex:0 1 360px;"><a href="/images/outlinesave-guide/outline-avatar-strip.webp" style="border:0"><img src="/images/outlinesave-guide/outline-avatar-strip.webp" alt="OutlineSave 目录工具栏，头像在最左边" width="540" height="99" loading="lazy" decoding="async" style="display:block;max-width:100%;height:auto;margin:0 auto;border-radius:8px"></a><figcaption style="font-size:.92em;line-height:1.45;margin-top:.4rem">点目录顶部最左边的头像。</figcaption></figure><figure style="margin:.6rem auto;text-align:center;width:min(100%,300px);margin:0;flex:0 1 300px;"><a href="/images/outlinesave-guide/opened-account-card.webp" style="border:0"><img src="/images/outlinesave-guide/opened-account-card.webp" alt="展开后的 OutlineSave 账户权益卡，显示终身授权和权益" width="360" height="270" loading="lazy" decoding="async" style="display:block;max-width:100%;height:auto;margin:0 auto;border-radius:8px"></a><figcaption style="font-size:.92em;line-height:1.45;margin-top:.4rem">头像展开后的账户权益卡，此图为终身授权示例。</figcaption></figure></div>
 
 <span id="feedback" aria-hidden="true"></span>
 <span id="问题反馈" aria-hidden="true"></span>
