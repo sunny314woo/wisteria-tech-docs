@@ -30,9 +30,8 @@ We timed how long it took each build to load the complete outline in the same 44
 | Test | 3.13.60 | 3.13.80 |
 | --- | ---: | ---: |
 | Earlier comparison | About 35–37 s | About 41 s |
-| Follow-up on the same Mac | 48.2 s | 39.7 s |
 
-The two comparisons went in different directions. These aren't averages, and 3.13.80 wasn't consistently five seconds slower. I rolled back because sometimes the first few entries would appear and then nothing would change for a while. It looked like the extension had stopped.
+This was one comparison, not an average. I removed a follow-up run because the test environment was not properly isolated. I rolled back because sometimes the first few entries would appear and then nothing would change for a while. It looked like the extension had stopped.
 
 The latest changes to PDF export, how the fixed sidebar makes room for the conversation, and the right-side floating toolbar are paused, not removed as features. I’ll bring those changes back in the next release after checking that outlines load and jumps work reliably across conversation lengths.
 
