@@ -20,6 +20,8 @@ tags:
   - 目录导航
   - 对话导出
 lang: zh-CN
+pin: 100
+translation_key: outline-guide
 author_display: Anna
 author_role: OutlineSave 开发者
 share_image: /images/outlinesave-guide/outline-navigation-share.jpg

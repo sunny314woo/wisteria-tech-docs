@@ -1,8 +1,8 @@
 ---
-title: "How to Organize Long ChatGPT Conversations: Outline, Bookmark, Search & Export"
+title: "How to Organize Long ChatGPT Conversations with OutlineSave"
 date: 2026-09-17 18:05:00
-updated: 2026-09-17 18:05:00
-description: "Learn how to organize long ChatGPT conversations with an outline, bookmarks, highlights, notes, search and filters, then export the useful parts to Markdown or searchable offline HTML with Outlinesave."
+updated: 2026-12-11 23:01:00
+description: "Use OutlineSave in Chrome or Edge to navigate long ChatGPT chats, find old answers, bookmark and highlight key passages, and export to HTML, PDF, Markdown or JSON."
 keywords:
   - organize ChatGPT conversations
   - organize long ChatGPT conversations
@@ -12,153 +12,241 @@ keywords:
   - ChatGPT highlights and notes
   - export ChatGPT conversation
   - save ChatGPT offline
-  - Outlinesave
+  - OutlineSave
 permalink: Product-Docs/en/how-to-organize-long-chatgpt-conversations-with-outlinesave/
 categories:
   - Product Guides
 tags:
-  - Outlinesave
+  - OutlineSave
   - ChatGPT Outline
   - ChatGPT Organization
   - Bookmarks
   - ChatGPT Export
 lang: en
+pin: 100
+translation_key: outline-guide
+author_display: Anna
+author_role: OutlineSave developer
+share_image: /images/outlinesave-guide/outline-navigation-share.jpg
+share_image_alt: "The OutlineSave two-level outline alongside a long ChatGPT conversation"
 ---
 
-## How do you organize a long ChatGPT conversation without endless scrolling?
+<span id="How-do-you-organize-a-long-ChatGPT-conversation-without-endless-scrolling" aria-hidden="true"></span>
+<span id="What-is-OutlineSave-actually-for" aria-hidden="true"></span>
 
-**Quick answer:** use the conversation as a structured knowledge page instead of a flat transcript. Outlinesave adds a two-level outline for navigation, lets you bookmark important turns, highlight or annotate specific text, filter the conversation to what matters, and export it to **Markdown or searchable offline HTML**.
+**OutlineSave is a Chrome and Edge extension for long ChatGPT conversations.** Use it to find earlier prompts and answers, then save a copy of the conversation to your device.
 
-A simple workflow is:
+**Not installed yet?** [Add to Chrome](https://chromewebstore.google.com/detail/chatgpt-outline/opbngifmlnoahbhjhgmngkggedlofddj) · [Add to Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/dnnblbfpllomikclkagegpjlobjjbihe)
 
-**Outline → Find → Highlight / Note → Bookmark → Filter → Export → Reuse.**
+<figure data-guide-demo style="margin:1rem auto;text-align:center;width:min(100%,700px)"><video id="guide-jump-demo" muted loop playsinline preload="none" width="1424" height="854" poster="/images/outlinesave-guide/jump.webp" style="display:block;max-width:100%;height:auto;border-radius:8px" aria-label="Using the two-level OutlineSave outline to jump to an earlier ChatGPT reply"><source src="/images/outlinesave-guide/jump.mp4" type="video/mp4"></video><figcaption style="display:flex;flex-wrap:wrap;gap:.45rem .9rem;align-items:center;justify-content:center;font-size:.92em;margin-top:.45rem"><span>Demo: jump to an earlier answer from the outline.</span><button class="button button-secondary" type="button" data-guide-play data-play-label="Play demo" data-pause-label="Pause demo" aria-controls="guide-jump-demo" hidden>Play demo</button><a href="/images/outlinesave-guide/jump.mp4" data-guide-video-fallback hidden>Open video</a></figcaption><noscript><a href="/images/outlinesave-guide/jump.mp4">Open video</a></noscript></figure>
 
-If you regularly return to long research, coding, study, writing, or planning chats, this workflow helps solve two different problems: **finding an old answer quickly** and **keeping the useful parts after the conversation is over**.
+<script defer src="/images/outlinesave-guide/guide-demo.js"></script>
 
-## 1. Open an existing ChatGPT conversation
+After installing, open a **ChatGPT chat that already has messages**. Look for the dot or floating toolbar along the edge of the chat. There’s no separate OutlineSave page to open. This guide uses ChatGPT on the web; the interface and available features may differ on Gemini, Claude and DeepSeek.
 
-After installing Outlinesave, open a ChatGPT conversation that already contains several turns. The extension also supports other AI platforms, but this guide uses ChatGPT as the main example because interfaces and some capabilities can differ by platform.
+<span id="getting-started" aria-hidden="true"></span>
+<span id="FAQ" aria-hidden="true"></span>
+<span id="1-Open-an-existing-ChatGPT-conversation" aria-hidden="true"></span>
+<span id="7-If-the-OutlineSave-toolbar-disappears-check-its-current-state" aria-hidden="true"></span>
 
-Outlinesave is designed to work on top of the conversation you already have. You do not need to copy the chat into another app just to start organizing it.
+## 1. How do I open the outline?
 
-## 2. Turn the conversation into a navigable outline
+Find the OutlineSave dot or floating toolbar along the edge of the chat page.
 
-Open **Full Outline** from the Outlinesave toolbar.
+- **If you see the dot:** Hover over it; you don’t need to drag. In Flexible mode, the outline opens on hover. If the quick buttons appear first, click the **outline icon**.
+- **If you see the floating toolbar:** Click the **outline icon**. In Fixed mode, hover alone won’t open the sidebar.
+- **If you see neither:** Click the OutlineSave icon next to your browser’s address bar. If it isn’t pinned, open the browser’s puzzle-piece menu and select OutlineSave. Make sure **Floating toolbar** is on, then return to the chat. Refresh the chat if needed.
 
-The first level represents your prompts. Headings inside AI responses can appear as a second level. Instead of scrolling through a long transcript and trying to remember where something appeared, you can scan the structure first and then jump toward the section you need.
+The floating toolbar opens the outline and lets you jump to the previous or next prompt. If it covers a site’s own sidebar, as it may on DeepSeek, click the last button to collapse it to a dot. To hide it entirely, turn off **Floating toolbar** in the extension menu next to the address bar. Turn it back on from the same menu.
 
-This is especially useful when a conversation grows from a short Q&A into a working document with dozens or hundreds of turns.
+<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:16px 24px;margin:1.1rem 0"><figure style="margin:1.05rem auto;text-align:center;width:min(100%,55px);margin:0 0 0 0;flex:none"><a href="/images/outlinesave-guide/toolbar-dots.webp" style="border:0"><img src="/images/outlinesave-guide/toolbar-dots.webp" width="104" height="692" loading="lazy" decoding="async" alt="The OutlineSave edge dot and floating toolbar, with buttons for Outline, Previous, Next, Search, Export and Collapse" style="display:block;max-width:100%;height:auto;margin:0 auto;border-radius:8px"></a></figure><div style="flex:0 1 310px;min-width:0"><strong>Toolbar buttons, top to bottom</strong><ul style="list-style:none;margin:.5rem 0;padding-left:0"><li style="margin:.22em 0"><svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-.16em;margin-right:.35rem" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5h11M9 12h11M9 19h11M4 5h.01M4 12h.01M4 19h.01"/></svg><strong>Outline</strong>: Open the two-level outline.</li><li style="margin:.22em 0"><svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-.16em;margin-right:.35rem" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V4m-7 7 7-7 7 7"/></svg><strong>Previous (K)</strong>: Jump to the previous prompt.</li><li style="margin:.22em 0"><svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-.16em;margin-right:.35rem" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg><strong>Next (J)</strong>: Jump to the next prompt.</li><li style="margin:.22em 0"><svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-.16em;margin-right:.35rem" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 6 5 5"/></svg><strong>Search</strong>: Find prompts or headings in answers.</li><li style="margin:.22em 0"><svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-.16em;margin-right:.35rem" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/></svg><strong>Export</strong>: Choose a download format.</li><li style="margin:.22em 0"><strong>Last button</strong>: Collapse the toolbar to a dot.</li></ul></div></div>
 
-### What happens in very long ChatGPT conversations?
+<span id="toolbar-modes" aria-hidden="true"></span>
 
-ChatGPT may not keep every older message mounted on the page at the same time. In an unusually long conversation, Outlinesave can discover a broader conversation map before every historical message is currently reachable and then progressively help load toward a distant target.
+## 2. How do I switch between Flexible and Fixed modes?
 
-During that discovery/loading phase, outline numbering may temporarily change as more history becomes available. Treat the numbers as final only after loading has completed for the current conversation state.
+Open the outline and click the **pin** at the top. Pinned means Fixed; unpinned means Flexible.
 
-The useful mental model is:
+- **Fixed:** The sidebar stays open when you move away. Click the close button or press **Esc** to close it.
+- **Flexible:** Move away from the outline and its control area, and the sidebar closes after about two seconds. Hover over the dot or the toolbar area on the side where it’s docked to open it again.
 
-**Discover first → Navigate progressively.**
+The pin controls whether the sidebar stays open. It doesn’t add bookmarks or clear the outline.
 
-## 3. Use the outline as a map and bookmarks as your memory
+<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:16px 24px;margin:1.1rem 0"><figure style="margin:1.05rem auto;text-align:center;width:min(100%,390px);margin:0;flex:0 1 390px"><a href="/images/outlinesave-guide/outline-real.webp" style="border:0"><img src="/images/outlinesave-guide/outline-real.webp" width="540" height="290" loading="lazy" decoding="async" alt="The purple pin and close button at the top of the outline" style="display:block;max-width:100%;height:auto;margin:0 auto;border-radius:8px"></a></figure><p style="flex:0 1 230px;margin:0">At the top of the outline, a <strong>purple pin</strong> means Fixed mode is on. Click <strong>×</strong> to close the sidebar.</p></div>
 
-An outline and a bookmark solve different problems.
+<span id="outline-loading" aria-hidden="true"></span>
+<span id="2-Turn-the-conversation-into-a-navigable-outline" aria-hidden="true"></span>
+<span id="What-happens-in-very-long-ChatGPT-conversations" aria-hidden="true"></span>
+<span id="Does-OutlineSave-work-if-ChatGPT-changes-its-interface" aria-hidden="true"></span>
 
-**Outline answers: “Where is it?”**  
-**Bookmark answers: “What matters?”**
+## 3. Why is my ChatGPT outline incomplete? How can I tell when it’s ready?
 
-You can bookmark important top-level turns and useful second-level headings. Then use **Bookmark Filter** to reduce a very long outline to the parts you deliberately marked for later.
+**Seeing the first few entries doesn’t mean the outline is complete.** Wait for the loading message to disappear and check that there’s no **Continue loading** button or error. There’s no need to scroll to the top of the chat to check.
 
-For example, a 200-turn research chat may contain only 8–12 decisions, explanations, code solutions, or references you truly want to revisit. The full outline helps you find them; bookmarks help you keep them visible.
+- **Dark entries:** The matching text is already loaded. **Gray entries:** The extension has found the entry but the text hasn’t loaded yet, so jumping there can take a moment.
+- **New prompts:** They appear at the bottom of the outline. Headings from the answer are added once the response is generated. If new entries don’t appear, first turn off the bookmark filter.
 
-## 4. Highlight, underline and add notes to important text
+If it’s **ChatGPT’s own sidebar** that’s missing or incomplete, see [what to do when the ChatGPT outline is incomplete](/Product-Docs/en/faq-chatgpt-outline-incomplete-long-conversation/).
 
-Bookmarks are useful for important locations. **Highlight** and **Underline** are better for specific sentences or passages, while **Notes** let you add your own interpretation, question or next action.
+<span id="outline-jump" aria-hidden="true"></span>
+<span id="What-is-the-best-way-to-find-an-old-answer-in-a-long-ChatGPT-conversation" aria-hidden="true"></span>
+<span id="A-good-first-workflow-to-try" aria-hidden="true"></span>
 
-A practical reading workflow is:
+## 4. How do I navigate a long ChatGPT chat and jump back to an answer?
 
-**Bookmark the important answer → Highlight the key sentence → Add a note → Return later through filters.**
+- **Jump to a prompt:** Click it in the first level of the outline to return to that exchange.
+- **Jump to a section of an answer:** Click the small **triangle** next to the entry, then select a heading. Use the **plus button** at the top to expand headings across entries. Answers without recognizable headings won’t have a second level.
+- **Jump much farther back:** If the entry isn’t ready, wait for the outline to finish loading. If you see a status message while jumping, let the extension find the original text before selecting another entry.
 
-This makes a long AI conversation behave more like material you can study and review instead of something you read once and lose in the chat history.
+<span id="outline-search" aria-hidden="true"></span>
+<span id="5-Search-and-filter-before-scrolling" aria-hidden="true"></span>
 
-## 5. Search and filter before scrolling
+## 5. How do I search the outline for a keyword?
 
-When a conversation becomes long, scrolling should not be your primary retrieval method.
+Click the **magnifying glass** at the top of the outline, type a keyword and select a result to jump there.
 
-Use the outline to understand structure, search when you remember a term, and filters when you remember that you previously marked something. These methods complement each other:
+**What does it search?** Prompts and headings from answers in the current conversation, not the full message text. If an older result isn’t loaded yet, let the extension finish locating it. You don’t need to switch to ChatGPT’s search yourself.
 
-- **Outline:** find by structure.
-- **Search:** find by words or content.
-- **Bookmark Filter:** find what you previously decided was important.
-- **Highlights / Notes:** return to specific annotated material.
+<span id="annotations" aria-hidden="true"></span>
+<span id="4-Highlight-underline-and-add-notes-to-important-text" aria-hidden="true"></span>
 
-This distinction matters because “I know roughly where it was,” “I remember a keyword,” and “I know I saved it” are three different retrieval situations.
+## 6. How do I underline, highlight or add a note?
 
-## 6. Export ChatGPT to Markdown or searchable offline HTML
+**Turn on the selection toolbar first.** Click the OutlineSave icon next to the browser’s address bar and switch on **Selection toolbar**. Then return to the chat and select some text.
 
-Once the useful material is organized, choose the export format based on what you want to do next.
+- **Underline or highlight:** Click the button for the style you want, then pick a color.
+- **Add a note:** Click the purple speech-bubble icon, type your note, and press **Enter** to save it.
 
-### Choose Markdown when you want to edit or reuse the text
+If the toolbar doesn’t appear, check that the switch is on and try selecting ordinary text in the message.
 
-Markdown is a good fit for PKM tools, Git repositories, local notes, writing workflows and other text-based systems.
+<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:16px 26px;margin:1.1rem 0"><figure style="margin:0;text-align:center;flex:0 0 115px"><img src="/images/outlinesave-guide/note-button.webp" alt="The purple speech-bubble note button in the selection toolbar" width="70" height="59" loading="lazy" style="width:70px;height:auto;margin:auto"><figcaption style="font-size:.92em;margin-top:.35rem">1. Click the note button</figcaption></figure><figure style="margin:0;text-align:center;flex:0 1 286px"><a href="/images/outlinesave-guide/note.webp" style="border:0"><img src="/images/outlinesave-guide/note.webp" alt="The note field, with “Enter saves” shown below" width="286" height="170" loading="lazy" style="max-width:100%;height:auto;margin:auto"></a><figcaption style="font-size:.92em;margin-top:.35rem">2. Type your note and press Enter</figcaption></figure></div>
 
-### Choose offline HTML when you want a browsable knowledge page
+<span id="copy-formulas" aria-hidden="true"></span>
 
-Offline HTML is better when you want to keep a richer, browser-readable copy with navigation and annotations. For a normal conversation without extra resources that need separate preservation, Outlinesave can create a single `.html` file. When external resources need to be preserved, the export may package the HTML with those resources instead.
+## 7. How do I copy a math formula or Markdown?
 
-The exported HTML is designed for later retrieval: open it locally in a browser and use the preserved structure and search rather than reopening ChatGPT and scrolling through the original thread.
+With **Selection toolbar** on:
 
-### Can I export only bookmarked ChatGPT answers?
+- **Copy a formula:** Select the whole formula, then click **TeX** to copy it as LaTeX.
+- **Copy Markdown:** Select what you want to copy, then click **MD**.
 
-Yes. Bookmark Filter can also define a focused export view. You can export the full conversation, or filter to bookmarked material first and export a smaller set of important top-level turns with the necessary context.
+If **TeX** doesn’t appear, try selecting the complete formula. The button only shows when the extension recognizes a formula.
 
-## 7. If the Outlinesave toolbar disappears, check its current state
+<figure style="margin:1.05rem auto;text-align:center;width:min(100%,470px);"><a href="/images/outlinesave-guide/copy-buttons.webp" style="border:0"><img src="/images/outlinesave-guide/copy-buttons.webp" width="136" height="55" loading="lazy" decoding="async" alt="The MD and TeX buttons on the selection toolbar" style="display:block;max-width:100%;height:auto;margin:0 auto;border-radius:8px"></a><figcaption style="font-size:.92em;text-align:center;line-height:1.45;margin-top:.45rem">MD copies Markdown; TeX copies recognized formulas.</figcaption></figure>
 
-The page controls are easiest to understand as four states:
+<span id="add-bookmarks" aria-hidden="true"></span>
+<span id="3-Use-the-outline-as-a-map-and-bookmarks-as-your-memory" aria-hidden="true"></span>
+<span id="Is-OutlineSave-only-useful-for-very-long-chats" aria-hidden="true"></span>
 
-**Hidden → Edge Button → Quick Toolbar → Full Outline**
+## 8. How do I bookmark a prompt or a heading in an answer?
 
-If the toolbar is only folded to the edge, click the **Edge Button** to restore the Quick Toolbar. If the floating toolbar was completely disabled from the extension popup, reopen the popup and enable it again.
+- **Bookmark an exchange:** Click the **bookmark icon** on the far right of the prompt.
+- **Bookmark a section:** Click the triangle to show the answer’s headings, then click the **star** next to the heading you want. You don’t need to bookmark the whole exchange first.
 
-## 8. Does Outlinesave upload my ChatGPT conversations?
+The first click marks the entry in purple, meaning it hasn’t been assigned a color. Click the marked icon again to choose red, yellow or green, or to remove the bookmark.
 
-Outlinesave follows a **local-first** approach. It does not require an Outlinesave user account for ordinary outline, annotation and local-export workflows, and it does not upload your AI conversation to an Outlinesave conversation-storage service just to provide those features.
+<figure style="margin:1.05rem auto;text-align:center;width:min(100%,320px);"><a href="/images/outlinesave-guide/bookmarks.webp" style="border:0"><img src="/images/outlinesave-guide/bookmarks.webp" width="505" height="142" loading="lazy" decoding="async" alt="The colored bookmarks and color picker next to outline entries" style="display:block;max-width:100%;height:auto;margin:0 auto;border-radius:8px"></a><figcaption style="font-size:.92em;text-align:center;line-height:1.45;margin-top:.45rem">Click the bookmark beside a prompt or the star beside a heading in an answer.</figcaption></figure>
 
-If you explicitly choose an external service such as Google Drive, that action connects to the service you selected.
+<span id="bookmark-filter" aria-hidden="true"></span>
 
-## What is Outlinesave actually for?
+## 9. How do I filter bookmarks by color or show the whole conversation again?
 
-Outlinesave is not only a ChatGPT table-of-contents extension and not only a chat exporter.
+Click the **bookmark icon at the top** of the outline to open the filter.
 
-Its core job is to turn a long AI conversation into something you can **navigate, mark, retrieve, filter, save and reuse**.
+- **All bookmarks** (the hollow icon): Show every bookmarked entry, regardless of color.
+- **Red, yellow or green:** Show only bookmarks of that color.
+- **Uncategorized:** Show bookmarks that haven’t been assigned a color.
+- **Click the current filter again:** Turn filtering off and show all entries, including unbookmarked ones. This doesn’t delete your bookmarks.
 
-For heavy ChatGPT users, the complete workflow is more useful than any single feature:
+**All bookmarks** and the **full outline** aren’t the same. Turn off the filter to see the full outline.
 
-**Find where it is → decide what matters → preserve what you want to keep.**
+<p style="margin:1rem 0 0"><svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-.16em;margin-right:.35rem" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4z"/></svg><strong>Bookmark or filter</strong>: Use the icon next to an entry to bookmark it. Use the top icon to filter.</p>
 
-## FAQ
+<span id="export" aria-hidden="true"></span>
+<span id="6-Export-ChatGPT-to-Markdown-or-searchable-offline-HTML" aria-hidden="true"></span>
+<span id="Choose-Markdown-when-you-want-to-edit-or-reuse-the-text" aria-hidden="true"></span>
+<span id="Choose-offline-HTML-when-you-want-a-browsable-knowledge-page" aria-hidden="true"></span>
+<span id="Can-I-export-only-bookmarked-ChatGPT-answers" aria-hidden="true"></span>
+<span id="Can-I-save-a-ChatGPT-conversation-for-offline-use" aria-hidden="true"></span>
 
-### What is the best way to find an old answer in a long ChatGPT conversation?
+## 10. How do I export a ChatGPT chat? Can I export just the bookmarked parts?
 
-Start with the outline when you remember the conversation structure, use search when you remember a keyword, and use Bookmark Filter when you previously marked the answer as important. These are faster retrieval paths than repeatedly scrolling through a long thread.
+Click the **download icon** on the floating toolbar or at the top of the outline, then choose a format:
 
-### Is Outlinesave only useful for very long chats?
+| Format | When to use it |
+| --- | --- |
+| HTML | Open it in a browser for offline reading, with a clickable outline, search and annotations. |
+| PDF | Keep a fixed layout for reading, printing or sharing. |
+| Markdown | Edit the text in a notes app or editor. No interactive outline. |
+| JSON | Keep structured data. No interactive outline. |
 
-No. The outline is useful even in medium-length conversations, while bookmarks, highlights, notes and export can be useful at any length. The benefit becomes more obvious as a conversation grows and you need to revisit it repeatedly.
+Choose **Full conversation** to save everything. To save just the parts you marked, select **All bookmarks** or a color, then explicitly choose the bookmark scope when exporting to **HTML or PDF**. A filter alone doesn’t change every export. If you bookmarked a heading in an answer, the export keeps the whole exchange for context.
 
-### Can I save a ChatGPT conversation for offline use?
+For a long chat, keep the page open until the download starts.
 
-Yes. Outlinesave can export a conversation as offline HTML for browser-based reading and retrieval, or as Markdown for text-based editing and knowledge-management workflows.
+<figure style="margin:1.05rem auto;text-align:center;width:min(100%,290px);"><a href="/images/outlinesave-guide/export-menu.webp" style="border:0"><img src="/images/outlinesave-guide/export-menu.webp" width="436" height="478" loading="lazy" decoding="async" alt="The outline download menu showing Markdown, JSON, PDF, HTML and Google Drive" style="display:block;max-width:100%;height:auto;margin:0 auto;border-radius:8px"></a><figcaption style="font-size:.92em;text-align:center;line-height:1.45;margin-top:.45rem">Click the download icon, then choose a format or a destination.</figcaption></figure>
 
-### Does Outlinesave work if ChatGPT changes its interface?
+[Open a sample offline HTML export ↗](https://wisteriasoftware.uk/demo)
 
-Outlinesave works with ChatGPT’s live web interface. If ChatGPT changes how long conversations are rendered or loaded, some navigation behavior may temporarily change until compatibility is updated.
+<span id="backup-restore" aria-hidden="true"></span>
 
-## A good first workflow to try
+## 11. How do I back up and restore bookmarks or highlights?
 
-Open one long conversation you already care about. Open Full Outline, find an old answer, bookmark two or three important turns, highlight one useful passage, switch on Bookmark Filter, and export the result.
+Click the OutlineSave icon next to the browser’s address bar and open **Backup & restore**.
 
-That single exercise demonstrates the main idea behind Outlinesave:
+- **Local backup:** Download a backup file to your device. Before changing computers or browsers, or reinstalling the extension, make sure the file has downloaded.
+- **Google Drive backup:** Authorize the extension to use your own Google Drive, then click **Back up now** or turn on **Automatic backup**. Files are saved to your Drive, not to an OutlineSave server. If you don’t use Google Drive, you can still download backup files manually. Local backups can’t be scheduled.
+- **Restore:** Return to **Backup & restore** and pick a local backup file, or connect the same Google Drive account and restore a cloud backup manually. If there’s a conflict, the local version is kept by default.
 
-**Your AI conversation does not have to remain a disposable transcript. It can become a searchable, annotated and reusable knowledge page.**
+Backups contain **ChatGPT annotations**: bookmarks, colors, highlights, underlines and notes. They **don’t include the chat itself or your activation code**. To save a conversation to your Drive, select **Google Drive** from the download menu if that option is available. That’s a chat export, not an automatic annotation backup.
 
-*Outlinesave is developed by Wisteria Software.*
+<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:16px 24px;margin:1.1rem 0;align-items:flex-start"><figure style="margin:1.05rem auto;text-align:center;width:min(100%,285px);flex:1 1 230px;margin:0"><a href="/images/outlinesave-guide/backup-local.webp" style="border:0"><img src="/images/outlinesave-guide/backup-local.webp" width="628" height="1053" loading="lazy" decoding="async" alt="Backup &amp; restore, showing local download and import options and the automatic backup switch" style="display:block;max-width:100%;height:auto;margin:0 auto;border-radius:8px"></a><figcaption style="font-size:.92em;text-align:center;line-height:1.45;margin-top:.45rem">Local backup and automatic backup options</figcaption></figure><figure style="margin:1.05rem auto;text-align:center;width:min(100%,285px);flex:1 1 230px;margin:0"><a href="/images/outlinesave-guide/backup-restore.webp" style="border:0"><img src="/images/outlinesave-guide/backup-restore.webp" width="642" height="1147" loading="lazy" decoding="async" alt="Google Drive backup files, each with a Restore button" style="display:block;max-width:100%;height:auto;margin:0 auto;border-radius:8px"></a><figcaption style="font-size:.92em;text-align:center;line-height:1.45;margin-top:.45rem">Select a cloud backup to restore it manually</figcaption></figure></div>
+
+<span id="activation" aria-hidden="true"></span>
+
+## 12. How do I activate Pro?
+
+1. Find the activation code in the email OutlineSave sent to the address you used at checkout. Check spam if you don’t see it.
+2. Click the OutlineSave icon next to the address bar, then choose the activation option at the top.
+3. Paste the code as shown in the email, submit it and check that **Pro** appears.
+
+**Changing computers or browsers, or reinstalling?** Use the same code again. You don’t need to repurchase. Chrome and Edge count as separate browser installations, even on the same computer. If all slots are taken, the least recently used installation is released automatically. No manual removal is needed. Don’t post activation codes in public comments.
+
+<span id="version" aria-hidden="true"></span>
+
+## 13. How do I check my extension version and license status?
+
+Click the OutlineSave icon next to the browser’s address bar. The **version number** appears next to **OutlineSave** at the top of the popup, near the current plan, such as **Free** or **Pro**. Click the product name or plan to see your account details. You can also check the version in the browser’s **Manage extensions** page.
+
+<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:16px 24px;margin:1.1rem 0"><figure style="margin:1.05rem auto;text-align:center;width:min(100%,335px);margin:0;flex:0 1 335px"><a href="/images/outlinesave-guide/popup.webp" style="border:0"><img src="/images/outlinesave-guide/popup.webp" width="664" height="934" loading="lazy" decoding="async" alt="The OutlineSave extension popup, with the version and Pro status at the top and Feedback at the bottom" style="display:block;max-width:100%;height:auto;margin:0 auto;border-radius:8px"></a></figure><p style="flex:0 1 225px;margin:0">Check the <strong>top of the popup</strong> for your version and plan. To report a problem, click <strong>Feedback</strong> at the bottom.</p></div>
+
+<span id="feedback" aria-hidden="true"></span>
+
+## 14. How do I report a problem or suggest a feature?
+
+1. Click the OutlineSave icon next to the browser’s address bar, then click **Feedback** at the bottom.
+2. Tell us which platform you were on, what you clicked and what happened. If you send a screenshot, hide private details and your activation code first.
+3. Include your email address if you’d like a reply. The developer usually responds within about one business day.
+
+The feedback form includes your extension version. It doesn’t automatically attach your chat or a screenshot. You can also email [support@wisteriasoftware.uk](mailto:support@wisteriasoftware.uk).
+
+<span id="manage-subscription" aria-hidden="true"></span>
+
+## 15. How do I check my license expiry date or manage my subscription?
+
+Open the in-page outline and click the **profile icon** at the top left. The account card shows:
+
+- **License type and expiration:** If your license expires, the card shows the expiry date.
+- **Manage subscription:** Click it if you have a subscription. A lifetime purchase isn’t a subscription, so it doesn’t show this option.
+
+<span id="privacy" aria-hidden="true"></span>
+<span id="8-Does-OutlineSave-upload-my-ChatGPT-conversations" aria-hidden="true"></span>
+
+## Privacy and related guides
+
+Using the outline, annotations or local exports doesn’t send your chat text to OutlineSave’s servers. If you choose Google Drive, the extension connects only to the account you authorize. See the [OutlineSave privacy notice](https://wisteriasoftware.uk/privacy.html) for details.
+
+- [Hide the toolbar and reduce on-page clutter](/Product-Docs/en/chatgpt-hide-toolbar-sidebar-low-distraction/): Toolbar, keyboard shortcuts and sidebar size.
+- [OutlineSave product page](https://wisteriasoftware.uk/outlinesave): Features, demos and installation links.
+
+*OutlineSave is developed by Wisteria Software.*

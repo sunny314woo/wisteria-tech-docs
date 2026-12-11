@@ -6,13 +6,14 @@
   const video = card.querySelector('video');
   const button = card.querySelector('[data-guide-play]');
   if (!video || !button) return;
+  const english = /^en(?:-|$)/i.test(document.documentElement?.lang || '');
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
   let wanted = !motion.matches;
   let over = false;
   let visible = !('IntersectionObserver' in window);
   video.muted = true;
   const syncLabel = () => {
-    button.textContent = video.paused ? '播放演示' : '暂停演示';
+    button.textContent = video.paused ? (button.dataset?.playLabel || (english ? 'Play demo' : '播放演示')) : (button.dataset?.pauseLabel || (english ? 'Pause demo' : '暂停演示'));
   };
   const syncPlayback = () => {
     if (!wanted || over || !visible || document.hidden) {
