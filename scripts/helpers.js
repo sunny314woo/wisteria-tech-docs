@@ -112,7 +112,11 @@ function postSchema(post) {
     inLanguage: post.lang || hexo.config.language || 'zh-CN',
     datePublished: dateToIso(post.date),
     dateModified: dateToIso(post.updated || post.date),
-    author: {
+    author: typeof post.author_display === 'string' && post.author_display.trim() ? {
+      '@type': 'Person',
+      name: post.author_display.trim(),
+      ...(post.author_role ? {jobTitle: post.author_role} : {})
+    } : {
       '@type': 'Organization',
       name: hexo.config.author || 'Wisteria Software',
       url: 'https://wisteriasoftware.uk/'

@@ -1,7 +1,7 @@
 ---
 title: "OutlineSave 怎么用？ChatGPT 长对话目录、导航与导出"
 date: 2026-05-18 10:00:00
-updated: 2026-12-11 22:52:00
+updated: 2026-12-11 23:01:00
 description: "ChatGPT 长对话目录不全、找不到旧回答？用 OutlineSave 在 Chrome 或 Edge 打开两级目录，搜索提问和回答标题并跳转，还能加书签、划线和导出 HTML、PDF、Markdown 或 JSON。"
 keywords:
   - OutlineSave 怎么用
@@ -20,6 +20,8 @@ tags:
   - 目录导航
   - 对话导出
 lang: zh-CN
+author_display: Anna
+author_role: OutlineSave 开发者
 share_image: /images/outlinesave-guide/outline-navigation-share.jpg
 share_image_alt: "ChatGPT 长对话中用 OutlineSave 两级目录定位旧回答"
 ---
@@ -68,13 +70,12 @@ share_image_alt: "ChatGPT 长对话中用 OutlineSave 两级目录定位旧回�
 
 ## 3. ChatGPT 目录不全怎么办？怎么知道目录已经补齐？
 
-长对话会分批补齐。**看到前几条，不代表已加载完。** 当目录中「正在加载目录」或「正在加载完整目录」的提示消失，而且没有「继续加载」或失败提示时，才算这次目录补齐。不用为检查是否完成而手动把正文滚到最顶。
+**看到前几条，不代表目录已经补齐。** 等「正在加载目录」的提示消失，并确认没有「继续加载」或失败提示。不用为了检查目录而手动滚到正文最顶。
 
-在 ChatGPT 目录里，**深色条目**表示对应正文已在当前页面加载；**灰色条目**表示已经找到目录条目，但对应正文还没加载到当前页面。目录补齐后，点灰色条目仍可能要等正文加载和定位。
+- **深色条目**：对应正文已经加载。**灰色条目**：目录已经找到这一条，但正文还没加载，跳转时可能需要等一下。
+- **新问题**：会追加到目录末尾；回答里的二级标题会在正文生成后补上。如果看不到新条目，先退出书签筛选。
 
-在同一对话发出新问题后，新提问在页面显示出来后会追加到目录末尾；回答里的标题可能要等正文生成并显示后才出现。如果正在按颜色或书签筛选，新条目可能被筛掉。先退出筛选，再检查末尾。
-
-如果你说的是 **ChatGPT 自带的右侧目录**没出现，而不是 OutlineSave 只显示了一部分，请看[ChatGPT 目录不显示或不完整的排查指南](/Product-Docs/zh/chatgpt-long-conversation-outline-incomplete-or-missing/)。
+如果缺的是 **ChatGPT 自带的右侧目录**，参见[目录不显示或不完整的排查指南](/Product-Docs/zh/chatgpt-long-conversation-outline-incomplete-or-missing/)。
 
 <span id="outline-jump" aria-hidden="true"></span>
 <span id="目录与跳转" aria-hidden="true"></span>
@@ -91,30 +92,36 @@ share_image_alt: "ChatGPT 长对话中用 OutlineSave 两级目录定位旧回�
 
 ## 5. 怎么在目录里搜索关键词？
 
-点目录顶部的**放大镜**，输入关键词。搜索会匹配**一级提问**和**二级回答标题**；点击命中的条目，就能跳回对应位置。它不搜索整篇正文字句。
+点目录顶部的**放大镜**，输入关键词，再点结果跳转。
 
-在 ChatGPT 上，目标正文已加载时会直接定位。对还没加载的远处内容，插件会在合适时尝试用 ChatGPT 自带的搜索来找；如果没找到准确位置，再继续通过插件定位。不用手动切换到 ChatGPT 搜索。
+**能搜什么？** 当前对话里的提问和回答标题，不是全文。远处的正文还没加载时，等待插件完成定位即可，不用自己切换到 ChatGPT 搜索。
 
 <span id="annotations" aria-hidden="true"></span>
 <span id="高亮与备注" aria-hidden="true"></span>
 
 ## 6. 怎么划线、高亮和写备注？
 
-点浏览器地址栏旁的 OutlineSave 图标，确认**选中文字时显示工具**已开启。回到聊天正文，拖选一段文字。在选区旁的小工具条里点**下划线**或**高亮**，再选颜色；要补充自己的说明，可以用备注。
+**先打开选区工具。** 点浏览器地址栏旁的 OutlineSave 图标，开启「选中文字时显示工具」，再回到聊天正文选中文字。
 
-选中后没出现工具条，先看开关，再选一段普通正文试一次。正文标注和目录行上的书签是两个功能。
+- **下划线或高亮**：点相应按钮，再选颜色。
+- **写备注**：点紫色对话框图标，输入备注，按 **Enter** 保存。
 
-<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:16px 24px;margin:1.1rem 0"><figure style="margin:1.05rem auto;text-align:center;width:min(100%,300px);margin:0;flex:0 1 300px"><a href="/images/outlinesave-guide/note.webp" style="border:0"><img src="/images/outlinesave-guide/note.webp" width="286" height="170" loading="lazy" decoding="async" alt="在 ChatGPT 选中文字旁输入备注" style="display:block;max-width:100%;height:auto;margin:0 auto;border-radius:8px"></a></figure><p style="flex:0 1 235px;margin:0">备注贴在选中的文字旁，回看时不用另外找笔记。</p></div>
+如果选中文字后没有出现工具条，先检查开关，再选一段普通正文试一次。
+
+<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:16px 26px;margin:1.1rem 0"><figure style="margin:0;text-align:center;flex:0 0 115px"><img src="/images/outlinesave-guide/note-button.webp" alt="选区工具栏里的紫色对话框备注按钮，仅裁出此按钮" width="70" height="59" loading="lazy" style="width:70px;height:auto;margin:auto"><figcaption style="font-size:.92em;margin-top:.35rem">① 点备注按钮</figcaption></figure><figure style="margin:0;text-align:center;flex:0 1 286px"><a href="/images/outlinesave-guide/note.webp" style="border:0"><img src="/images/outlinesave-guide/note.webp" alt="备注输入框，底部显示 Enter saves" width="286" height="170" loading="lazy" style="max-width:100%;height:auto;margin:auto"></a><figcaption style="font-size:.92em;margin-top:.35rem">② 输入后按 Enter 保存</figcaption></figure></div>
 
 <span id="copy-formulas" aria-hidden="true"></span>
 
 ## 7. 怎么复制数学公式或 Markdown？
 
-保持**选中文字时显示工具**开启。选中包含公式的内容后，点小工具条里的 **TeX**，复制的是 LaTeX。想复制成 Markdown，选中相应内容后点 **MD**。
+打开「选中文字时显示工具」后：
 
-没看到 TeX 时，试着把整条公式选进去；只有工具识别到公式才显示这个按钮。
+- **复制数学公式**：选中整条公式，点 **TeX**，复制的是 LaTeX。
+- **复制 Markdown**：选中所需内容，点 **MD**。
 
-<figure style="margin:1.05rem auto;text-align:center;width:min(100%,470px);"><a href="/images/outlinesave-guide/copy.webp" style="border:0"><img src="/images/outlinesave-guide/copy.webp" width="376" height="76" loading="lazy" decoding="async" alt="选区小工具条右侧的 MD 与 TeX 按钮" style="display:block;max-width:100%;height:auto;margin:0 auto;border-radius:8px"></a><figcaption style="font-size:.92em;text-align:center;line-height:1.45;margin-top:.45rem">MD 复制 Markdown，TeX 复制已识别的公式。</figcaption></figure>
+没看到 TeX？把整条公式选进去再试一次。识别到公式时才会出现 TeX。
+
+<figure style="margin:1.05rem auto;text-align:center;width:min(100%,470px);"><a href="/images/outlinesave-guide/copy-buttons.webp" style="border:0"><img src="/images/outlinesave-guide/copy-buttons.webp" width="136" height="55" loading="lazy" decoding="async" alt="选区小工具条右侧的 MD 与 TeX 按钮" style="display:block;max-width:100%;height:auto;margin:0 auto;border-radius:8px"></a><figcaption style="font-size:.92em;text-align:center;line-height:1.45;margin-top:.45rem">MD 复制 Markdown，TeX 复制已识别的公式。</figcaption></figure>
 
 <span id="add-bookmarks" aria-hidden="true"></span>
 <span id="书签与筛选" aria-hidden="true"></span>
@@ -181,9 +188,11 @@ share_image_alt: "ChatGPT 长对话中用 OutlineSave 两级目录定位旧回�
 
 ## 12. 怎么激活 Pro？
 
-购买后，到结账邮箱找 OutlineSave 发码邮件，也可看看垃圾邮件。点地址栏旁的 OutlineSave 图标，再点顶部的**激活**。把邮件里的激活码按原样粘贴，提交后确认已显示 **Pro**。
+1. 到结账时用的邮箱找 OutlineSave 发来的激活码；没看到就查垃圾邮件。
+2. 点浏览器地址栏旁的 OutlineSave 图标，再点顶部的**激活**。
+3. 原样粘贴激活码，提交后确认显示 **Pro**。
 
-同一个激活码可以用于多个浏览器安装。同一台电脑上的 Chrome 和 Edge 算两个安装。换电脑、换浏览器或重装后，用原来的激活码重新激活即可；名额用满时，会自动释放最久未使用的安装，不用手动解绑。遇到激活问题请联系技术支持，不要在公开评论里贴完整激活码。
+**换电脑、浏览器或重装：**用原来的码重新激活，不用重新购买。同一台电脑上的 Chrome 和 Edge 算两次浏览器安装；名额用满时，最久未使用的安装会自动释放。不必手动解绑。请勿在公开评论里贴激活码。
 
 <span id="version" aria-hidden="true"></span>
 
@@ -198,19 +207,20 @@ share_image_alt: "ChatGPT 长对话中用 OutlineSave 两级目录定位旧回�
 
 ## 14. 遇到问题或想提建议，怎么反馈？
 
-点浏览器地址栏旁的 OutlineSave 扩展图标，在弹窗底部点 **反馈（Feedback）**。写明你在哪个平台、点了什么、出现了什么。如果问题复杂，可以自己选择附一张截图；发之前请遮住隐私内容和激活码。
+1. 点浏览器地址栏旁的 OutlineSave 图标，再点底部的**反馈（Feedback）**。
+2. 写清在哪个平台、点了什么、出现了什么。需要时可以附截图，先遮住隐私和激活码。
+3. 想收到邮件回复，就填写邮箱。开发者通常约一个工作日内回复。
 
-**想收到邮件回复，就填写邮箱。** 提交后发给开发者，通常约一个工作日内回复。反馈页会带上插件版本，不会自动附上聊天正文或截图。
-
-也可以发邮件给开发者：[support@wisteriasoftware.uk](mailto:support@wisteriasoftware.uk)。
+反馈会带上插件版本，不会自动附上聊天正文或截图。也可以直接发邮件给开发者：[support@wisteriasoftware.uk](mailto:support@wisteriasoftware.uk)。
 
 <span id="manage-subscription" aria-hidden="true"></span>
 
 ## 15. 怎么查看有效期和管理订阅？
 
-打开聊天页里的目录，点左上角的**头像**。在账户状态卡上，可以查看授权类型和有效期（如适用）。
+打开聊天页内的目录，点左上角的**头像**，在账户状态卡看：
 
-如果是订阅用户，卡片上会出现**管理订阅**，点它可进入订阅管理。终身买断不是订阅，不会有这个入口。
+- **授权类型与有效期**：有有效期的授权会显示到期时间。
+- **管理订阅**：订阅用户点卡片上的「管理订阅」。终身买断不是订阅，不会有这个入口。
 
 <span id="恢复工具栏" aria-hidden="true"></span>
 <span id="隐私说明" aria-hidden="true"></span>
