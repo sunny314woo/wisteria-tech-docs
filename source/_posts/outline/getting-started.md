@@ -1,8 +1,8 @@
 ---
-title: "OutlineSave 怎么用？ChatGPT 目录、高亮、书签与导出完整教程"
+title: "OutlineSave 怎么用？ChatGPT 长对话目录、导航与导出"
 date: 2026-05-18 10:00:00
-updated: 2026-12-11 22:38:00
-description: "OutlineSave 图文教程：打开 ChatGPT 两级目录、搜索并跳转旧回答、划线高亮、标记和筛选书签，导出 HTML、PDF、Markdown、JSON，备份标注及激活 Pro。"
+updated: 2026-12-11 22:52:00
+description: "ChatGPT 长对话目录不全、找不到旧回答？用 OutlineSave 在 Chrome 或 Edge 打开两级目录，搜索提问和回答标题并跳转，还能加书签、划线和导出 HTML、PDF、Markdown 或 JSON。"
 keywords:
   - OutlineSave 怎么用
   - OutlineSave 教程
@@ -20,9 +20,17 @@ tags:
   - 目录导航
   - 对话导出
 lang: zh-CN
+share_image: /images/outlinesave-guide/outline-navigation-share.jpg
+share_image_alt: "ChatGPT 长对话中用 OutlineSave 两级目录定位旧回答"
 ---
 
-安装 OutlineSave 后，先在 Chrome 或 Edge 打开一个**已经有问答的 AI 对话**。找到聊天页边缘的小圆点或浮动工具栏，就可以展开两级目录、定位旧回答、标注重点和导出对话。不用另开 OutlineSave 网页。以下以 ChatGPT 网页版为例；Gemini、Claude、DeepSeek 的界面和可用功能可能不同。
+ChatGPT 长对话太长，找不到以前的回答？**OutlineSave 是 Chrome 和 Microsoft Edge 的浏览器扩展**。它把对话整理成两级目录：一级是你的提问，二级是 AI 回答里的标题。点目录就能跳回对应位置，也可以搜索标题、标记重点，再把对话导出保存。
+
+**还没安装？** [安装 Chrome 插件](https://chromewebstore.google.com/detail/chatgpt-outline/opbngifmlnoahbhjhgmngkggedlofddj) · [安装 Microsoft Edge 插件](https://microsoftedge.microsoft.com/addons/detail/dnnblbfpllomikclkagegpjlobjjbihe)
+
+<figure style="margin:1rem auto;text-align:center;width:min(100%,700px)"><video controls muted playsinline preload="none" width="1424" height="854" poster="/images/outlinesave-guide/jump.webp" style="display:block;max-width:100%;height:auto;border-radius:8px" aria-label="OutlineSave 展开两级目录并跳到旧回答"><source src="/images/outlinesave-guide/jump.mp4" type="video/mp4"></video><figcaption style="font-size:.92em;margin-top:.45rem">5 秒演示：从目录跳回旧回答。</figcaption></figure>
+
+装好后，打开一个**已经有问答的 ChatGPT 对话**，找到聊天页边缘的小圆点或浮动工具栏，就可以开始。不用另开 OutlineSave 网页。以下以 ChatGPT 网页版为例；Gemini、Claude、DeepSeek 的界面和可用功能可能不同。
 
 <span id="getting-started" aria-hidden="true"></span>
 <span id="安装与开始使用" aria-hidden="true"></span>
@@ -54,7 +62,9 @@ lang: zh-CN
 
 <span id="outline-loading" aria-hidden="true"></span>
 
-## 3. 目录什么时候算加载完？新提问会加进去吗？
+<span id="3-目录什么时候算加载完？新提问会加进去吗？" aria-hidden="true"></span>
+
+## 3. ChatGPT 目录不全怎么办？怎么知道目录已经补齐？
 
 长对话会分批补齐。**看到前几条，不代表已加载完。** 当目录中「正在加载目录」或「正在加载完整目录」的提示消失，而且没有「继续加载」或失败提示时，才算这次目录补齐。不用为检查是否完成而手动把正文滚到最顶。
 
@@ -62,16 +72,18 @@ lang: zh-CN
 
 在同一对话发出新问题后，新提问在页面显示出来后会追加到目录末尾；回答里的标题可能要等正文生成并显示后才出现。如果正在按颜色或书签筛选，新条目可能被筛掉。先退出筛选，再检查末尾。
 
+如果你说的是 **ChatGPT 自带的右侧目录**没出现，而不是 OutlineSave 只显示了一部分，请看[ChatGPT 目录不显示或不完整的排查指南](/Product-Docs/zh/chatgpt-long-conversation-outline-incomplete-or-missing/)。
+
 <span id="outline-jump" aria-hidden="true"></span>
 <span id="目录与跳转" aria-hidden="true"></span>
 
-## 4. 怎么跳到旧问题或回答里的某一节？
+<span id="4-怎么跳到旧问题或回答里的某一节？" aria-hidden="true"></span>
+
+## 4. ChatGPT 长对话怎么导航，怎么跳回旧回答？
 
 - **跳到问题**：点一级目录里的提问，它对应这轮问答。
 - **跳到回答中的某一节**：点该条旁边的**小三角**，展开后点二级标题。顶部的**加号**可展开各条的二级标题；没有可识别标题的回答不会凭空生成分节。
 - **跳到很远的旧内容**：条目提示暂未就绪时，先等目录补齐再点。点了以后看到「定位中」，表示还在找正文，等它完成再点下一条。
-
-<figure style="margin:1rem auto;text-align:center;width:min(100%,700px)"><video controls playsinline preload="none" width="1424" height="854" poster="/images/outlinesave-guide/jump.webp" style="display:block;max-width:100%;height:auto;border-radius:8px" aria-label="OutlineSave 展开两级目录并跳到旧回答"><source src="/images/outlinesave-guide/jump.mp4" type="video/mp4"></video><figcaption style="font-size:.92em;margin-top:.45rem">实录：展开目录，找到标题并跳回旧回答。</figcaption></figure>
 
 <span id="outline-search" aria-hidden="true"></span>
 

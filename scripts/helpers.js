@@ -131,6 +131,8 @@ function postSchema(post) {
     url
   }];
 
+  if (typeof post.share_image === 'string' && /^\/images\/[a-z0-9/_\-.]+$/i.test(post.share_image)) graph[0].image = [absoluteUrl(post.share_image)];
+
   const breadcrumbItems = [{
     '@type': 'ListItem',
     position: 1,
