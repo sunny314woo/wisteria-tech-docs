@@ -1,8 +1,8 @@
 ---
 title: "OutlineSave 怎么用？ChatGPT 目录、高亮、书签与导出完整教程"
 date: 2026-05-18 10:00:00
-updated: 2026-09-22 08:46:00
-description: "OutlineSave 怎么用？这篇快速教程介绍如何为 ChatGPT 长对话生成目录、跳转旧回答、添加高亮和书签，并导出 Markdown 或可搜索的离线 HTML。"
+updated: 2026-12-11 22:38:00
+description: "OutlineSave 图文教程：打开 ChatGPT 两级目录、搜索并跳转旧回答、划线高亮、标记和筛选书签，导出 HTML、PDF、Markdown、JSON，备份标注及激活 Pro。"
 keywords:
   - OutlineSave 怎么用
   - OutlineSave 教程
@@ -22,90 +22,193 @@ tags:
 lang: zh-CN
 ---
 
-## OutlineSave 怎么用？
+安装 OutlineSave 后，先在 Chrome 或 Edge 打开一个**已经有问答的 AI 对话**。找到聊天页边缘的小圆点或浮动工具栏，就可以展开两级目录、定位旧回答、标注重点和导出对话。不用另开 OutlineSave 网页。以下以 ChatGPT 网页版为例；Gemini、Claude、DeepSeek 的界面和可用功能可能不同。
 
-OutlineSave 是一个用于整理 ChatGPT 等 AI 长对话的浏览器扩展。安装后，你可以把 conversation 变成**可导航的两级目录**，给重要内容添加**高亮、下划线、备注和书签**，通过筛选快速找回重点，并将对话保存为 **Markdown 或可搜索的离线 HTML**。
+<span id="getting-started" aria-hidden="true"></span>
+<span id="安装与开始使用" aria-hidden="true"></span>
 
-第一次使用只需要记住一个流程：
+## 1. 怎么打开目录？
 
-**打开旧对话 → 用目录定位 → Bookmark / Highlight 重要内容 → Filter 聚焦 → Export 保存。**
+在聊天页边缘找到 OutlineSave 的小圆点或浮动工具栏。
 
-## 1. 安装后打开一个已有 ChatGPT 对话
+- **看到小圆点**：把鼠标移到圆点上，不用拖动。灵活模式下会展开；如果先出现快捷按钮，点其中的**目录图标**打开目录。
+- **已经看到浮动工具栏**：点**目录图标**。固定模式下要点，不用等悬停。
+- **小圆点和工具栏都没有**：点击浏览器地址栏旁的 OutlineSave 扩展图标。没固定图标就先点地址栏旁的拼图图标，再选 OutlineSave。确认**浮动工具栏**已打开，再回到已有对话；必要时刷新聊天页。
 
-安装 OutlineSave 后，先打开一个已经有内容的 ChatGPT conversation。OutlineSave 也支持其他 AI 平台，但本教程以 ChatGPT 为主要示例，不同网站的界面和部分能力可能不同。
+聊天页边缘的浮窗可展开目录、跳到上一条或下一条。如果盖住了网页自己的侧栏（例如 DeepSeek），点击浮窗最后一个按钮把它折叠成小圆点；想完全隐藏，在地址栏的 OutlineSave 菜单里关闭**浮动工具栏**。要恢复时，回到同一处重新打开。
 
-## 2. 用 Full TOC 查看完整目录
+<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:16px 24px;margin:1.1rem 0"><figure style="margin:1.05rem auto;text-align:center;width:min(100%,55px);margin:0 0 0 0;flex:none"><a href="/images/outlinesave-guide/toolbar-dots.webp" style="border:0"><img src="/images/outlinesave-guide/toolbar-dots.webp" width="104" height="692" loading="lazy" decoding="async" alt="聊天页带小圆点的 OutlineSave 浮动工具栏，包含目录、上一条、下一条、搜索、下载与折叠" style="display:block;max-width:100%;height:auto;margin:0 auto;border-radius:8px"></a></figure><div style="flex:0 1 310px;min-width:0"><strong>从上到下看工具栏</strong><ul style="list-style:none;margin:.5rem 0;padding-left:0"><li style="margin:.22em 0"><svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-.16em;margin-right:.35rem" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5h11M9 12h11M9 19h11M4 5h.01M4 12h.01M4 19h.01"/></svg><strong>目录</strong>：打开两级目录。</li><li style="margin:.22em 0"><svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-.16em;margin-right:.35rem" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V4m-7 7 7-7 7 7"/></svg><strong>上一条（K）</strong>：跳到上一条提问。</li><li style="margin:.22em 0"><svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-.16em;margin-right:.35rem" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg><strong>下一条（J）</strong>：跳到下一条提问。</li><li style="margin:.22em 0"><svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-.16em;margin-right:.35rem" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 6 5 5"/></svg><strong>搜索</strong>：找提问或回答标题。</li><li style="margin:.22em 0"><svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-.16em;margin-right:.35rem" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/></svg><strong>导出</strong>：选择下载格式。</li><li style="margin:.22em 0"><strong>最后一个按钮</strong>：折叠成小圆点。</li></ul></div></div>
 
-在页面中的 OutlineSave 工具栏点击 **“目录”**（英文 **Outline**）按钮，打开 **Full TOC（完整目录视图）**。Full TOC 是教程采用的视图名称，不是另一个叫 Full TOC 的按钮。
+<span id="toolbar-modes" aria-hidden="true"></span>
 
-一级目录对应你的问题；AI 回答中的标题可以成为二级目录。这样即使 conversation 已经有几十或几百轮，也可以先看结构，再决定跳到哪里。
+## 2. 怎么切换灵活模式和固定模式？
 
-对于超长 ChatGPT 对话，新版会在后台分页补齐完整目录。加载过程中，已经挂载到页面的深色条目可以直接点击；灰色条目先等待完整目录加载结束。完整目录完成后，点击尚未挂载的远距离历史条目会启动渐进式正文定位，逐步加载并寻找目标。
+打开目录，点顶部的**图钉**：钉住是固定模式，取消钉住是灵活模式。
 
-## 3. 目录和书签不是同一个东西
+- **固定模式**：鼠标移开不收起，点关闭或按 **Esc** 关闭侧栏。
+- **灵活模式**：鼠标离开目录和控制区后，大约 2 秒收起。移回当前设置一侧的小圆点或浮窗控制区，就可以再次展开。
 
-目录负责回答“内容在哪里”，Bookmark 负责回答“什么值得以后回来”。
+图钉只控制侧栏是否常驻，不是书签，也不会清空目录。
 
-一级 turn 和 AI 二级标题都可以留下 Bookmark。之后打开 **Bookmark Filter**，可以把一个 200+ 轮的完整目录缩成你真正标记的重要部分。
+<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:16px 24px;margin:1.1rem 0"><figure style="margin:1.05rem auto;text-align:center;width:min(100%,390px);margin:0;flex:0 1 390px"><a href="/images/outlinesave-guide/outline-real.webp" style="border:0"><img src="/images/outlinesave-guide/outline-real.webp" width="540" height="290" loading="lazy" decoding="async" alt="目录顶部紫色图钉与关闭按钮" style="display:block;max-width:100%;height:auto;margin:0 auto;border-radius:8px"></a></figure><p style="flex:0 1 230px;margin:0">看目录顶部：<strong>紫色图钉</strong>表示固定，旁边的 <strong>×</strong> 关闭侧栏。</p></div>
 
-## 4. 用 Highlight、Underline 和 Note 精读
+<span id="outline-loading" aria-hidden="true"></span>
 
-Bookmark 适合标记重要位置；Highlight / Underline 适合标记正文里的具体文字；Note 适合加入自己的解释、问题或下一步想法。
+## 3. 目录什么时候算加载完？新提问会加进去吗？
 
-一个实用组合是：**Bookmark 重要回答 → Highlight 关键句 → 写 Note → 以后 Filter 回来复习。**
+长对话会分批补齐。**看到前几条，不代表已加载完。** 当目录中「正在加载目录」或「正在加载完整目录」的提示消失，而且没有「继续加载」或失败提示时，才算这次目录补齐。不用为检查是否完成而手动把正文滚到最顶。
 
-## 5. 导出 Markdown 还是 HTML？
+在 ChatGPT 目录里，**深色条目**表示对应正文已在当前页面加载；**灰色条目**表示已经找到目录条目，但对应正文还没加载到当前页面。目录补齐后，点灰色条目仍可能要等正文加载和定位。
 
-如果你想继续编辑、进入 PKM、Git 或文本工作流，优先使用 **Markdown**。
+在同一对话发出新问题后，新提问在页面显示出来后会追加到目录末尾；回答里的标题可能要等正文生成并显示后才出现。如果正在按颜色或书签筛选，新条目可能被筛掉。先退出筛选，再检查末尾。
 
-如果你想长期保存一个可以直接用浏览器打开、保留目录和标注结构的知识页，优先使用 **离线 HTML**。普通无额外资源的 conversation 可以生成单个 `.html` 文件；需要保存外部资源时，OutlineSave 可能把 HTML 与资源一起打包以避免内容丢失。
+<span id="outline-jump" aria-hidden="true"></span>
+<span id="目录与跳转" aria-hidden="true"></span>
 
-Bookmark Filter 还可以参与导出范围：你既可以保存完整 conversation，也可以先筛选 Bookmark，再导出更聚焦的重要一级 turns。
+## 4. 怎么跳到旧问题或回答里的某一节？
 
-## 6. OutlineSave 不见了怎么办？
+- **跳到问题**：点一级目录里的提问，它对应这轮问答。
+- **跳到回答中的某一节**：点该条旁边的**小三角**，展开后点二级标题。顶部的**加号**可展开各条的二级标题；没有可识别标题的回答不会凭空生成分节。
+- **跳到很远的旧内容**：条目提示暂未就绪时，先等目录补齐再点。点了以后看到「定位中」，表示还在找正文，等它完成再点下一条。
 
-页面工具可以理解为：
+<figure style="margin:1rem auto;text-align:center;width:min(100%,700px)"><video controls playsinline preload="none" width="1424" height="854" poster="/images/outlinesave-guide/jump.webp" style="display:block;max-width:100%;height:auto;border-radius:8px" aria-label="OutlineSave 展开两级目录并跳到旧回答"><source src="/images/outlinesave-guide/jump.mp4" type="video/mp4"></video><figcaption style="font-size:.92em;margin-top:.45rem">实录：展开目录，找到标题并跳回旧回答。</figcaption></figure>
 
-**隐藏 → Edge Button → Quick Toolbar → Full TOC**
+<span id="outline-search" aria-hidden="true"></span>
 
-如果只是折叠到边缘，点击 Edge Button 即可恢复 Quick Toolbar；如果在扩展 Popup 中彻底关闭了浮动工具栏，则需要重新打开 Popup 开启它。
+## 5. 怎么在目录里搜索关键词？
 
-## 7. 隐私方面需要知道什么？
+点目录顶部的**放大镜**，输入关键词。搜索会匹配**一级提问**和**二级回答标题**；点击命中的条目，就能跳回对应位置。它不搜索整篇正文字句。
 
-OutlineSave 采用 local-first 设计，不要求注册 OutlineSave 用户账号，也不会为了普通目录、标注和本地导出而把你的 AI conversation 上传到 OutlineSave 的聊天存储服务器。
+在 ChatGPT 上，目标正文已加载时会直接定位。对还没加载的远处内容，插件会在合适时尝试用 ChatGPT 自带的搜索来找；如果没找到准确位置，再继续通过插件定位。不用手动切换到 ChatGPT 搜索。
 
-只有当你主动使用 Google Drive 等外部服务时，才会连接你明确选择的目标服务。
+<span id="annotations" aria-hidden="true"></span>
+<span id="高亮与备注" aria-hidden="true"></span>
 
-从 3.7.3 起，OutlineSave 还使用**最小化的匿名产品计数**来了解安装、卸载、HTML 导出和支付弹窗打开等关键漏斗。统计不会发送对话正文、问题/回答、标题、页面 URL、搜索词、高亮、备注、书签、导出内容或文件名，也不读取 Google/Chrome 账号信息。HTML 导出计数表示已经生成文件并触发浏览器下载，不代表操作系统最终写盘成功；购买数量来自既有的已验证支付记录，不与本地安装标识关联。
+## 6. 怎么划线、高亮和写备注？
 
-## 常见问题
+点浏览器地址栏旁的 OutlineSave 图标，确认**选中文字时显示工具**已开启。回到聊天正文，拖选一段文字。在选区旁的小工具条里点**下划线**或**高亮**，再选颜色；要补充自己的说明，可以用备注。
 
-### OutlineSave 只是 ChatGPT 目录插件吗？
+选中后没出现工具条，先看开关，再选一段普通正文试一次。正文标注和目录行上的书签是两个功能。
 
-不是。目录是入口，完整工作流还包括 Bookmark、Highlight、Note、Search / Filter，以及 Markdown 和离线 HTML 保存。
+<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:16px 24px;margin:1.1rem 0"><figure style="margin:1.05rem auto;text-align:center;width:min(100%,300px);margin:0;flex:0 1 300px"><a href="/images/outlinesave-guide/note.webp" style="border:0"><img src="/images/outlinesave-guide/note.webp" width="286" height="170" loading="lazy" decoding="async" alt="在 ChatGPT 选中文字旁输入备注" style="display:block;max-width:100%;height:auto;margin:0 auto;border-radius:8px"></a></figure><p style="flex:0 1 235px;margin:0">备注贴在选中的文字旁，回看时不用另外找笔记。</p></div>
 
-### ChatGPT 对话太长，旧回答跳不过去怎么办？
+<span id="copy-formulas" aria-hidden="true"></span>
 
-超长 conversation 的旧内容可能尚未挂载到当前页面。目录加载阶段先等待灰色条目完成全量发现；完整目录完成后，点击远距离条目会自动逐步加载正文并定位。
+## 7. 怎么复制数学公式或 Markdown？
 
-### 我只想保存重要回答怎么办？
+保持**选中文字时显示工具**开启。选中包含公式的内容后，点小工具条里的 **TeX**，复制的是 LaTeX。想复制成 Markdown，选中相应内容后点 **MD**。
 
-先给重要 turn 或二级标题加 Bookmark，再打开 Bookmark Filter 后导出。聚焦导出最终以对应的一级 conversation turn 为单位保留上下文。
+没看到 TeX 时，试着把整条公式选进去；只有工具识别到公式才显示这个按钮。
 
-### HTML 和 Markdown 应该选哪个？
+<figure style="margin:1.05rem auto;text-align:center;width:min(100%,470px);"><a href="/images/outlinesave-guide/copy.webp" style="border:0"><img src="/images/outlinesave-guide/copy.webp" width="376" height="76" loading="lazy" decoding="async" alt="选区小工具条右侧的 MD 与 TeX 按钮" style="display:block;max-width:100%;height:auto;margin:0 auto;border-radius:8px"></a><figcaption style="font-size:.92em;text-align:center;line-height:1.45;margin-top:.45rem">MD 复制 Markdown，TeX 复制已识别的公式。</figcaption></figure>
 
-**继续编辑选 Markdown；长期离线阅读、保留更丰富结构选 HTML。**
+<span id="add-bookmarks" aria-hidden="true"></span>
+<span id="书签与筛选" aria-hidden="true"></span>
 
-## 8. 遇到问题怎么反馈？
+## 8. 怎么给提问或回答标题加书签？
 
-打开浏览器工具栏里的 OutlineSave Popup，底部依次提供 **详细教程 / BUG 反馈 / 重播初始引导**。BUG 反馈会打开独立反馈页，并自动附带扩展版本；你可以填写问题描述，并可选上传截图和邮箱。
+- **一级书签**：点提问一行最右侧的**书签图标**，标记这一轮问答。
+- **二级书签**：用小三角展开回答标题，点某个标题末尾的**星标**，标记这一节。不必先加一级书签。
 
-反馈页不会自动读取或上传你的 AI 对话正文、当前对话链接或页面截图。截图只在你主动选择时提交；邮箱仅用于反馈跟进。
+第一次点击会标成紫色，表示**未分类**。再次点同一个已标记图标，可选**红、黄、绿**分类，也可移除标记。
 
-## 下一步
+<figure style="margin:1.05rem auto;text-align:center;width:min(100%,320px);"><a href="/images/outlinesave-guide/bookmarks.webp" style="border:0"><img src="/images/outlinesave-guide/bookmarks.webp" width="505" height="142" loading="lazy" decoding="async" alt="目录条目右侧的彩色书签与颜色选择菜单" style="display:block;max-width:100%;height:auto;margin:0 auto;border-radius:8px"></a><figcaption style="font-size:.92em;text-align:center;line-height:1.45;margin-top:.45rem">问题末尾点书签，回答标题末尾点星标。</figcaption></figure>
 
-根据自己的问题继续阅读长对话导航、ChatGPT 书签、Markdown 导出和离线 HTML 专题即可，不需要一次学完所有功能。
+<span id="bookmark-filter" aria-hidden="true"></span>
 
-关于隐藏工具栏、快捷键及侧边栏尺寸，请参阅[低打扰使用指南](/Product-Docs/zh/chatgpt-hide-toolbar-sidebar-low-distraction/)。
+## 9. 怎么按书签颜色筛选？怎么恢复全部对话？
 
-*OutlineSave is developed by Wisteria Software.*
+点目录顶部的**书签图标**，打开筛选面板。
+
+- **空心书签「全部书签」**：看所有已标记的条目，不区分颜色。
+- **红、黄、绿**：只看对应颜色。
+- **未分类**：只看加过书签、但没分配颜色的条目。
+- **再点一次当前选中的筛选项**：退出筛选，恢复显示全部对话，包括没加书签的内容。不会删除任何书签。
+
+「全部书签」不等于「全部对话」；要看完整目录，请退出筛选。
+
+<p style="margin:1rem 0 0"><svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-.16em;margin-right:.35rem" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4z"/></svg><strong>标记或筛选</strong>：在条目上点是标记，在目录顶部点是筛选。</p>
+
+<span id="export" aria-hidden="true"></span>
+<span id="导出与离线阅读" aria-hidden="true"></span>
+
+## 10. 怎么导出？能只保存书签选中的部分吗？
+
+点**聊天页快捷浮窗**或**目录顶部**的**下载图标**，选择格式：
+
+| 格式 | 适合什么 |
+| --- | --- |
+| HTML | 离线回看。用浏览器打开，可点目录、搜索和查看标注。 |
+| PDF | 固定版式，适合阅读、打印或分享。 |
+| Markdown | 在笔记软件或编辑器里继续编辑，不带交互目录。 |
+| JSON | 保存结构化数据，不带交互目录。 |
+
+保存全部内容，选**完整对话**。只保存重点，先在目录里选**全部书签**或某种颜色，再到下载菜单选 **HTML 或 PDF 的书签范围**。不是打开筛选之后随便点一种导出就会只留书签。二级标题筛中的内容会按整轮问答保留上下文，不是只剪下该节。导出长聊时保持页面打开，等浏览器开始下载。
+
+<figure style="margin:1.05rem auto;text-align:center;width:min(100%,290px);"><a href="/images/outlinesave-guide/export-menu.webp" style="border:0"><img src="/images/outlinesave-guide/export-menu.webp" width="436" height="478" loading="lazy" decoding="async" alt="目录顶部的真实下载菜单：Markdown、JSON、PDF、HTML 和 Google Drive" style="display:block;max-width:100%;height:auto;margin:0 auto;border-radius:8px"></a><figcaption style="font-size:.92em;text-align:center;line-height:1.45;margin-top:.45rem">先点下载图标，再选格式或保存位置。</figcaption></figure>
+
+[打开中文离线 HTML 样例 ↗](https://wisteriasoftware.uk/democn)
+
+<span id="backup-restore" aria-hidden="true"></span>
+
+## 11. 怎么备份和恢复书签、高亮？
+
+点击地址栏旁的 OutlineSave 图标，进入**备份与恢复**。
+
+- **本地备份**：选择备份到本机，保存备份文件。换机、换浏览器或重装扩展前，先确认文件已下载。
+- **Google Drive 备份**：授权连接你自己的 Google Drive 后，可以立即备份，也可以开启自动备份。备份文件放在你自己的 Google Drive，不会存到 OutlineSave 的服务器。没有 Google Drive，也可手动下载本地备份文件；本地备份不提供自动定时。
+- **恢复**：回到同一入口，选本地备份文件；或连接原来的 Google Drive，选一份云端备份手动恢复。对冲突项默认保留本地版本。
+
+这里备份的是 **ChatGPT 标注**：书签、颜色、高亮、下划线和备注；**不含聊天正文和激活码**。要把对话存到自己的 Google Drive，请在下载菜单里另选 Google Drive（如该入口可用）。这是导出对话，不是标注自动备份。
+
+<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:16px 24px;margin:1.1rem 0;align-items:flex-start"><figure style="margin:1.05rem auto;text-align:center;width:min(100%,285px);flex:1 1 230px;margin:0"><a href="/images/outlinesave-guide/backup-local.webp" style="border:0"><img src="/images/outlinesave-guide/backup-local.webp" width="628" height="1053" loading="lazy" decoding="async" alt="备份与恢复中的本地备份下载、导入与自动备份开关" style="display:block;max-width:100%;height:auto;margin:0 auto;border-radius:8px"></a><figcaption style="font-size:.92em;text-align:center;line-height:1.45;margin-top:.45rem">本地备份与自动备份入口</figcaption></figure><figure style="margin:1.05rem auto;text-align:center;width:min(100%,285px);flex:1 1 230px;margin:0"><a href="/images/outlinesave-guide/backup-restore.webp" style="border:0"><img src="/images/outlinesave-guide/backup-restore.webp" width="642" height="1147" loading="lazy" decoding="async" alt="Google Drive 云端备份列表，每份备份旁有 Restore 按钮" style="display:block;max-width:100%;height:auto;margin:0 auto;border-radius:8px"></a><figcaption style="font-size:.92em;text-align:center;line-height:1.45;margin-top:.45rem">选一份云端备份手动恢复</figcaption></figure></div>
+
+<span id="activation" aria-hidden="true"></span>
+
+## 12. 怎么激活 Pro？
+
+购买后，到结账邮箱找 OutlineSave 发码邮件，也可看看垃圾邮件。点地址栏旁的 OutlineSave 图标，再点顶部的**激活**。把邮件里的激活码按原样粘贴，提交后确认已显示 **Pro**。
+
+同一个激活码可以用于多个浏览器安装。同一台电脑上的 Chrome 和 Edge 算两个安装。换电脑、换浏览器或重装后，用原来的激活码重新激活即可；名额用满时，会自动释放最久未使用的安装，不用手动解绑。遇到激活问题请联系技术支持，不要在公开评论里贴完整激活码。
+
+<span id="version" aria-hidden="true"></span>
+
+## 13. 怎么看插件版本和授权状态？
+
+点浏览器地址栏旁的 OutlineSave 图标。弹窗顶部，**OutlineSave** 名称旁是**版本号**，同一区域会显示当前授权状态，例如**免费版**或 **Pro**。点顶部产品名或状态，可打开账户权益查看详情。也可以在浏览器的**管理扩展程序**里查版本号。
+
+<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:16px 24px;margin:1.1rem 0"><figure style="margin:1.05rem auto;text-align:center;width:min(100%,335px);margin:0;flex:0 1 335px"><a href="/images/outlinesave-guide/popup.webp" style="border:0"><img src="/images/outlinesave-guide/popup.webp" width="664" height="934" loading="lazy" decoding="async" alt="OutlineSave 扩展弹窗，顶部显示版本与 Pro 状态，底部有 Feedback" style="display:block;max-width:100%;height:auto;margin:0 auto;border-radius:8px"></a></figure><p style="flex:0 1 225px;margin:0">看弹窗<strong>顶部</strong>的版本和授权状态；要反馈，点底部的 <strong>Feedback</strong>。</p></div>
+
+<span id="feedback" aria-hidden="true"></span>
+<span id="问题反馈" aria-hidden="true"></span>
+
+## 14. 遇到问题或想提建议，怎么反馈？
+
+点浏览器地址栏旁的 OutlineSave 扩展图标，在弹窗底部点 **反馈（Feedback）**。写明你在哪个平台、点了什么、出现了什么。如果问题复杂，可以自己选择附一张截图；发之前请遮住隐私内容和激活码。
+
+**想收到邮件回复，就填写邮箱。** 提交后发给开发者，通常约一个工作日内回复。反馈页会带上插件版本，不会自动附上聊天正文或截图。
+
+也可以发邮件给开发者：[support@wisteriasoftware.uk](mailto:support@wisteriasoftware.uk)。
+
+<span id="manage-subscription" aria-hidden="true"></span>
+
+## 15. 怎么查看有效期和管理订阅？
+
+打开聊天页里的目录，点左上角的**头像**。在账户状态卡上，可以查看授权类型和有效期（如适用）。
+
+如果是订阅用户，卡片上会出现**管理订阅**，点它可进入订阅管理。终身买断不是订阅，不会有这个入口。
+
+<span id="恢复工具栏" aria-hidden="true"></span>
+<span id="隐私说明" aria-hidden="true"></span>
+
+## 隐私与相关指南
+
+普通目录、标注和本地导出不会把聊天正文发到 OutlineSave 的服务器。选择 Google Drive 时，只连接你授权的账号。更多说明见 [OutlineSave 隐私政策](https://wisteriasoftware.uk/privacy.html)。
+
+<span id="常见问题" aria-hidden="true"></span>
+<span id="下一步" aria-hidden="true"></span>
+
+- [低打扰使用指南](/Product-Docs/zh/chatgpt-hide-toolbar-sidebar-low-distraction/)：隐藏工具栏、快捷键与侧栏尺寸。
+- [OutlineSave 产品页](https://wisteriasoftware.uk/zh-Hans/outlinesave)：功能演示和安装入口。
+
+*OutlineSave 由 Wisteria Software 开发。*
