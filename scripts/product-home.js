@@ -1,6 +1,7 @@
 'use strict';
 
 const fs = require('node:fs');
+const { escapeHTML } = require('hexo-util');
 const path = require('node:path');
 const { plainText, articleData } = require('../lib/site-content');
 const { header, searchDialog, version } = require('../lib/site-shell');
@@ -9,6 +10,14 @@ hexo.extend.generator.register('product-information-home', function(locals) {
   const posts = locals.posts.sort('-updated').toArray();
   const search = posts.map(articleData);
   for (const item of search) {
+    if (item.translationKey === 'anna-local-first-ai-chat-archive') {
+      item.aliases = item.lang === 'en'
+        ? ['product story', 'why i built outlinesave']
+        : ['产品故事', '产品理念', '我是谁', '为什么做这个产品', '印象笔记'];
+    }
+    if (item.translationKey === 'outline-changelog') {
+      item.aliases = item.lang === 'en' ? ['changelog', 'release notes'] : ['更新日志', '产品更新'];
+    }
     if (item.translationKey !== 'outline-guide') continue;
     item.aliases = item.lang === 'en'
       ? ['guide', 'user guide', 'overview guide', 'outlinesave guide', 'outlinesave user guide']
@@ -31,7 +40,14 @@ hexo.extend.generator.register('product-information-home', function(locals) {
     }));
   });
   const template = fs.readFileSync(path.join(this.source_dir, '_data/homepage.html'), 'utf8');
+  const changelog = search.filter(item => item.translationKey === 'outline-changelog');
+  const zh = changelog.find(item => item.lang === 'zh-CN');
+  const en = changelog.find(item => item.lang === 'en');
   const html = template
+    .replace('__LOG_TITLE_ZH__', escapeHTML(zh.title))
+    .replace('__LOG_TITLE_EN__', escapeHTML(en.title))
+    .replace('__LOG_SUMMARY_ZH__', escapeHTML(zh.summary))
+    .replace('__LOG_SUMMARY_EN__', escapeHTML(en.summary))
     .replace('__SITE_HEADER__', header(this,'home'))
     .replace('__SITE_SEARCH__', searchDialog(this))
     .replaceAll('__ASSET_VERSION__', version);

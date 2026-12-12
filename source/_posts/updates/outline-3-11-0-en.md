@@ -19,6 +19,7 @@ tags:
   - PDF Export
 lang: en
 article_type: 产品更新
+archive_only: true
 translation_key: outline-3-11-0
 ---
 

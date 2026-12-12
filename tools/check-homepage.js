@@ -33,14 +33,14 @@ const parser = new Parser({
   }
 }, { decodeEntities: true });
 parser.end(home);
-for (const [page, marker] of [['faq', 'free-pro'], ['updates', '3.11.0']]) {
+for (const [page, marker] of [['faq', 'free-pro'], ['updates', 'outline-changelog']]) {
   const pageHtml = fs.readFileSync(path.join(root, page, 'index.html'), 'utf8');
   assert(pageHtml.includes(marker), `${page} content missing`);
   const source = fs.readFileSync(`source/${page}/index.md`, 'utf8');
   for (const [, href] of source.matchAll(/href="(\/[^"#?]+)(?:#[^"]*)?"/g)) links.push(href);
 }
 assert.equal(headings, 1, 'Expected one main heading');
-assert.deepEqual(releases, ['/Updates/outline/3-13-80/'], 'Expected one homepage update');
+assert.deepEqual(releases, ['/Changelog/changelog/outline-changelog/'], 'Expected one homepage update');
 assert(!home.includes('3.11.0'), 'Old release announcement is still present on the homepage');
 assert.equal(englishGuides, 2, 'Expected English guide links in the hero and task section');
 assert.equal(navSearch, 1, 'Expected one navigation search trigger');

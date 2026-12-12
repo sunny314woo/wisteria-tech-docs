@@ -60,8 +60,9 @@
     "安装到 Edge": "Add to Edge",
     "按任务找教程": "Find a guide by task",
     "常见问题与产品更新": "FAQ and product updates",
-    "OutlineSave 更新说明": "OutlineSave release notes",
-    "查看 PDF 导出改动和后续的 Chrome 版本回退说明。": "See the PDF export changes and the subsequent Chrome rollback.",
+    "产品故事": "Product story",
+    "我为什么做 OutlineSave": "Why I built OutlineSave",
+    "我是 Anna。一次搜出一百多个结果的 Ctrl+F、一段查不到的游戏充值记录，还有一批搬不走的笔记，让我想把 AI 聊天留在自己手里。": "I’m Anna. A search with over 100 matches, missing game purchase records and notes I couldn’t move led me to keep my own copy of my AI chats.",
     "离线 HTML 交互演示": "Offline HTML interactive demo",
     "OutlineSave 实际导出样例": "A real OutlineSave export",
     "阅读导出教程": "Read the export guide"
@@ -74,12 +75,15 @@
     '/Outline/outline/offline-html-export/': '/Product-Docs/en/how-to-save-chatgpt-as-searchable-offline-html/',
     '/Product-Docs/zh/chatgpt-long-conversation-outline-incomplete-or-missing/': '/Product-Docs/en/faq-chatgpt-outline-incomplete-long-conversation/',
     '/faq/#free-pro': '/faq/#free-pro-en',
-    '/Updates/outline/3-13-80/': '/Updates/en/outline/3-13-80/'
+    '/Changelog/changelog/outline-changelog/': '/Changelog/en/outline-changelog/',
+    '/产品文档/zh/why-heavy-ai-users-need-local-first-archive-workflow/': '/Product-Docs/en/why-heavy-ai-users-need-local-first-conversation-archive-workflow/'
   };
 
   const links = [...document.querySelectorAll('main a:not([hreflang]), .demo-instruction a')]
     .map(link => [link, link.getAttribute('href')])
     .filter(([, href]) => Object.hasOwn(englishPaths, href));
+  const logLabels = [...document.querySelectorAll('.release-item [data-en]')]
+    .map(element => [element, element.textContent]);
   const originalText = new Map();
   const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
   while (walker.nextNode()) {
@@ -97,6 +101,9 @@
     const actions = document.querySelector('.guide-actions');
     const primaryGuide = actions.querySelector(english ? '[hreflang="en"]' : '[hreflang="zh-CN"]');
     actions.prepend(primaryGuide);
+    for (const [element, label] of logLabels) {
+      element.textContent = english ? element.dataset.en : label;
+    }
     originalText.forEach((text, node) => {
       const key = text.trim();
       node.nodeValue = english ? text.replace(key, translations[key]) : text;

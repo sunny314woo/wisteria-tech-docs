@@ -77,6 +77,10 @@ function documentPage(hexo,{route,title,description='',lang='zh-CN',active='arti
 function directoryButton(){return `<button class="directory-toggle" type="button" aria-controls="directory" aria-expanded="false">${icon('list')}${t('目录','Contents')}</button>`;}
 function listing(hexo,route,items,context={}) {
   context={type:'all',tag:'',category:'',year:'',month:'',...context};
+  // Keep historical announcements accessible in date and taxonomy archives.
+  if (['articles/index.html', 'updates/index.html', 'help/index.html'].includes(route)) {
+    items = items.filter(item => !item.archiveOnly);
+  }
   const title=context.title || (context.tag?'标签：'+context.tag:context.category || (context.type==='all'?'全部文章':context.type==='教程'?'使用指南':context.type));
   const language=items.some(item=>item.lang==='zh-CN'&&contextMatches(item,context))?'zh-CN':items.some(item=>item.lang==='en'&&contextMatches(item,context))?'en':'zh-CN';
   const visible=items.filter(item=>item.lang===language&&contextMatches(item,context));

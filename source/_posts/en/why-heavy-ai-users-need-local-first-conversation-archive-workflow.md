@@ -10,6 +10,8 @@ tags:
   - Local-first
   - AI Knowledge Management
 author: Anna
+pin: 80
+article_type: 相关文章
 translation_key: anna-local-first-ai-chat-archive
 lang: en
 description: "OutlineSave developer Anna explains why 100-plus Ctrl+F matches led her to build a chat outline, and why she added LaTeX copy and searchable local HTML."

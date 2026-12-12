@@ -15,7 +15,7 @@ const home=fs.readFileSync(path.join(root,'index.html'),'utf8');
 const expectedHeader=header(home);assert(expectedHeader,'Shared home header missing');
 const releaseHub=parseDocument(fs.readFileSync(path.join(root,'updates/index.html'),'utf8'));
 const currentRelease=byClass(releaseHub,'post-link')[0]?.attribs.href || '';
-assert.match(currentRelease,/^\/Updates\/outline\/\d+-\d+-\d+\/$/,'Missing current Chinese release link');
+assert.match(currentRelease,/^\/Changelog\/changelog\/outline-changelog\/$/,'Missing current Chinese release link');
 const broken=[];let interiorCount=0,linkCount=0;
 for(const file of htmlFiles){
   const relative=path.relative(root,file);
@@ -50,7 +50,8 @@ for(const file of htmlFiles){
       if(relative==='articles/index.html'){
         const titles=rows.slice(0,2).map(row=>dom.textContent(byClass(row,'post-title')[0]));
         assert(titles[0].includes('怎么用'),'Usage guide is not first');assert.equal(byClass(rows[1],'post-link')[0].attribs.href,currentRelease,'Current update is not second');
-        assert.equal(rows.filter(row=>row.attribs.class.includes('is-pinned')).length,2,'Expected two pinned articles');
+        assert.equal(rows.filter(row=>row.attribs.class.includes('is-pinned')).length,3,'Expected three pinned articles');
+        assert.match(byClass(rows[2],'post-link')[0].attribs.href, /why-heavy-ai-users-need-local-first-archive-workflow/);
         assert(byClass(tree,'tag-filter').length>=41,'Missing existing tags');
       }
     }
@@ -67,4 +68,4 @@ const update=fs.readFileSync(path.join(root,'Updates/outline/3-11-0/index.html')
 const updateText=dom.textContent(parseDocument(update));
 for(const token of ['3.11.0','前 100 条目录','每周一恢复','3 次 HTML','导航稳定性','界面优化'])assert(updateText.includes(token),'Release announcement missing '+token);
 assert(home.includes('href="/articles/"'),'Home Article menu is not a page link');
-console.log(`Interiors validated: ${interiorCount} pages, shared headers, two pinned articles, ${linkCount} links checked; all internal targets exist.`);
+console.log(`Interiors validated: ${interiorCount} pages, shared headers, three pinned articles, ${linkCount} links checked; all internal targets exist.`);

@@ -45,6 +45,15 @@ html[data-theme="dark"] .shot-action,html[data-theme="dark"] .demo-kind,html[dat
 @media(max-width:850px){.header-inner{min-height:70px;gap:15px}.header-tools{margin-left:auto;gap:10px}.header-search span,.header-search kbd{display:none}.header-search{min-width:35px;justify-content:center}.mobile-toggle{display:grid;place-items:center}.site-nav{display:none;position:absolute;top:70px;left:0;right:0;border-bottom:1px solid var(--line);padding:12px 18px;background:#fff;margin:0}.site-nav[data-open="true"]{display:grid;grid-template-columns:1fr 1fr;gap:0 20px}.site-nav a{padding:13px 8px;font-size:1rem}.official{display:none}}
 @media(max-width:420px){.home-theme{display:none}.header-tools{gap:7px}.header-inner{gap:8px}.home-language{font-size:.76rem}.hero h1:lang(en){font-size:2rem}}
 
+.guide-home .release-item, .product-story a {
+  display: block;
+  padding: 12px 0 20px;
+}
+.product-story { margin-top: 24px; }
+.product-story h2 { font-size: 1.3rem; }
+.product-story h3 { font-size: 1.02rem; font-weight: 600; }
+.product-story a:hover h3 { color: var(--brand); }
+.product-story p { margin-top: 5px; color: var(--text); font-size: .9rem; }
 .guide-hero {
   margin-top: clamp(20px, 4vw, 48px);
   padding: clamp(28px, 5vw, 64px) clamp(16px, 4vw, 48px);

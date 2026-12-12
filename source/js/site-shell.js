@@ -87,7 +87,9 @@ function render(){
       if(!title&&!summary&&!keywords&&!body)return null;
       score+=(title?40:0)+(summary?12:0)+(keywords?16:0)+(body?1:0);
     }
-    if(!words.length)score+=item.pin||0;
+    if (item.archiveOnly && !words.length) return null;
+    if (!words.length) score += item.pin || 0;
+    if (item.archiveOnly) score -= 100;
     return{item,score};
   }).filter(Boolean).sort((a,b)=>b.score-a.score||(b.item.updated||b.item.date||'').localeCompare(a.item.updated||a.item.date||''));
   $('.site-search-meta').textContent=words.length?t(`找到 ${found.length} 篇结果`,`${found.length} results`):t(`全部文档 · ${items.length} 篇`,`All documentation · ${items.length}`);

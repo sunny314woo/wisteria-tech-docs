@@ -11,13 +11,7 @@ description: "Wisteria Software 官方产品更新公告与历史版本记录，
   <p class="wt-docs-breadcrumb"><a href="/">首页</a> / 更新日志</p>
   <h1>产品更新日志</h1>
   <p>这里记录 Wisteria Software 产品已经发布的变化。计划中的功能、审核中的版本和尚未发布的权益调整，不会提前写成已上线。</p>
-  <div class="wt-docs-utility-feature">
-    <small>OutlineSave · 已发布版本重点</small>
-    <h2>3.13.81：Chrome 暂时恢复 3.13.60</h2>
-    <p>旧版代码以新版本号自动更新。Edge 不变。</p>
-    <a href="/Updates/outline/3-13-80/">查看回退说明和目录实测 →</a>
-  </div>
-  <p><a href="/Changelog/changelog/outline-changelog/">OutlineSave 历史版本</a> · <a href="/Updates/outline/3-11-0/">3.11.0 更新说明</a></p>
+  <p><a href="/Changelog/changelog/outline-changelog/">OutlineSave 更新日志</a>，从最新版本开始查看功能变化、修复和回退说明。</p>
   <h2>其他产品</h2>
   <p><a href="/Changelog/changelog/inbox-changelog/">Inbox 更新日志</a> · <a href="/help/">使用教程与帮助</a></p>
   <h2>如何获取新版本</h2>
@@ -27,8 +21,7 @@ description: "Wisteria Software 官方产品更新公告与历史版本记录，
 <div class="wt-home-lang-en" lang="en">
   <p class="wt-docs-breadcrumb"><a href="/">Home</a> / Release notes</p>
   <h1>Product release notes</h1><p>Verified, published changes to Wisteria Software products. Planned or review-pending changes are not presented as shipped.</p>
-  <div class="wt-docs-utility-feature"><small>OutlineSave · PUBLISHED RELEASE HIGHLIGHT</small><h2>3.13.81: Chrome returns to the 3.13.60 code</h2><p>Chrome updates automatically under the new version number. Edge is unchanged.</p><a href="/Updates/en/outline/3-13-80/">Read the rollback note and test results →</a></div>
-  <p><a href="/Changelog/changelog/outline-changelog/">OutlineSave version history</a> · <a href="/Updates/en/outline/3-11-0/">3.11.0 release notes</a></p>
+  <p><a href="/Changelog/en/outline-changelog/">OutlineSave changelog</a> lists features, fixes and rollbacks, newest first.</p>
   <h2>Other products</h2><p><a href="/Changelog/changelog/inbox-changelog/">Inbox changelog</a> · <a href="/help/">Guides &amp; help</a></p>
   <h2>Getting updates</h2><p>Chrome extensions usually update through the browser store. Check the version number in your extension; store rollout times can vary.</p>
   <p>When a released update changes Free or PRO entitlements, we will document the effective rules and existing-license protections here.</p>

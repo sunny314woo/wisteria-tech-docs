@@ -10,6 +10,8 @@ tags:
   - 本地优先
   - 本地优先知识管理
 author: Anna
+pin: 80
+article_type: 相关文章
 translation_key: anna-local-first-ai-chat-archive
 lang: zh-CN
 description: "从 Ctrl+F 搜出一百多个匹配，到能回查旧方案、复制 LaTeX 公式和离线保存整段聊天。OutlineSave 独立开发者 Anna 讲她为什么做这个工具。"
