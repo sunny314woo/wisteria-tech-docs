@@ -25,7 +25,9 @@ for(const file of htmlFiles){
   const tree=parseDocument(html);
   assert.equal(find(tree,node=>node.attribs?.id==='site-search-dialog').length,1,'Missing shared search at '+relative);
   assert(html.includes('src="/js/site-shell.js?'),'Missing shared behavior at '+relative);
-  assert(html.includes('href="/images/wisteria-docs.svg"'),'Missing shared favicon at '+relative);
+  const icons=find(tree,node=>node.name==='link' && node.attribs.rel==='icon').map(node=>node.attribs.href.split('?')[0]);
+  assert.deepEqual(icons,['/favicon.ico','/images/favicon.svg'],'Missing shared favicon at '+relative);
+  for(const icon of icons)assert(fs.existsSync(path.join(root,icon)),'Missing '+icon);
   if(relative!=='index.html'){
     assert(html.includes('reader-shell'),'Legacy inner layout at '+relative);
     assert.equal(header(html),expectedHeader,'Header differs in '+relative);interiorCount++;
