@@ -104,6 +104,8 @@ OpenAI 在 **2026 年 6 月 8 日**的 ChatGPT Release Notes 中正式加入了 
 
 如果你需要的是后者，可以继续阅读本站的长对话导航、ChatGPT Outline、Bookmark 和离线导出专题。
 
+想从头了解 OutlineSave 的目录、跳转、书签和导出，请看 [OutlineSave 使用指南](/Outline/outline/getting-started/)。
+
 ## 常见问题
 
 ### ChatGPT 官方目录需要多少条对话才出现？

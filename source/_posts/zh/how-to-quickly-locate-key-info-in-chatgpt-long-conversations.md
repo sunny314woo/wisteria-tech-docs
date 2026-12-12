@@ -55,6 +55,8 @@ ChatGPT 和 Gemini 的对话机制天然倾向于"持续追问"。你先问一�
 
 如果你需要在对话之外搜索或引用，直接导出为 Markdown 文件比截图或复制粘贴效果好很多。Markdown 保留标题层级、代码块格式和列表结构，导出的内容可以直接放进本地笔记或知识库。
 
+想从头了解 OutlineSave 的目录、跳转、书签和导出，请看 [OutlineSave 使用指南](/Outline/outline/getting-started/)。
+
 ## 推荐工作流
 
 从实践角度看，最流畅的方式不是事后补救，而是边聊边整理：

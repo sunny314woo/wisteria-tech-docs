@@ -37,9 +37,9 @@ share_image_alt: "ChatGPT 长对话中用 OutlineSave 两级目录定位旧回�
 
 <script defer src="/images/outlinesave-guide/guide-demo.js"></script>
 
-**快速开始：**打开已有的 AI 对话（如 ChatGPT），找到右侧浮动工具栏。
+<strong>快速开始：</strong>打开已有的 AI 对话（如 ChatGPT），找到右侧浮动工具栏。
 
-**支持平台：**ChatGPT · Gemini · Claude · DeepSeek。
+<strong>支持平台：</strong>ChatGPT · Gemini · Claude · DeepSeek。
 
 <span id="getting-started" aria-hidden="true"></span>
 <span id="安装与开始使用" aria-hidden="true"></span>
@@ -205,7 +205,7 @@ ChatGPT 自带目录不见了？看[排查指南](/Product-Docs/zh/chatgpt-long-
 
 ## 隐私与相关指南
 
-本地整理和导出不会把聊天正文发到 OutlineSave 服务器。详见 [OutlineSave 隐私政策](https://wisteriasoftware.uk/privacy.html)。
+本地整理和导出不会把聊天正文发到 OutlineSave 服务器。详见 [OutlineSave 隐私政策](https://wisteriasoftware.uk/privacy)。
 
 <span id="常见问题" aria-hidden="true"></span>
 <span id="下一步" aria-hidden="true"></span>

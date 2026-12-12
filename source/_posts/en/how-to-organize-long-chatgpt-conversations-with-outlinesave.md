@@ -236,7 +236,7 @@ Click the **profile icon** at the top left of the outline. The card shows your l
 
 ## Privacy and related guides
 
-Outline, annotation and local export features don’t send chats to OutlineSave’s servers. Google Drive connects only to the account you authorize. See the [OutlineSave privacy notice](https://wisteriasoftware.uk/privacy.html).
+Outline, annotation and local export features don’t send chats to OutlineSave’s servers. Google Drive connects only to the account you authorize. See the [OutlineSave privacy notice](https://wisteriasoftware.uk/privacy).
 
 - [Hide the toolbar and reduce on-page clutter](/Product-Docs/en/chatgpt-hide-toolbar-sidebar-low-distraction/)
 - [OutlineSave product page](https://wisteriasoftware.uk/outlinesave)

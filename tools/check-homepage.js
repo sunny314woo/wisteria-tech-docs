@@ -9,34 +9,27 @@ const root = path.join(process.cwd(), 'public');
 const home = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 const ids = new Set();
 const links = [];
-let preDepth = 0;
 let headings = 0;
-let announcement = 0;
+const releases = [];
+let englishGuides = 0;
+let navSearch = 0;
+let canonical;
 let tasks = 0;
-let content = '';
-let readingContent = false;
 
 const parser = new Parser({
   onopentag(name, attrs) {
-    if (name === 'pre' || name === 'code') preDepth++;
     if (attrs.id) {
       assert(!ids.has(attrs.id), `Duplicate home ID: ${attrs.id}`);
       ids.add(attrs.id);
     }
     if (name === 'h1') headings++;
-    if (name === 'section' && (attrs.class || '').split(' ').includes('announcement')) {
-      assert.equal(preDepth, 0, 'Announcement was emitted as code');
-      announcement++;
-    }
+    if (name === 'a' && (attrs.class || '').split(' ').includes('release-item')) releases.push(attrs.href);
+    if (name === 'a' && attrs.hreflang === 'en' && attrs.href === '/Product-Docs/en/how-to-organize-long-chatgpt-conversations-with-outlinesave/') englishGuides++;
+    if (name === 'button' && Object.hasOwn(attrs, 'data-open-search')) navSearch++;
+    if (name === 'link' && attrs.rel === 'canonical') canonical = attrs.href;
     if (name === 'a' && (attrs.class || '').split(' ').includes('task')) tasks++;
     if (attrs.href && !/^(https?:|mailto:|data:)/.test(attrs.href)) links.push(attrs.href);
     if (attrs.src && !attrs.src.startsWith('data:')) links.push(attrs.src);
-    if (name === 'script' && attrs.id === 'home-content') readingContent = true;
-  },
-  ontext(text) { if (readingContent) content += text; },
-  onclosetag(name) {
-    if (name === 'pre' || name === 'code') preDepth--;
-    if (name === 'script') readingContent = false;
   }
 }, { decodeEntities: true });
 parser.end(home);
@@ -47,19 +40,21 @@ for (const [page, marker] of [['faq', 'free-pro'], ['updates', '3.11.0']]) {
   for (const [, href] of source.matchAll(/href="(\/[^"#?]+)(?:#[^"]*)?"/g)) links.push(href);
 }
 assert.equal(headings, 1, 'Expected one main heading');
-assert.equal(announcement, 1, 'Expected a real announcement section');
+assert.deepEqual(releases, ['/Updates/outline/3-13-80/'], 'Expected one homepage update');
+assert(!home.includes('3.11.0'), 'Old release announcement is still present on the homepage');
+assert.equal(englishGuides, 2, 'Expected English guide links in the hero and task section');
+assert.equal(navSearch, 1, 'Expected one navigation search trigger');
+assert.equal(canonical, 'https://blog.wisteriasoftware.uk/', 'Homepage canonical changed');
 assert.equal(tasks, 5, 'Expected five task links');
 assert(!/__HOME_|@@|&lt;section/.test(home), 'Unresolved or escaped homepage markup');
 assert(!home.includes('base64,'), 'Large media must be separate static assets');
 
-const data = JSON.parse(content);
 const search = JSON.parse(fs.readFileSync(path.join(root, 'home-search.json'), 'utf8'));
 const legacySearch = JSON.parse(fs.readFileSync(path.join(root, 'search.json'), 'utf8'));
 assert(search.length >= 87, 'Full search lost existing articles');
-assert.equal(new Set(data.articles.map(item => item.href)).size, data.articles.length, 'Duplicate related articles');
-assert(data.articles.some(item => item.group === '开发笔记' && item.title.includes('FastAPI')), 'Developer notes missing');
-assert(data.articles.some(item => item.lang === 'en'), 'English articles missing');
-assert(!data.articles.some(item => /\/Changelog\//.test(item.href)), 'Release notes should use the updates section');
+assert.equal(new Set(search.map(item => `${item.lang}:${item.href}`)).size, search.length, 'Duplicate search entries');
+assert(search.some(item => item.group === '开发笔记' && item.title.includes('FastAPI')), 'Developer notes missing from search');
+assert(search.some(item => item.lang === 'en'), 'English articles missing from search');
 for (const item of search) {
   assert(!/"@context"|"@graph"|<script\b|<style\b/.test(item.body), `Non-content data leaked into ${item.title}`);
   links.push(item.href);
@@ -83,4 +78,4 @@ assert.equal(
   fs.readFileSync('source/images/homepage/export-demo.html', 'utf8'),
   'The interactive sample must remain raw HTML, without a NexT wrapper'
 );
-console.log(`Homepage validated: ${tasks} task entries, ${data.articles.length} related articles, ${search.length} search entries, ${links.length} link/asset checks.`);
+console.log(`Homepage validated: ${tasks} task entries, ${search.length} search entries, ${links.length} link/asset checks.`);

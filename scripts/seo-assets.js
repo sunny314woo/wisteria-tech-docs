@@ -99,6 +99,7 @@ hexo.extend.generator.register('seo-sitemap', function(locals) {
   }));
 
   const entries = uniqueByPath([...sections, ...pages, ...posts, ...categories, ...tags])
+    .filter(({ path }) => path === '' || path.endsWith('/') || /\.html?$/i.test(path))
     .map(item => sitemapEntry(hexo, item, '0.5'))
     .join('\n');
 

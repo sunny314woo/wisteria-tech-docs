@@ -53,7 +53,7 @@ function setLanguage(next){
   try{localStorage.setItem('wisteria-ui-language',language);}catch(_){}
 }
 function loadSearch(){
-  if(!request)request=fetch('/home-search.json').then(response=>{
+  if(!request)request=fetch('/home-search.json', {cache: 'no-cache'}).then(response=>{
     if(!response.ok)throw Error('Search unavailable');return response.json();
   }).then(index=>{
     items=index.map(item=>({...item,titleText:normalize(item.title),summaryText:normalize(item.summary),keywordsText:normalize(item.keywords),bodyText:normalize(item.body)}));return items;
@@ -76,8 +76,11 @@ function snippet(item,words){
 }
 function render(){
   if(!items)return;
-  const words=normalize(input.value).split(' ').filter(Boolean);
+  const query = normalize(input.value);
+  const words = query.split(' ').filter(Boolean);
   const found=items.map(item=>{
+    // Exact guide names outrank incidental mentions, including in the other UI language.
+    if (item.aliases?.includes(query)) return {item, score: Number.MAX_SAFE_INTEGER};
     let score=item.lang===language?(words.length?8:1000):0;
     for(const word of words){
       const title=item.titleText.includes(word),summary=item.summaryText.includes(word),keywords=item.keywordsText.includes(word),body=item.bodyText.includes(word);

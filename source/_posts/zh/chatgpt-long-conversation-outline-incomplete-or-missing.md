@@ -112,6 +112,8 @@ OutlineSave 的思路是先把 conversation 变成一张结构地图。
 
 **先知道目标在哪里，再向目标导航，而不是完全依赖盲目滚动。**
 
+想从头了解 OutlineSave 的目录、跳转、书签和导出，请看 [OutlineSave 使用指南](/Outline/outline/getting-started/)。
+
 ## 如果 ChatGPT 官方目录以后又恢复了，还需要 OutlineSave 吗？
 
 如果官方目录已经完全满足你的需求，继续使用官方功能即可。

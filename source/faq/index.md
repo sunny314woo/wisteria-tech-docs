@@ -34,7 +34,7 @@ description: "OutlineSave 官方常见问题：目录导航、标注备份、HTM
   <p>OutlineSave 以本地处理和存储对话整理数据为主，不向自己的服务器上传 AI 对话正文。原始对话仍由 ChatGPT 等平台处理；你主动导出或分享的文件应自行检查隐私内容。</p>
   <h2 id="subscription">购买、授权与支持</h2>
   <h3>如何找回购买信息或解决激活问题？</h3>
-  <p>请通过购买时使用的邮箱检查授权邮件，或从 <a href="https://wisteriasoftware.uk/support.html" target="_blank" rel="noopener noreferrer">官方支持页面</a>联系开发者。不要公开分享激活码。</p>
+  <p>请通过购买时使用的邮箱检查授权邮件，或从 <a href="https://wisteriasoftware.uk/support" target="_blank" rel="noopener noreferrer">官方支持页面</a>联系开发者。不要公开分享激活码。</p>
   <h3>如何确认订阅是否自动续费？</h3>
   <p>请以购买时 Paddle 结账页面和授权邮件的条款为准。现有一次性许可证不会因为网站未来调整价格或订阅方案而自动转为续费订阅。</p>
   <p><a href="/help/">浏览全部教程</a> · <a href="/updates/">查看更新日志</a> · <a href="https://wisteriasoftware.uk/" target="_blank" rel="noopener noreferrer">产品官网</a></p>
@@ -56,7 +56,7 @@ description: "OutlineSave 官方常见问题：目录导航、标注备份、HTM
   <h3>Can I keep using OutlineSave after the trial?</h3><p>Yes. The complete outline remains visible and searchable. In each ChatGPT chat, the first 100 top-level and already-loaded entries are free to navigate. Free includes 3 shared HTML/PDF exports per week, resetting Monday at 00:00 UTC without rollover, plus unlimited Markdown/JSON exports. Bookmarks, highlights and notes remain available. New trial availability depends on your installed version; existing active trials and paid licenses retain their original terms.</p>
   <h3>Does OutlineSave upload my AI chats to its own server?</h3><p>Conversation organization is local-first, and OutlineSave does not upload conversation text to its own server. Your AI platform still processes the original chat. Check sensitive content before sharing exports.</p>
   <h2 id="subscription-en">Licensing &amp; support</h2>
-  <h3>How can I recover my activation details?</h3><p>Check the email used at purchase, or contact us through the <a href="https://wisteriasoftware.uk/support.html" target="_blank" rel="noopener noreferrer">official support page</a>. Keep activation codes private.</p>
+  <h3>How can I recover my activation details?</h3><p>Check the email used at purchase, or contact us through the <a href="https://wisteriasoftware.uk/support" target="_blank" rel="noopener noreferrer">official support page</a>. Keep activation codes private.</p>
   <h3>Will my current license automatically become a subscription?</h3><p>No. Existing one-time licenses are not automatically converted into recurring subscriptions. Refer to the terms shown when you purchased your license.</p>
   <p><a href="/help/">All guides</a> · <a href="/updates/">Release notes</a> · <a href="https://wisteriasoftware.uk/" target="_blank" rel="noopener noreferrer">Product website</a></p>
 </div>

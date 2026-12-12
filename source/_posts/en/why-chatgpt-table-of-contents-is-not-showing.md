@@ -41,6 +41,8 @@ If you can’t find the chat itself, use Search in ChatGPT’s left sidebar. If 
 2. Type a word you remember from the question or the answer heading, such as an error code or a function name. Some chats have no useful heading for a particular reply; start from the question in that case.
 3. Click a matching entry. OutlineSave builds and caches the list of questions and answer headings in batches, so you can click an entry as soon as it’s listed. For a distant reply, the page may still have to load the older message before it can jump there. If you see a locating message, wait for the reply to appear.
 
+For a step-by-step walkthrough of the outline, bookmarks and export, see the [OutlineSave guide](/Product-Docs/en/how-to-organize-long-chatgpt-conversations-with-outlinesave/).
+
 ![OutlineSave filters a long ChatGPT conversation by keyword and shows the matching prompt](/images/homepage/outline-search.webp)
 
 *Here I’ve searched for “OutlineSave.” The panel shows a matching prompt and a short excerpt, so I can tell what I’m clicking before I leave my place.*
