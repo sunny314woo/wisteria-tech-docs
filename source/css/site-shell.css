@@ -59,3 +59,34 @@ mark.search-match{background:#ffe6a3;color:#362b11;text-decoration:underline;pad
 html[data-theme=dark] ::highlight(wisteria-results){background-color:#6b5122;color:#fff0c2}
 html[data-theme=dark] ::highlight(wisteria-article){background-color:#6b5122;color:#fff0c2}
 html[data-theme=dark] mark.search-match{background:#6b5122;color:#fff0c2}
+
+/* Match the product navigation and keep the documentation tools available. */
+.site-header .header-inner{min-height:76px;max-width:1160px;gap:24px}
+.site-header .brand-name{font-size:20px;letter-spacing:-.025em;font-weight:710}
+.site-header .brand img{width:32px;height:35px}
+.site-header .brand{gap:8px}
+.site-header :is(a,a:hover,a[aria-current=page]){text-decoration:none}
+.site-header .site-nav{gap:26px}
+.site-header .site-nav a,.docs-links summary{font-size:17px;font-weight:580}
+.site-header .site-nav a[aria-current=page]{font-weight:700}
+.docs-links{position:relative}
+.docs-links summary{cursor:pointer;white-space:nowrap}
+.docs-links>div{position:absolute;inset:calc(100% + 13px) 0 auto auto;min-width:168px;padding:8px;background:var(--paper);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 32px #34214317}
+.site-header .docs-links a{display:block;padding:9px 12px;font-size:15px}
+.site-header .header-search kbd{display:none}
+.site-header .home-language{display:block;font-size:14px}
+@media(max-width:1150px){
+  .site-header .header-inner{min-height:64px;gap:10px}
+  .site-header .site-nav[data-open=true]{gap:0 14px;align-items:start;max-height:calc(100dvh - 64px);overflow:auto}
+  .docs-links summary{font-size:15px;padding:13px 8px}
+  .docs-links>div{position:static;box-shadow:none;border:0;padding:0;min-width:0}
+}
+@media(max-width:520px){
+  .site-header .brand-name{font-size:clamp(14px,3.8vw,16px)}
+  .site-header .brand{gap:5px}
+  .site-header .brand img{width:24px;height:26px}
+  .site-header .header-tools{gap:4px}
+  .site-header .header-inner{gap:3px}
+}
+
+@media(max-width:850px){.reader-shell .article-meta{flex-wrap:wrap;gap:8px 15px}.reader-shell .directory-toggle{white-space:nowrap;flex-shrink:0;margin-left:auto}}

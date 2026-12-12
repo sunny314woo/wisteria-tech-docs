@@ -1,5 +1,5 @@
 ---
-title: "Outlinesave 7 天免费试用结束后还能继续免费使用吗？"
+title: "OutlineSave 免费版与 Pro 对比：目录跳转与导出额度"
 date: 2026-10-20 10:00:00
 description: "OutlineSave 免费版不会因试用结束而失效。查看目录跳转、标注、Markdown/JSON、每周共 3 次 HTML/PDF 导出及 Pro 权益。"
 keywords:
@@ -17,7 +17,7 @@ tags:
 lang: zh-CN
 ---
 
-**可以。OutlineSave 已有的 7 天免费试用结束后，免费版仍可继续使用。** 免费试用到期不等于免费版到期。是否提供新试用入口，以你安装的插件版本为准。
+**OutlineSave 免费版可以一直使用。** 已有的 Pro 试用结束后，仍可使用免费版。目前不开放新的 Pro 试用。
 
 ## 试用结束后，哪些功能仍然免费？
 

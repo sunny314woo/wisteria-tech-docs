@@ -28,8 +28,8 @@ description: "OutlineSave 官方常见问题：目录导航、标注备份、HTM
   <h3>HTML 和 PDF 导出有哪些不同？</h3>
   <p>HTML 更适合离线搜索、目录导航和交互式回顾；PDF 更适合固定版式的阅读、保存和打印。两个格式的免费额度和当前 PRO 权益，请以插件内说明为准。</p>
   <h2 id="free-pro">免费版与 PRO</h2>
-  <h3>试用结束后还能继续使用 OutlineSave 吗？</h3>
-  <p>可以。完整目录始终可查看和搜索；每个 ChatGPT 对话前 100 条一级目录及已加载条目可免费跳转。HTML/PDF 每周共用 3 次导出额度，每周一 00:00 UTC 恢复，不累计。Markdown/JSON 导出不限次数，书签、高亮和备注继续可用。是否提供新试用入口以安装版本为准；已开启的有效试用及付费许可证保留原有条款。</p>
+  <h3>OutlineSave 免费版可以一直用吗？</h3>
+  <p>可以。完整目录始终可查看和搜索；每个 ChatGPT 对话前 100 条一级目录及已加载条目可免费跳转。HTML/PDF 每周共用 3 次导出额度，每周一 00:00 UTC 恢复，不累计。Markdown/JSON 导出不限次数，书签、高亮和备注继续可用。目前不开放新的 Pro 试用。已生效的试用和付费许可证仍按原条款执行。</p>
   <h3>OutlineSave 会把我的 AI 对话上传到自己的服务器吗？</h3>
   <p>OutlineSave 以本地处理和存储对话整理数据为主，不向自己的服务器上传 AI 对话正文。原始对话仍由 ChatGPT 等平台处理；你主动导出或分享的文件应自行检查隐私内容。</p>
   <h2 id="subscription">购买、授权与支持</h2>
@@ -53,7 +53,7 @@ description: "OutlineSave 官方常见问题：目录导航、标注备份、HTM
   <h3>How do I save a searchable offline HTML?</h3><p>Choose HTML from the extension's export menu. Learn more in the <a href="/Product-Docs/en/how-to-save-chatgpt-as-searchable-offline-html/">offline HTML guide</a>.</p>
   <h3>How are HTML and PDF different?</h3><p>HTML is better for interactive outlines, search, and review. PDF is useful for fixed-layout reading and printing. See your installed extension for current Free and PRO allowances.</p>
   <h2 id="free-pro-en">Free &amp; PRO</h2>
-  <h3>Can I keep using OutlineSave after the trial?</h3><p>Yes. The complete outline remains visible and searchable. In each ChatGPT chat, the first 100 top-level and already-loaded entries are free to navigate. Free includes 3 shared HTML/PDF exports per week, resetting Monday at 00:00 UTC without rollover, plus unlimited Markdown/JSON exports. Bookmarks, highlights and notes remain available. New trial availability depends on your installed version; existing active trials and paid licenses retain their original terms.</p>
+  <h3>Can I keep using OutlineSave for free?</h3><p>Yes. The complete outline remains visible and searchable. In each ChatGPT chat, the first 100 top-level and already-loaded entries are free to navigate. Free includes 3 shared HTML/PDF exports per week, resetting Monday at 00:00 UTC without rollover, plus unlimited Markdown/JSON exports. Bookmarks, highlights and notes remain available. New Pro trials are currently unavailable. Active trials and paid licenses keep their original terms.</p>
   <h3>Does OutlineSave upload my AI chats to its own server?</h3><p>Conversation organization is local-first, and OutlineSave does not upload conversation text to its own server. Your AI platform still processes the original chat. Check sensitive content before sharing exports.</p>
   <h2 id="subscription-en">Licensing &amp; support</h2>
   <h3>How can I recover my activation details?</h3><p>Check the email used at purchase, or contact us through the <a href="https://wisteriasoftware.uk/support.html" target="_blank" rel="noopener noreferrer">official support page</a>. Keep activation codes private.</p>

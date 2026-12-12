@@ -1,5 +1,5 @@
 ---
-title: "Can You Still Use Outlinesave After the 7-Day Free Trial?"
+title: "OutlineSave Free vs. Pro: Navigation and Export Limits"
 date: 2026-10-20 10:00:00
 description: "OutlineSave Free remains usable after a trial. Compare free outline navigation, bookmarks, notes, Markdown/JSON and the shared weekly HTML/PDF allowance with Pro."
 keywords:
@@ -17,7 +17,7 @@ tags:
 lang: en
 ---
 
-**Yes. OutlineSave remains usable after a 7-day trial ends.** The Free plan does not expire, and you do not have to buy Pro to keep the core tools. Trial enrollment varies by installed version; a new trial is not guaranteed.
+**The Free plan does not expire.** You can keep using it after an existing Pro trial ends. New Pro trials are currently unavailable.
 
 ## What stays free after the trial?
 

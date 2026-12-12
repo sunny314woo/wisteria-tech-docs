@@ -2,7 +2,9 @@
 'use strict';
 const $=selector=>document.querySelector(selector),payload=JSON.parse($('#article-data').textContent);
 let language=payload.lang||'zh-CN';
-try{language=localStorage.getItem('wisteria-ui-language')||language;}catch(_){}
+if(!payload.peers?.some(item=>item.lang!==language)){
+  try{language=localStorage.getItem('wisteria-ui-language')||language;}catch(_){}
+}
 const text=(zh,en)=>language==='en'?en:zh;
 const escapeHTML=value=>String(value??'').replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const typeLabels={all:['全部文章','All articles'],'教程':['使用指南','Guides'],'产品更新':['产品更新','Updates'],'常见问题':['常见问题','FAQ'],'相关文章':['博客文章','Blog articles']};

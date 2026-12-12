@@ -37,9 +37,9 @@ share_image_alt: "ChatGPT 长对话中用 OutlineSave 两级目录定位旧回�
 
 <script defer src="/images/outlinesave-guide/guide-demo.js"></script>
 
-**快速开始：**打开已有的 AI 对话（如 ChatGPT），找到右侧浮动工具栏。
+**快速开始**：打开已有的 AI 对话（如 ChatGPT），找到右侧浮动工具栏。
 
-**支持平台：**ChatGPT · Gemini · Claude · DeepSeek。
+**支持平台**：ChatGPT · Gemini · Claude · DeepSeek。
 
 <span id="getting-started" aria-hidden="true"></span>
 <span id="安装与开始使用" aria-hidden="true"></span>
@@ -169,7 +169,7 @@ ChatGPT 自带目录不见了？看[排查指南](/Product-Docs/zh/chatgpt-long-
 
 ## 12. 怎么激活 Pro？
 
-打开购买邮件，复制激活码。地址栏点 OutlineSave → **激活**，粘贴后确认显示 **Pro**。
+付款确认后，在支付成功页或购买时填写的邮箱中复制激活码。地址栏点 OutlineSave → **激活**，粘贴后确认显示 **Pro**。
 
 换浏览器、换机或重装可用原码；名额用满会自动释放最久未使用的安装。同一电脑的不同浏览器分开计。
 
@@ -190,7 +190,9 @@ ChatGPT 自带目录不见了？看[排查指南](/Product-Docs/zh/chatgpt-long-
 
 ## 14. 遇到问题或想提建议，怎么反馈？
 
-地址栏点 OutlineSave → **反馈（Feedback）**。写清平台、操作和问题，可附截图；要收回复请填邮箱。通常约一个工作日回复。反馈不会自动附上聊天正文或截图。
+1. 点击浏览器工具栏里的 OutlineSave 图标，选择「反馈」即可提交问题或建议。
+2. 请说明下载渠道（Chrome 应用商店或 Edge 加载项）、当前插件版本号和具体问题。
+3. 方便的话，请附上截图。需要回复时，请填写邮箱。
 
 也可以写信给 [support@wisteriasoftware.uk](mailto:support@wisteriasoftware.uk)。别附上完整激活码。
 

@@ -33,16 +33,22 @@ function highlightMatches(root,value,name){
   if(!first)return null;
   const range=new Range();range.selectNodeContents(first);return range;
 }
-function closeMenu(){delete nav.dataset.open;menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label',t('展开导航','Open navigation'));}
+const more=nav.querySelector('.docs-links');
+function closeMenu(){more.open=false;delete nav.dataset.open;menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label',t('展开导航','Open navigation'));}
 function setLanguage(next){
   language=next==='en'?'en':'zh-CN';
   document.documentElement.dataset.uiLang=language;
   document.querySelectorAll('.site-header [data-zh],#site-search-dialog [data-zh]').forEach(el=>el.textContent=el.dataset[language==='en'?'en':'zh']);
   document.querySelectorAll('[data-nav]').forEach(el=>el.textContent=t(...labels[el.dataset.nav]));
-  $('.brand').setAttribute('aria-label',t('Wisteria 文档首页','Wisteria documentation home'));
-  $('.brand').title=t('返回文档首页','Back to documentation home');
+  $('.brand').setAttribute('aria-label',t('Wisteria Software 首页','Wisteria Software home'));
+  const lang=t('zh-CN','en');
+  $('.brand').href='https://wisteriasoftware.uk/?lang='+lang;
+  nav.querySelectorAll('[data-site-link]').forEach(link=>{
+    const page=link.dataset.siteLink;
+    const path=page==='demo'?t('democn','demo'):page+'?lang='+lang+(page==='outline-pro'?'#pricing':'');
+    link.href='https://wisteriasoftware.uk/'+path;
+  });
   $('.header-search>span').textContent=t('搜索','Search');$('.header-search').setAttribute('aria-label',t('搜索文档','Search documentation'));
-  $('.official-desktop').textContent=t('官网首页','Website');$('.official-mobile').textContent=t('官网','Website');
   $('.home-language').textContent=t('EN','中文');$('.home-language').setAttribute('aria-label',t('切换语言','Switch language'));
   $('.home-theme').textContent=t('外观','Theme');$('.home-theme').setAttribute('aria-label',t('切换明暗模式','Toggle color theme'));
   $('.site-dialog-close').setAttribute('aria-label',t('关闭搜索','Close search'));
@@ -113,7 +119,14 @@ menu.addEventListener('click',()=>{
   if(menu.getAttribute('aria-expanded')==='true')closeMenu();else{nav.dataset.open='true';menu.setAttribute('aria-expanded','true');menu.setAttribute('aria-label',t('收起导航','Close navigation'));}
 });
 nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',closeMenu));
-document.addEventListener('click',event=>{if(!event.target.closest('.site-header'))closeMenu();});
+document.addEventListener('click',event=>{
+  if(!more.contains(event.target))more.open=false;
+  if(!event.target.closest('.site-header'))closeMenu();
+});
+document.addEventListener('focusin',event=>{if(!nav.contains(event.target)&&!menu.contains(event.target))closeMenu();});
+more.addEventListener('keydown',event=>{
+  if(event.key==='Escape'&&more.open){event.stopPropagation();more.open=false;more.querySelector('summary').focus();}
+});
 $('.home-theme').addEventListener('click',()=>{
   const theme=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=theme;
   try{localStorage.setItem('wisteria-ui-theme',theme);}catch(_){}

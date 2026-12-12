@@ -197,7 +197,7 @@ Backups save **ChatGPT annotations** (bookmarks, colors, highlights, underlines 
 
 ## 12. How do I activate Pro?
 
-1. Find the activation code in your checkout email. Check spam if needed.
+1. Once payment is confirmed, copy the activation code from the payment confirmation page or the email sent to your checkout address. Check spam if needed.
 2. Open the OutlineSave extension menu and choose the activation option at the top.
 3. Paste the code, submit, and check that **Pro** appears.
 
@@ -219,9 +219,9 @@ Reuse the code when you reinstall or change devices or browsers. No new purchase
 
 ## 14. How do I report a problem or suggest a feature?
 
-1. Open the OutlineSave extension menu and click **Feedback** at the bottom.
-2. Share the platform, steps and what happened. Hide private details and activation codes in screenshots.
-3. Leave your email for a reply, usually within one business day.
+1. Click the OutlineSave icon in your browser toolbar and choose **Feedback** to report a problem or suggest a feature.
+2. Tell us where you installed it (Chrome Web Store or Microsoft Edge Add-ons), your extension version and what happened.
+3. Add a screenshot if you can. Leave your email if you’d like a reply.
 
 The form includes your extension version. It doesn’t attach chats or screenshots automatically. You can also email [support@wisteriasoftware.uk](mailto:support@wisteriasoftware.uk).
 
