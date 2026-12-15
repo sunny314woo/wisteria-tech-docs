@@ -17,7 +17,6 @@ tags:
   - Product Updates
 lang: en
 article_type: 产品更新
-pin: 90
 translation_key: outline-3-13-80
 ---
 
