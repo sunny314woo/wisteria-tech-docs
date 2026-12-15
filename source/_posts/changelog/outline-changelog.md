@@ -1,7 +1,7 @@
 ---
 title: OutlineSave 更新日志
 date: 2026-05-18 10:14:00
-updated: 2026-12-11 17:06:00
+updated: 2026-12-14 12:26:54
 description: "OutlineSave 更新日志，记录 Wisteria Software 产品在功能、体验和工作流上的更新，帮助用户了解 OutlineSave 的近期变化。"
 keywords:
   - AI 对话导航
@@ -18,6 +18,13 @@ lang: zh-CN
 ---
 
 > [查看产品更新公告与使用说明](/updates/) · 尚未正式发布的收费权益调整不列为已上线变更。
+
+## 3.13.91（2026-12-14，Chrome）
+
+- 改善 ChatGPT HTML 导出的图片顺序、表格间距和 Mermaid 流程图。
+- 支持发送带书签筛选的 HTML 到兼容的 Inbox Local 内测版。
+
+[查看完整更新](/Updates/outline/3-13-91/)
 
 ## 3.13.81（2026-12-11，Chrome）
 
