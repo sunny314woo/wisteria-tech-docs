@@ -13,9 +13,9 @@ description: "Wisteria Software 官方产品更新公告与历史版本记录，
   <p>这里记录 Wisteria Software 产品已经发布的变化。计划中的功能、审核中的版本和尚未发布的权益调整，不会提前写成已上线。</p>
   <div class="wt-docs-utility-feature">
     <small>OutlineSave · 已发布版本重点</small>
-    <h2>3.13.91：改善 ChatGPT HTML 导出</h2>
-    <p>改善多图、表格和流程图的导出；支持发送筛选内容到兼容的 Inbox Local 内测版。</p>
-    <a href="/Updates/outline/3-13-91/">查看本次 Chrome 更新 →</a>
+    <h2>3.13.92：改善 ChatGPT 目录跳转</h2>
+    <p>改善超长对话跳回第一问的体验，并更新安装演示和书签识别。</p>
+    <a href="/Updates/outline/3-13-92/">查看本次 Chrome 更新 →</a>
   </div>
   <p><a href="/Changelog/changelog/outline-changelog/">OutlineSave 历史版本</a> · <a href="/Updates/outline/3-11-0/">3.11.0 更新说明</a></p>
   <h2>其他产品</h2>
@@ -27,7 +27,7 @@ description: "Wisteria Software 官方产品更新公告与历史版本记录，
 <div class="wt-home-lang-en" lang="en">
   <p class="wt-docs-breadcrumb"><a href="/">Home</a> / Release notes</p>
   <h1>Product release notes</h1><p>Verified, published changes to Wisteria Software products. Planned or review-pending changes are not presented as shipped.</p>
-  <div class="wt-docs-utility-feature"><small>OutlineSave · PUBLISHED RELEASE HIGHLIGHT</small><h2>3.13.91: better ChatGPT HTML exports</h2><p>Improved images, tables, and diagrams, plus filtered exports to compatible Inbox Local test builds.</p><a href="/Updates/en/outline/3-13-91/">Read the Chrome release notes →</a></div>
+  <div class="wt-docs-utility-feature"><small>OutlineSave · PUBLISHED RELEASE HIGHLIGHT</small><h2>3.13.92: better ChatGPT outline navigation</h2><p>Improved jumps back to the first prompt in long chats, plus a new walkthrough and better bookmark matching.</p><a href="/Updates/en/outline/3-13-92/">Read the Chrome release notes →</a></div>
   <p><a href="/Changelog/changelog/outline-changelog/">OutlineSave version history</a> · <a href="/Updates/en/outline/3-11-0/">3.11.0 release notes</a></p>
   <h2>Other products</h2><p><a href="/Changelog/changelog/inbox-changelog/">Inbox changelog</a> · <a href="/help/">Guides &amp; help</a></p>
   <h2>Getting updates</h2><p>Chrome extensions usually update through the browser store. Check the version number in your extension; store rollout times can vary.</p>
