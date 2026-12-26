@@ -121,6 +121,8 @@ html[data-theme=dark] .site-header .nav-subtab[aria-current="page"]{color:#d8c2f
   .site-header .nav-subtab{font-size:13px;padding:5px 9px}
 }
 
+@media(max-width:540px){.site-header .brand-name{display:none}}
+
 /* === Article breadcrumb === */
 .article-breadcrumb{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 14px;font-size:13px;color:var(--muted,#645a70)}
 .article-breadcrumb a{color:var(--muted,#645a70);text-decoration:none}
@@ -144,3 +146,11 @@ html[data-theme=dark] .site-header .nav-subtab[aria-current="page"]{color:#d8c2f
   .wisteria-footer-inner{grid-template-columns:1fr;gap:24px}
   .wisteria-footer-groups{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+#translation-notice {
+  padding: 10px 16px;
+  text-align: center;
+  font-size: 16px;
+  background: var(--paper);
+  border-top: 1px solid var(--line);
+}
+#translation-notice a { color: var(--brand); text-decoration: underline; }

@@ -37,17 +37,17 @@
     document.querySelectorAll('[data-query]').forEach(button=>button.addEventListener('click',()=>openSearch(language==='en'?({'目录不完整':'incomplete','免费':'free'}[button.dataset.query]||button.dataset.query):button.dataset.query)));
     document.querySelectorAll('[data-release]').forEach(button=>button.addEventListener('click',()=>document.getElementById('release-dialog').showModal()));
     const demoDialog=document.getElementById('demo-dialog');const demoContent=document.getElementById('demo-content');
-    const searchImage='/images/homepage/outline-search.webp';
-    const demoUrl='/images/homepage/export-demo.html';
+    const searchImage=()=>t('/images/homepage/outline-search.webp','/images/homepage/search-panel-en.png');
+    const demoUrl=()=>t('/images/homepage/export-demo.html','https://wisteriasoftware.uk/demo');
     document.querySelectorAll('[data-demo]').forEach(button=>button.addEventListener('click',()=>{
       demoContent.replaceChildren();
       if(button.dataset.demo==='export'){
         document.getElementById('demo-title').textContent=t('离线 HTML 交互演示','Offline HTML: interactive demo');document.getElementById('demo-subtitle').textContent=t('实际导出样例 · 可体验目录、搜索和书签','Real export · Try the outline, search and bookmarks');
-        const iframe=document.createElement('iframe');iframe.title=t('OutlineSave 中文离线导出交互样例','OutlineSave interactive HTML sample (Chinese)');iframe.setAttribute('sandbox','allow-scripts');iframe.src=demoUrl;demoContent.append(iframe);
+        const iframe=document.createElement('iframe');iframe.title=t('OutlineSave 中文离线导出交互样例','OutlineSave interactive HTML sample');iframe.setAttribute('sandbox','allow-scripts');iframe.src=demoUrl();demoContent.append(iframe);
         const note=document.createElement('div');note.className='demo-instruction';const text=document.createElement('span');text.textContent=t('试试目录和搜索；书签更改仅用于本次体验。','Try the outline and search. Bookmark changes last for this session.');const link=document.createElement('a');link.href=base+t('/Outline/outline/offline-html-export/','/Product-Docs/en/how-to-save-chatgpt-as-searchable-offline-html/');link.target='_blank';link.rel='noopener';link.textContent=t('阅读导出教程','Read the export guide');note.append(text,link);demoContent.append(note);
       }else{
         document.getElementById('demo-title').textContent=t('从关键词找回原回答','Find an earlier answer with a keyword');document.getElementById('demo-subtitle').textContent=t('OutlineSave 检索界面与操作步骤','OutlineSave search interface and steps');
-        const image=document.createElement('img');image.src=searchImage;image.alt='OutlineSave 的关键词检索面板';demoContent.append(image);
+        const image=document.createElement('img');image.src=searchImage();image.alt=t('OutlineSave 的关键词检索面板','OutlineSave search panel');demoContent.append(image);
         const steps=document.createElement('div');steps.className='search-steps';const ol=document.createElement('ol');(language==='en'?['Open the outline sidebar and choose search.','Enter a keyword and review matching prompts or headings.','Choose an item to return to the answer and its context.']:['打开目录侧边栏，点击搜索入口。','输入记得的关键词，查看匹配的提问或标题。','选择对应条目，回到原始回答并阅读上下文。']).forEach(text=>{const li=document.createElement('li');li.textContent=text;ol.append(li);});steps.append(ol);demoContent.append(steps);
       }
       demoDialog.showModal();
@@ -169,6 +169,7 @@
   "关闭搜索": "Close search",
   "关闭更新公告": "Close update",
   "关闭演示": "Close demo",
+  "常见问题与产品更新": "FAQ and product updates",
   "打开 OutlineSave 离线 HTML 交互演示": "Open the OutlineSave interactive HTML demo",
   "体验离线 HTML 的目录、搜索与书签": "Try the offline HTML outline, search and bookmarks",
   "查看长对话关键词检索的界面与步骤": "View the keyword-search interface and steps",
@@ -213,7 +214,7 @@
         if(original.placeholder&&translations[original.placeholder])element.setAttribute('placeholder',language==='en'?translations[original.placeholder]:original.placeholder);
         if(original.label&&translations[original.label])element.setAttribute('aria-label',language==='en'?translations[original.label]:original.label);
       });
-      document.querySelector('.home-language').textContent=language==='en'?'中文':'EN';
+      document.title=t('Wisteria Docs · 产品信息中心','Wisteria Docs · Product information center');
       document.querySelectorAll('[data-original-href],a[href^="/Outline/"],a[href^="/Product-Docs/zh/"],a[href^="/faq/#"],a[href^="/Updates/"]').forEach(link=>{
         if(!link.dataset.originalHref)link.dataset.originalHref=link.getAttribute('href');
         const href=link.dataset.originalHref;
@@ -229,10 +230,22 @@
         };
         link.href=language==='en'?(english[href]||href):href;
       });
+      document.querySelectorAll('[data-demo="export"] img').forEach(image=>{
+        image.src=t('/images/homepage/export-preview.jpg','/images/homepage/offline-en.png');
+        image.alt=t('OutlineSave 离线导出的目录、标注和对话正文','OutlineSave export with an outline, highlights and conversation text');
+      });
+      document.querySelector('a.demo-cover img').alt=t('OutlineSave 目录跳转功能视频封面','Video preview of OutlineSave navigation');
+      const panel=document.querySelector('[data-demo="search"] img');
+      panel.src=searchImage();
+      panel.alt=t('OutlineSave 的关键词检索面板','OutlineSave search panel');
+      document.querySelectorAll('.release-item[href^="/Changelog/"] .release-version').forEach(version=>{
+        version.dataset.number ||= version.textContent;
+        version.textContent=version.dataset.number+t('',' (Chinese)');
+      });
       renderArticles();window.WisteriaSite.setLanguage(language);
-      try{localStorage.setItem('wisteria-ui-language',language);}catch(_){}
+      window.WisteriaSite.syncHubUrl(language);
     }
     document.querySelector('.home-language').addEventListener('click',()=>applyLanguage(language==='en'?'zh-CN':'en'));
     let savedLanguage;try{savedLanguage=localStorage.getItem('wisteria-ui-language');}catch(_){}
-    applyLanguage(savedLanguage||(navigator.language.startsWith('zh')?'zh-CN':'en'));
+    applyLanguage(window.WisteriaSite.hubLanguage(savedLanguage||(navigator.language.startsWith('zh')?'zh-CN':'en')));
   })();
