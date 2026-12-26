@@ -1,6 +1,8 @@
 'use strict';
 
 const fs = require('node:fs');
+const { parseDocument } = require('htmlparser2');
+const dom = require('domutils');
 const path = require('node:path');
 const { escapeHTML } = require('hexo-util');
 const { plainText, sourceOf, articleData } = require('../lib/site-content');
@@ -25,13 +27,17 @@ hexo.extend.generator.register('product-information-home', function(locals) {
   utilities.forEach(utility => {
     const page = locals.pages.toArray().find(item => item.path.replace(/^\/+/, '') === utility.path + 'index.html');
     if (!page) return;
-    ['zh-CN', 'en'].forEach(lang => search.push({
-      title: lang === 'en' ? utility.en : utility.title,
-      summary: plainText(page.description || utility.title),
-      href: '/' + utility.path, type: utility.type, group: '', lang,
-      keywords: utility.title + ' ' + utility.en,
-      body: plainText(page.content), date: page.date.format('YYYY-MM-DD')
-    }));
+    const pageNodes = parseDocument(page.content).children;
+    for (const lang of ['zh-CN', 'en']) {
+      const section = dom.findOne(node => node.attribs?.lang === lang, pageNodes);
+      const title = lang === 'en' ? utility.en : utility.title;
+      search.push({
+        title, summary: lang === 'en' ? title : plainText(page.description || title),
+        href: '/' + utility.path, type: utility.type, group: '', lang,
+        keywords: title, body: section ? plainText(dom.getOuterHTML(section)) : title,
+        date: page.date.format('YYYY-MM-DD')
+      });
+    }
   });
   // All original posts remain discoverable. The home grid excludes release records,
   // licensing and task-specific product manuals, which have their own entry points.

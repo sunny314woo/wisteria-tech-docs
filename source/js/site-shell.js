@@ -1,9 +1,9 @@
 (()=>{
 'use strict';
 const $=selector=>document.querySelector(selector);
-const dialog=$('#site-search-dialog'),input=$('#site-search-query'),menu=$('.mobile-toggle'),nav=$('#site-nav');
+const dialog=$('#site-search-dialog'),input=$('#site-search-query');
 let language=document.documentElement.lang.startsWith('en')?'en':'zh-CN';
-try{language=localStorage.getItem('wisteria-ui-language')||language;}catch(_){}
+
 const t=(zh,en)=>language==='en'?en:zh;
 const labels={home:['文档首页','Docs home'],guides:['使用指南','Guides'],demos:['功能演示','Demos'],updates:['产品更新','Updates'],faq:['常见问题','FAQ'],articles:['文章','Articles']};
 const normalize=value=>String(value||'').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}\s._+\-]/gu,' ').replace(/\s+/g,' ').trim();
@@ -33,8 +33,27 @@ function highlightMatches(root,value,name){
   if(!first)return null;
   const range=new Range();range.selectNodeContents(first);return range;
 }
-const more=nav?nav.querySelector('.docs-links'):null;
-function closeMenu(){if(more)more.open=false;if(nav)delete nav.dataset.open;if(menu){menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label',t('展开导航','Open navigation'));}}
+// Only bilingual hubs share one route. Article languages come from their own URLs.
+const hubPaths=new Set(['/','/articles/','/help/','/updates/','/faq/','/categories/','/tags/','/archives/']);
+function hubHref(href,locale){
+  const url=new URL(href,location.href);
+  if(url.origin!==location.origin||!hubPaths.has(url.pathname))return href;
+  if(locale==='en')url.searchParams.set('lang','en');
+  else url.searchParams.delete('lang');
+  return url.pathname+url.search+url.hash;
+}
+function hubLanguage(fallback){
+  const lang=new URLSearchParams(location.search).get('lang');
+  if(lang==='en'||lang==='zh-CN')return lang;
+  if(location.pathname==='/faq/'&&location.hash.endsWith('-en'))return 'en';
+  return fallback;
+}
+function syncHubUrl(locale){
+  const url=new URL(location.href);
+  if(locale==='en')url.searchParams.set('lang','en');
+  else url.searchParams.delete('lang');
+  if(url.href!==location.href)history.replaceState(null,'',url);
+}
 function siteHref(slug, isEn) {
   if (slug === 'home') return isEn ? 'https://wisteriasoftware.uk/' : 'https://wisteriasoftware.uk/zh-Hans/';
   if (slug === 'englishflow') return 'https://wisteriasoftware.uk/englishflow/';
@@ -48,6 +67,15 @@ function setLanguage(next){
   language=next==='en'?'en':'zh-CN';
   const isEn=language==='en';
   document.documentElement.dataset.uiLang=language;
+  document.documentElement.lang=language;
+  $('.site-header').dataset.shellLang=language;
+  $('.nav-subtabs').setAttribute('aria-label',t('文档导航','Documentation'));
+  $('.wisteria-footer').setAttribute('aria-label',t('页脚导航','Footer'));
+  document.querySelectorAll('a[href^="/"]:not([data-site-link])').forEach(link=>{
+    const href=link.getAttribute('href');
+    const target=hubHref(href,language);
+    if(target!==href)link.setAttribute('href',target);
+  });
   document.querySelectorAll('.site-header [data-zh],.wisteria-footer [data-zh],#site-search-dialog [data-zh]').forEach(el=>el.textContent=el.dataset[isEn?'en':'zh']);
   document.querySelectorAll('[data-nav]').forEach(el=>el.textContent=t(...labels[el.dataset.nav]));
   const brand=$('.brand');if(brand){brand.setAttribute('aria-label',t('Wisteria Software 首页','Wisteria Software home'));brand.href=siteHref('home',isEn);}
@@ -57,9 +85,8 @@ function setLanguage(next){
   const langBtn=$('.home-language');if(langBtn){langBtn.textContent='EN/中';langBtn.setAttribute('aria-label',t('切换语言','Switch language'));}
   const themeBtn=$('.home-theme');if(themeBtn){themeBtn.textContent=t('外观','Theme');themeBtn.setAttribute('aria-label',t('切换明暗模式','Toggle color theme'));}
   $('.site-dialog-close').setAttribute('aria-label',t('关闭搜索','Close search'));
-  nav.setAttribute('aria-label',t('主要导航','Main navigation'));
+  $('#site-nav').setAttribute('aria-label',t('产品导航','Products'));
   input.placeholder=t('搜索文章、教程、更新…','Search articles, guides, updates…');
-  menu.setAttribute('aria-label',menu.getAttribute('aria-expanded')==='true'?t('收起导航','Close navigation'):t('展开导航','Open navigation'));
   if(items&&dialog.open)render();
   try{localStorage.setItem('wisteria-ui-language',language);}catch(_){}
 }
@@ -89,7 +116,7 @@ function render(){
   if(!items)return;
   const words=normalize(input.value).split(' ').filter(Boolean);
   const found=items.map(item=>{
-    let score=item.lang===language?(words.length?8:1000):0;
+    let score=0;
     for(const word of words){
       const title=item.titleText.includes(word),summary=item.summaryText.includes(word),keywords=item.keywordsText.includes(word),body=item.bodyText.includes(word);
       if(!title&&!summary&&!keywords&&!body)return null;
@@ -97,13 +124,13 @@ function render(){
     }
     if(!words.length)score+=item.pin||0;
     return{item,score};
-  }).filter(Boolean).sort((a,b)=>b.score-a.score||(b.item.updated||b.item.date||'').localeCompare(a.item.updated||a.item.date||''));
+  }).filter(Boolean).sort((a,b)=>Number(b.item.lang===language)-Number(a.item.lang===language)||b.score-a.score||(b.item.updated||b.item.date||'').localeCompare(a.item.updated||a.item.date||''));
   $('.site-search-meta').textContent=words.length?t(`找到 ${found.length} 篇结果`,`${found.length} results`):t(`全部文档 · ${items.length} 篇`,`All documentation · ${items.length}`);
   $('#site-search-results').replaceChildren(...found.slice(0,limit).map(({item})=>{
     const li=document.createElement('li'),link=document.createElement('a'),title=document.createElement('span'),description=document.createElement('p');
-    const url=new URL(item.href,location.origin);
+    const url=new URL(hubHref(item.href,item.lang),location.origin);
     if(words.length&&!['/help/','/updates/'].includes(url.pathname))url.searchParams.set('highlight',input.value.trim());
-    link.href=url.href;title.className='site-search-result-title';title.textContent=item.title;description.textContent=snippet(item,words);
+    link.href=url.href;link.lang=item.lang;title.className='site-search-result-title';title.textContent=item.lang===language?item.title:t('英文 · ','Chinese · ')+item.title;description.textContent=snippet(item,words);
     link.append(title,description);li.append(link);return li;
   }));
   highlightMatches($('#site-search-results'),input.value,'wisteria-results');
@@ -116,22 +143,10 @@ async function fetchResults(){
 function openSearch(value=''){
   if(document.querySelector('dialog[open]')&&!dialog.open)return;
   if(document.querySelector('.directory[data-open="true"]'))return;
-  closeMenu();input.value=typeof value==='string'?value:'';limit=20;$('.site-search-scroll').scrollTop=0;
+  input.value=typeof value==='string'?value:'';limit=20;$('.site-search-scroll').scrollTop=0;
   if(!dialog.open)dialog.showModal();input.focus({preventScroll:true});
   if(items)render();else void fetchResults();
 }
-if(menu)menu.addEventListener('click',()=>{
-  if(menu.getAttribute('aria-expanded')==='true')closeMenu();else{nav.dataset.open='true';menu.setAttribute('aria-expanded','true');menu.setAttribute('aria-label',t('收起导航','Close navigation'));}
-});
-nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',closeMenu));
-document.addEventListener('click',event=>{
-  if(!more.contains(event.target))more.open=false;
-  if(!event.target.closest('.site-header'))closeMenu();
-});
-document.addEventListener('focusin',event=>{if(!nav.contains(event.target)&&!menu.contains(event.target))closeMenu();});
-more.addEventListener('keydown',event=>{
-  if(event.key==='Escape'&&more.open){event.stopPropagation();more.open=false;more.querySelector('summary').focus();}
-});
 $('.home-theme').addEventListener('click',()=>{
   const theme=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=theme;
   try{localStorage.setItem('wisteria-ui-theme',theme);}catch(_){}
@@ -143,11 +158,10 @@ $('#site-search-form').addEventListener('submit',event=>{event.preventDefault();
 $('.site-search-more').addEventListener('click',()=>{limit+=20;render();});$('.site-search-retry').addEventListener('click',fetchResults);
 document.addEventListener('keydown',event=>{
   if((event.metaKey||event.ctrlKey)&&event.key.toLowerCase()==='k'&&!document.querySelector('dialog[open]')){event.preventDefault();openSearch();}
-  if(event.key==='Escape'&&menu.getAttribute('aria-expanded')==='true'){closeMenu();menu.focus();}
 });
 if(!('closedBy'in HTMLDialogElement.prototype)){
   const outside=(event,target)=>{const box=target.getBoundingClientRect();return event.clientX<box.left||event.clientX>box.right||event.clientY<box.top||event.clientY>box.bottom;};
   document.querySelectorAll('dialog[closedby="any"]').forEach(target=>{let pressedOutside=false;target.addEventListener('pointerdown',event=>{pressedOutside=outside(event,target);});target.addEventListener('pointerup',event=>{if(pressedOutside&&outside(event,target))target.close();});});
 }
-window.WisteriaSite={openSearch,loadSearch,setLanguage,highlightMatches};setLanguage(language);
+window.WisteriaSite={openSearch,loadSearch,setLanguage,highlightMatches,hubLanguage,syncHubUrl};
 })();
