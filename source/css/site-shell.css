@@ -90,3 +90,57 @@ html[data-theme=dark] mark.search-match{background:#6b5122;color:#fff0c2}
 }
 
 @media(max-width:850px){.reader-shell .article-meta{flex-wrap:wrap;gap:8px 15px}.reader-shell .directory-toggle{white-space:nowrap;flex-shrink:0;margin-left:auto}}
+
+/* === Unified Wisteria Software two-row product & docs header (2026-12-26) === */
+.site-header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--paper,#fff) 94%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line,#e8e3f0)}
+.site-header .header-row-primary{display:flex;align-items:center;gap:18px;min-height:56px;max-width:1160px;padding-top:6px;padding-bottom:6px}
+.site-header .brand{display:inline-flex;align-items:center;gap:8px;flex:0 0 auto;color:var(--ink,#201b27);text-decoration:none}
+.site-header .brand-name{font-size:18px;font-weight:720;letter-spacing:-.025em;white-space:nowrap}
+.site-header .brand img{width:26px;height:28px;display:block}
+.site-header .nav-product-tabs{display:flex;align-items:center;gap:4px;flex:1 1 auto;min-width:0;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none}
+.site-header .nav-product-tabs::-webkit-scrollbar{display:none}
+.site-header .nav-tab{flex:0 0 auto;display:inline-flex;align-items:center;padding:6px 11px;border-radius:999px;font-size:14px;font-weight:560;color:var(--muted,#574f63);white-space:nowrap;text-decoration:none;transition:background .15s,color .15s}
+.site-header .nav-tab:hover{color:#5b328f;background:#f5effb}
+.site-header .nav-tab.is-active{color:#5b328f;background:#f5effb;font-weight:680}
+.site-header .header-tools{display:flex;align-items:center;gap:6px;flex:0 0 auto}
+.site-header .header-row-sub{border-top:1px solid color-mix(in srgb,var(--line,#e8e3f0) 72%,transparent);background:color-mix(in srgb,var(--paper,#fff) 97%,transparent)}
+.site-header .nav-subtabs{display:flex;align-items:center;gap:4px;max-width:1160px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;padding-top:4px;padding-bottom:4px}
+.site-header .nav-subtabs::-webkit-scrollbar{display:none}
+.site-header .nav-subtab{flex:0 0 auto;display:inline-flex;align-items:center;padding:6px 12px;border-radius:8px;font-size:13.5px;font-weight:540;color:var(--muted,#574f63);white-space:nowrap;text-decoration:none;transition:background .15s,color .15s}
+.site-header .nav-subtab:hover{color:#5b328f;background:#f5effb}
+.site-header .nav-subtab[aria-current="page"]{color:#5b328f;background:#f5effb;font-weight:680}
+html[data-theme=dark] .site-header .nav-tab:hover,
+html[data-theme=dark] .site-header .nav-tab.is-active,
+html[data-theme=dark] .site-header .nav-subtab:hover,
+html[data-theme=dark] .site-header .nav-subtab[aria-current="page"]{color:#d8c2ff;background:#2e2240}
+@media(max-width:760px){
+  .site-header .header-row-primary{gap:10px;min-height:50px}
+  .site-header .brand-name{font-size:15px}
+  .site-header .header-search span{display:none}
+  .site-header .nav-tab{font-size:13px;padding:5px 9px}
+  .site-header .nav-subtab{font-size:13px;padding:5px 9px}
+}
+
+/* === Article breadcrumb === */
+.article-breadcrumb{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 14px;font-size:13px;color:var(--muted,#645a70)}
+.article-breadcrumb a{color:var(--muted,#645a70);text-decoration:none}
+.article-breadcrumb a:hover{color:#5b328f;text-decoration:underline}
+
+/* === Unified Wisteria Software 3-column footer === */
+.wisteria-footer{margin-top:56px;border-top:1px solid var(--line,#e8e3f0);background:var(--surface,#faf8fc);color:var(--muted,#574f63);font-size:14px}
+.wisteria-footer-inner{max-width:1160px;padding:36px 20px 40px;display:grid;grid-template-columns:minmax(220px,1.2fr) minmax(0,2fr);gap:32px;align-items:start}
+.wisteria-footer-wordmark{display:inline-block;font-size:18px;font-weight:720;letter-spacing:-.02em;color:var(--ink,#201b27);text-decoration:none;margin-bottom:8px}
+.wisteria-footer-company{margin:0 0 12px;font-size:13px;line-height:1.6}
+.wisteria-footer-company a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.wisteria-footer-social{display:flex;align-items:center;gap:10px}
+.wisteria-footer-x{display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:999px;border:1px solid var(--line,#dfd8eb);color:var(--ink,#201b27);text-decoration:none;font-size:13px;font-weight:560}
+.wisteria-footer-x:hover{border-color:#704098;color:#5b328f}
+.wisteria-footer-groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.wisteria-footer-group{display:flex;flex-direction:column;gap:8px}
+.wisteria-footer-group h2{margin:0 0 4px;font-size:12.5px;font-weight:680;text-transform:uppercase;letter-spacing:.04em;color:var(--ink,#201b27)}
+.wisteria-footer-group a{color:var(--muted,#574f63);text-decoration:none;font-size:13.5px}
+.wisteria-footer-group a:hover{color:#5b328f;text-decoration:underline}
+@media(max-width:780px){
+  .wisteria-footer-inner{grid-template-columns:1fr;gap:24px}
+  .wisteria-footer-groups{grid-template-columns:repeat(2,minmax(0,1fr))}
+}

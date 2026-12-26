@@ -22,7 +22,7 @@ keywords:
   - ChatGPT Gemini Outline & Export
 ---
 
-把 ChatGPT 和 Gemini 对话导出为 Markdown，最重要的不是“复制出文本”，而是保留问答顺序、代码块、重点标记和目录结构。[ChatGPT Gemini Outline & Export](https://wisteriasoftware.uk/outline-pro?lang=zh-CN) 可以将长对话导出为结构化 Markdown，也可以配合 Inbox 保存到本地知识库。
+把 ChatGPT 和 Gemini 对话导出为 Markdown，最重要的不是“复制出文本”，而是保留问答顺序、代码块、重点标记和目录结构。[ChatGPT Gemini Outline & Export](https://wisteriasoftware.uk/zh-Hans/outline-pro) 可以将长对话导出为结构化 Markdown，也可以配合 Inbox 保存到本地知识库。
 
 如果你正在找“ChatGPT 怎么导出 Markdown”“Gemini 对话怎么保存”“AI 对话怎么导出到本地”，这篇文章会给你一个清晰的工作流。
 
@@ -71,7 +71,7 @@ Markdown 文件可以直接放到本地文件夹，也可以进入你已有的�
 
 ### 第四步：导入 Inbox
 
-如果你使用 [Inbox for Mac](https://wisteriasoftware.uk/inbox?lang=zh-CN)，可以将对话保存为本地知识材料。Inbox 的价值在于，它不只是存文件，还可以围绕 AI 对话做标签、过滤、回顾和复用。
+如果你使用 [Inbox for Mac](https://wisteriasoftware.uk/zh-Hans/inbox)，可以将对话保存为本地知识材料。Inbox 的价值在于，它不只是存文件，还可以围绕 AI 对话做标签、过滤、回顾和复用。
 
 ## ChatGPT 原生导出和 Markdown 导出的区别
 
@@ -112,6 +112,6 @@ Wisteria 的设计重点是本地处理。目录生成和导出主要在浏览�
 
 ---
 
-- [Wisteria Software 官网](https://wisteriasoftware.uk/?lang=zh-CN)
-- [ChatGPT Gemini Outline & Export 产品页](https://wisteriasoftware.uk/outline-pro?lang=zh-CN)
-- [Inbox for Mac](https://wisteriasoftware.uk/inbox?lang=zh-CN)
+- [Wisteria Software 官网](https://wisteriasoftware.uk/zh-Hans/)
+- [ChatGPT Gemini Outline & Export 产品页](https://wisteriasoftware.uk/zh-Hans/outline-pro)
+- [Inbox for Mac](https://wisteriasoftware.uk/zh-Hans/inbox)

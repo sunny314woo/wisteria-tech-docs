@@ -10,9 +10,13 @@ function walk(directory){for(const item of fs.readdirSync(directory,{withFileTyp
 walk(root);
 const find=(tree,test)=>dom.findAll(test,tree.children);
 const byClass=(tree,name)=>find(tree,node=>node.attribs?.class?.split(' ').includes(name));
-const header=html=>html.match(/<header class="site-header">[\s\S]*?<\/header>/)?.[0].replace(/ aria-current="page"/g,'');
+const header=html=>html.match(/<header class="site-header"[^>]*>[\s\S]*?<\/header>/)?.[0].replace(/ aria-current="page"/g,'');
 const home=fs.readFileSync(path.join(root,'index.html'),'utf8');
-const expectedHeader=header(home);assert(expectedHeader,'Shared home header missing');
+const shell=require('../lib/site-shell');
+const expectedZhHeader=header(shell.header({source_dir:path.resolve('source')},'','zh-CN'));
+const expectedEnHeader=header(shell.header({source_dir:path.resolve('source')},'','en'));
+assert(expectedZhHeader&&expectedEnHeader,'Shared headers missing');
+assert.equal(header(home),expectedZhHeader,'Home header mismatch');
 const releaseHub=parseDocument(fs.readFileSync(path.join(root,'updates/index.html'),'utf8'));
 const currentRelease=byClass(releaseHub,'post-link')[0]?.attribs.href || '';
 assert.match(currentRelease,/^\/Updates\/outline\/\d+-\d+-\d+\/$/,'Missing current Chinese release link');
@@ -30,7 +34,8 @@ for(const file of htmlFiles){
   for(const icon of icons)assert(fs.existsSync(path.join(root,icon)),'Missing '+icon);
   if(relative!=='index.html'){
     assert(html.includes('reader-shell'),'Legacy inner layout at '+relative);
-    assert.equal(header(html),expectedHeader,'Header differs in '+relative);interiorCount++;
+    const isEn=/<html lang="en"/.test(html);
+    assert.equal(header(html),isEn?expectedEnHeader:expectedZhHeader,'Header differs in '+relative);interiorCount++;
     const ids=find(tree,node=>node.attribs?.id).map(node=>node.attribs.id);
     assert.equal(ids.length,new Set(ids).size,'Duplicate IDs in '+relative);
     assert.equal(find(tree,node=>node.name==='h1').length,1,'Expected one title in '+relative);

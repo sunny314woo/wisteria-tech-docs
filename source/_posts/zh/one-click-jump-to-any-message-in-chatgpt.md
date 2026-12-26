@@ -107,7 +107,7 @@ ChatGPT Gemini Outline & Export 的侧边栏目录为 ChatGPT 和 Gemini 对话�
 
 ## 相关链接
 
-- [Wisteria Software 官网](https://wisteriasoftware.uk/?lang=zh-CN)
+- [Wisteria Software 官网](https://wisteriasoftware.uk/zh-Hans/)
 - [ChatGPT Gemini Outline & Export — Chrome 应用商店](https://chromewebstore.google.com/detail/opbngifmlnoahbhjhgmngkggedlofddj?hl=zh-CN)
 
 ## 建议内部链接

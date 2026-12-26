@@ -99,7 +99,7 @@ ChatGPT Chrome 扩展的选择原则是"最少够用"——不是越多越好。
 
 ## 相关链接
 
-- [Wisteria Software 官网](https://wisteriasoftware.uk/?lang=zh-CN)
+- [Wisteria Software 官网](https://wisteriasoftware.uk/zh-Hans/)
 - [ChatGPT Gemini Outline & Export — Chrome 应用商店](https://chromewebstore.google.com/detail/opbngifmlnoahbhjhgmngkggedlofddj?hl=zh-CN)
 
 ## 建议内部链接

@@ -70,17 +70,16 @@ function sitemapEntry(hexo, item, fallbackPriority) {
 
 hexo.extend.generator.register('seo-sitemap', function(locals) {
   const posts = locals.posts.sort('-date').toArray().map(post => ({
-    path: post.path,
+    path: String(post.path || '').replace(/^\/+/, '').replace(/index\.html$/, ''),
     date: post.date,
     updated: post.updated,
     priority: '0.8'
   }));
-  const pages = locals.pages.toArray().map(page => ({
-    path: page.path,
-    date: page.date,
-    updated: page.updated,
-    priority: page.path === 'about/' ? '0.6' : '0.5'
-  }));
+  const assetExtRe = /\.(?:css|js|mjs|cjs|json|svg|png|jpe?g|webp|gif|ico|xml|txt|map|woff2?|ttf|eot|pdf)$/i;
+  const normalizePagePath = raw => String(raw || '').replace(/^\/+/, '').replace(/(?:^|\/)index\.html$/, m => m.startsWith('/') ? '/' : '');
+  const pages = locals.pages.toArray()
+    .filter(page => page && page.path && !assetExtRe.test(page.path) && !page.path.startsWith('images/'))
+    .map(page => { const normalized = normalizePagePath(page.path); return { path: normalized, date: page.date, updated: page.updated, priority: normalized === 'about/' ? '0.6' : '0.5' }; });
   const sections = [
     { path: '', priority: '1.0' },
     { path: 'archives/', priority: '0.4' },
@@ -187,7 +186,11 @@ hexo.extend.generator.register('seo-llms', function(locals) {
       '',
       '## Product Scope',
       '',
-      '- ChatGPT Gemini Outline & Export is a browser extension for ChatGPT and Gemini.',
+      '- Official site: https://wisteriasoftware.uk/ (Developer: Anna, https://x.com/jerry654cat)',
+      '- OutlineSave: Chrome & Edge extension for ChatGPT and Gemini long-conversation outlines, keyword search, bookmarks, and offline HTML/PDF/Markdown export (https://wisteriasoftware.uk/outlinesave).',
+      '- Inbox AI Library & Inbox Capture: local-first AI chat archive and capture workflow (https://wisteriasoftware.uk/inbox).',
+      '- EnglishFlow: bilingual reading and writing assistant (https://wisteriasoftware.uk/englishflow/).',
+      '- Blue Bunny Play: family local media player for Apple TV and iPhone (https://wisteriasoftware.uk/blue-bunny-play/).',
       '- It creates outline navigation for long conversations.',
       '- It supports bookmarks, highlighted messages, and structured Markdown export.',
       '- It is local-first: conversation processing happens locally and user conversation content is not uploaded by the extension.',

@@ -19,7 +19,7 @@ keywords:
   - 目录导航
 ---
 
-ChatGPT 长对话可以通过自动生成目录来快速定位关键回答。Wisteria 的 [ChatGPT Gemini Outline & Export](https://wisteriasoftware.uk/outline-pro?lang=zh-CN) 会在浏览器本地为 ChatGPT 和 Gemini 对话生成可点击的大纲，让你像翻文档目录一样跳转到某个问题、回答或已标记内容。
+ChatGPT 长对话可以通过自动生成目录来快速定位关键回答。Wisteria 的 [ChatGPT Gemini Outline & Export](https://wisteriasoftware.uk/zh-Hans/outline-pro) 会在浏览器本地为 ChatGPT 和 Gemini 对话生成可点击的大纲，让你像翻文档目录一样跳转到某个问题、回答或已标记内容。
 
 这篇文章适合正在搜索“ChatGPT 长对话怎么找答案”“Gemini 对话能不能生成目录”“AI 对话怎么快速跳转”的用户。结论先说：如果一场 AI 对话超过几十轮，目录、大纲、书签和结构化导出会比反复滚动更可靠。
 
@@ -82,7 +82,7 @@ ChatGPT Gemini Outline & Export 的目录生成在浏览器本地完成。也就
 2. 使用侧边栏目录快速检查结构。
 3. 给关键回答添加书签。
 4. 需要沉淀时，将完整对话或重点内容导出为 Markdown。
-5. 如果使用 [Inbox](https://wisteriasoftware.uk/inbox?lang=zh-CN)，可以把结构化对话保存到本地知识库中。
+5. 如果使用 [Inbox](https://wisteriasoftware.uk/zh-Hans/inbox)，可以把结构化对话保存到本地知识库中。
 
 这个流程的重点不是“多一个工具”，而是让 AI 对话从一次性聊天变成可回顾、可搜索、可复用的知识资产。
 
@@ -105,6 +105,6 @@ ChatGPT 默认界面没有针对单场长对话的可点击目录。你可以查
 
 ---
 
-- [Wisteria Software 官网](https://wisteriasoftware.uk/?lang=zh-CN)
-- [ChatGPT Gemini Outline & Export 产品页](https://wisteriasoftware.uk/outline-pro?lang=zh-CN)
+- [Wisteria Software 官网](https://wisteriasoftware.uk/zh-Hans/)
+- [ChatGPT Gemini Outline & Export 产品页](https://wisteriasoftware.uk/zh-Hans/outline-pro)
 - [Chrome 应用商店页面](https://chromewebstore.google.com/detail/chatgpt-gemini-outline-ex/opbngifmlnoahbhjhgmngkggedlofddj?hl=zh-CN)

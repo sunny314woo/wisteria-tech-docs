@@ -33,24 +33,29 @@ function highlightMatches(root,value,name){
   if(!first)return null;
   const range=new Range();range.selectNodeContents(first);return range;
 }
-const more=nav.querySelector('.docs-links');
-function closeMenu(){more.open=false;delete nav.dataset.open;menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label',t('展开导航','Open navigation'));}
+const more=nav?nav.querySelector('.docs-links'):null;
+function closeMenu(){if(more)more.open=false;if(nav)delete nav.dataset.open;if(menu){menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label',t('展开导航','Open navigation'));}}
+function siteHref(slug, isEn) {
+  if (slug === 'home') return isEn ? 'https://wisteriasoftware.uk/' : 'https://wisteriasoftware.uk/zh-Hans/';
+  if (slug === 'englishflow') return 'https://wisteriasoftware.uk/englishflow/';
+  if (slug === 'blue-bunny-play') return isEn ? 'https://wisteriasoftware.uk/blue-bunny-play/' : 'https://wisteriasoftware.uk/blue-bunny-play/zh-Hans/';
+  if (slug === 'demo') return isEn ? 'https://wisteriasoftware.uk/demo' : 'https://wisteriasoftware.uk/democn';
+  if (slug === 'outline-pro') return isEn ? 'https://wisteriasoftware.uk/outline-pro#pricing' : 'https://wisteriasoftware.uk/zh-Hans/outline-pro#pricing';
+  if (slug === 'support-contact') return isEn ? 'https://wisteriasoftware.uk/support#contact' : 'https://wisteriasoftware.uk/zh-Hans/support#contact';
+  return isEn ? 'https://wisteriasoftware.uk/' + slug : 'https://wisteriasoftware.uk/zh-Hans/' + slug;
+}
 function setLanguage(next){
   language=next==='en'?'en':'zh-CN';
+  const isEn=language==='en';
   document.documentElement.dataset.uiLang=language;
-  document.querySelectorAll('.site-header [data-zh],#site-search-dialog [data-zh]').forEach(el=>el.textContent=el.dataset[language==='en'?'en':'zh']);
+  document.querySelectorAll('.site-header [data-zh],.wisteria-footer [data-zh],#site-search-dialog [data-zh]').forEach(el=>el.textContent=el.dataset[isEn?'en':'zh']);
   document.querySelectorAll('[data-nav]').forEach(el=>el.textContent=t(...labels[el.dataset.nav]));
-  $('.brand').setAttribute('aria-label',t('Wisteria Software 首页','Wisteria Software home'));
-  const lang=t('zh-CN','en');
-  $('.brand').href='https://wisteriasoftware.uk/?lang='+lang;
-  nav.querySelectorAll('[data-site-link]').forEach(link=>{
-    const page=link.dataset.siteLink;
-    const path=page==='demo'?t('democn','demo'):page+'?lang='+lang+(page==='outline-pro'?'#pricing':'');
-    link.href='https://wisteriasoftware.uk/'+path;
-  });
-  $('.header-search>span').textContent=t('搜索','Search');$('.header-search').setAttribute('aria-label',t('搜索文档','Search documentation'));
-  $('.home-language').textContent=t('EN','中文');$('.home-language').setAttribute('aria-label',t('切换语言','Switch language'));
-  $('.home-theme').textContent=t('外观','Theme');$('.home-theme').setAttribute('aria-label',t('切换明暗模式','Toggle color theme'));
+  const brand=$('.brand');if(brand){brand.setAttribute('aria-label',t('Wisteria Software 首页','Wisteria Software home'));brand.href=siteHref('home',isEn);}
+  document.querySelectorAll('[data-site-link]').forEach(link=>{link.href=siteHref(link.dataset.siteLink,isEn);});
+  const searchSpan=$('.header-search>span');if(searchSpan)searchSpan.textContent=t('搜索','Search');
+  const searchBtn=$('.header-search');if(searchBtn)searchBtn.setAttribute('aria-label',t('搜索文档','Search documentation'));
+  const langBtn=$('.home-language');if(langBtn){langBtn.textContent='EN/中';langBtn.setAttribute('aria-label',t('切换语言','Switch language'));}
+  const themeBtn=$('.home-theme');if(themeBtn){themeBtn.textContent=t('外观','Theme');themeBtn.setAttribute('aria-label',t('切换明暗模式','Toggle color theme'));}
   $('.site-dialog-close').setAttribute('aria-label',t('关闭搜索','Close search'));
   nav.setAttribute('aria-label',t('主要导航','Main navigation'));
   input.placeholder=t('搜索文章、教程、更新…','Search articles, guides, updates…');
@@ -115,7 +120,7 @@ function openSearch(value=''){
   if(!dialog.open)dialog.showModal();input.focus({preventScroll:true});
   if(items)render();else void fetchResults();
 }
-menu.addEventListener('click',()=>{
+if(menu)menu.addEventListener('click',()=>{
   if(menu.getAttribute('aria-expanded')==='true')closeMenu();else{nav.dataset.open='true';menu.setAttribute('aria-expanded','true');menu.setAttribute('aria-label',t('收起导航','Close navigation'));}
 });
 nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',closeMenu));

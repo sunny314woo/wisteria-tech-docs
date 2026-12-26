@@ -56,7 +56,7 @@ Markdown 是适合长期保存的纯文本格式。相比截图或复制粘贴�
 
 ### 导出到 Inbox
 
-如果你使用 Wisteria 的 [Inbox for Mac](https://wisteriasoftware.uk/inbox?lang=zh-CN)，可以把结构化对话保存到本地。Inbox 会承担长期整理、过滤、标签和回顾的角色。
+如果你使用 Wisteria 的 [Inbox for Mac](https://wisteriasoftware.uk/zh-Hans/inbox)，可以把结构化对话保存到本地。Inbox 会承担长期整理、过滤、标签和回顾的角色。
 
 ### 本地处理与隐私优先
 
@@ -119,6 +119,6 @@ Pro 更适合重度用户：如果你经常保存长对话、需要更多书签�
 
 ---
 
-- [Wisteria Software 官网](https://wisteriasoftware.uk/?lang=zh-CN)
-- [ChatGPT Gemini Outline & Export 产品页](https://wisteriasoftware.uk/outline-pro?lang=zh-CN)
+- [Wisteria Software 官网](https://wisteriasoftware.uk/zh-Hans/)
+- [ChatGPT Gemini Outline & Export 产品页](https://wisteriasoftware.uk/zh-Hans/outline-pro)
 - [Chrome 应用商店页面](https://chromewebstore.google.com/detail/chatgpt-gemini-outline-ex/opbngifmlnoahbhjhgmngkggedlofddj?hl=zh-CN)

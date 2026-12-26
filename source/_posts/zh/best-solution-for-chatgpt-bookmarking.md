@@ -122,7 +122,7 @@ ChatGPT 重点标记的最佳方案是用浏览器扩展给对话加书签——
 
 ## 相关链接
 
-- [Wisteria Software 官网](https://wisteriasoftware.uk/?lang=zh-CN)
+- [Wisteria Software 官网](https://wisteriasoftware.uk/zh-Hans/)
 - [ChatGPT Gemini Outline & Export — Chrome 应用商店](https://chromewebstore.google.com/detail/opbngifmlnoahbhjhgmngkggedlofddj?hl=zh-CN)
 
 ## 建议内部链接

@@ -109,7 +109,7 @@ ChatGPT 对话太长找不到内容，是界面设计带来的问题，不是用
 
 ## 相关链接
 
-- [Wisteria Software 官网](https://wisteriasoftware.uk/?lang=zh-CN)
+- [Wisteria Software 官网](https://wisteriasoftware.uk/zh-Hans/)
 - [ChatGPT Gemini Outline & Export — Chrome 应用商店](https://chromewebstore.google.com/detail/opbngifmlnoahbhjhgmngkggedlofddj?hl=zh-CN)
 
 ## 建议内部链接
